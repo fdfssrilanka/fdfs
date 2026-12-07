@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { get, extractArray, slugify } from "../lib/http";
 import type { Cinema, Movie, Showtime, Theatre } from "../../lib/types";
 
@@ -115,8 +117,25 @@ export async function scrape() {
   const cleanTitle = (t: string) => key(t.replace(/\([^)]*\)/g, ""));
 
   // One showtimes page carries every session for every movie, for all published dates.
-  const page = await get(`${BASE}/movies/${nowSlugs[0]}/showtimes`);
-  const sessions = extractArray(page, "sessionList");
+  // Cloudflare may challenge this page (HTTP 403). That is a block, not something to work around:
+  // carry on without Scope's times so the other sources still refresh.
+  let sessions: any[] = [];
+  let blocked = false;
+  try {
+    const page = await get(`${BASE}/movies/${nowSlugs[0]}/showtimes`);
+    sessions = extractArray(page, "sessionList");
+  } catch (err) {
+    blocked = true;
+    console.warn(`Scope showtimes unavailable, continuing without them: ${(err as Error).message}`);
+  }
+  // Genres, runtime and certificate only come with the sessions, so keep the last known values.
+  const previous = new Map<string, Movie>();
+  try {
+    const old: Movie[] = JSON.parse(await readFile(path.join(process.cwd(), "data", "movies.json"), "utf8"));
+    for (const m of old) previous.set(m.id, m);
+  } catch {
+    /* first run: nothing to reuse */
+  }
   const theatreByVista = new Map(SEED.map((t) => [t.vista, t]));
 
   const info = new Map<string, any>();
@@ -127,13 +146,14 @@ export async function scrape() {
   for (const slug of slugs) {
     const d = await movieDetail(slug);
     const md = info.get(slug);
+    const old = previous.get(`scope-${slug}`);
     const hasSessions = !!md;
     const status = hasSessions || !soonSlugs.includes(slug) ? "now_showing" : "coming_soon";
     movies.push({
       id: `scope-${slug}`, slug, title: titleCase(d.title.replace(/\s*\((SINHALA|TAMIL|HINDI|ENGLISH)\)\s*$/i, "").trim()),
       language: languageOf(d.title),
-      genres: md?.genres ?? [], runtimeMin: md ? md.duration.hours * 60 + md.duration.minutes : null,
-      certificate: md?.rating ?? "", releaseDate: d.releaseDate, status, featured: false,
+      genres: md?.genres ?? old?.genres ?? [], runtimeMin: md ? md.duration.hours * 60 + md.duration.minutes : old?.runtimeMin ?? null,
+      certificate: md?.rating ?? old?.certificate ?? "", releaseDate: d.releaseDate, status, featured: false,
       synopsis: d.synopsis, cast: d.cast, director: d.director,
       posterUrl: md?.movieImage ?? posters.get(cleanTitle(d.title)) ?? "", backdropUrl: d.backdropUrl, trailerUrl: d.trailerUrl,
     });
@@ -160,5 +180,5 @@ export async function scrape() {
     });
   }
 
-  return { cinema, theatres: SEED.map(({ vista, ...t }) => t), movies, showtimes };
+  return { cinema, theatres: SEED.map(({ vista, ...t }) => t), movies, showtimes, blocked };
 }

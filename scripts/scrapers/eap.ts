@@ -77,9 +77,18 @@ interface SiteTheatre { name: string; city: string; slug: string; address_line1:
  */
 export async function scrape() {
   const site = arrayAt<SiteTheatre>(flight(await get(`${BASE}/locations`)), "theaterList");
-  const sessionMovies = arrayAt<SessionMovie>(flight(await get(`${BASE}/showtimes`)), "sessionsList");
+  // Cloudflare may challenge /showtimes (HTTP 403). That is a block, not something to work around:
+  // carry on with the halls and movie pages so the rest of the refresh still runs.
+  let sessionMovies: SessionMovie[] = [];
+  let blocked = false;
+  try {
+    sessionMovies = arrayAt<SessionMovie>(flight(await get(`${BASE}/showtimes`)), "sessionsList");
+  } catch (err) {
+    blocked = true;
+    console.warn(`EAP showtimes unavailable, continuing without them: ${(err as Error).message}`);
+  }
   const listed = arrayAt<ListMovie>(flight(await get(`${BASE}/movies`)), "initialMovieList");
-  if (!site.length || !sessionMovies.length) throw new Error("eapmovies.com: no theatres or sessions found; the page layout has probably changed");
+  if (!site.length || (!blocked && !sessionMovies.length)) throw new Error("eapmovies.com: no theatres or sessions found; the page layout has probably changed");
 
   const phones = new Map<string, string>();
   for (const m of sessionMovies) for (const l of m.locations) if (l.tel_no1) phones.set(l.location_slug, l.tel_no1);
@@ -140,5 +149,5 @@ export async function scrape() {
   // A movie EAP lists but has no showtimes for still gets a link to its page.
   const withTimes = new Set(showtimes.map((x) => x.movieId));
   const listings: Listing[] = movies.filter((m) => !withTimes.has(m.id)).map((m) => ({ movieId: m.id, cinemaId: "eap", bookingUrl: `${BASE}/movies/${m.eapCid}` }));
-  return { cinema, theatres, movies, showtimes, listings };
+  return { cinema, theatres, movies, showtimes, listings, blocked };
 }

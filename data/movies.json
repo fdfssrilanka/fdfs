@@ -40,28 +40,6 @@
     "trailerUrl": ""
   },
   {
-    "id": "scope-drummer-boy",
-    "slug": "drummer-boy",
-    "title": "Drummer Boy",
-    "language": "English",
-    "genres": [
-      "Family"
-    ],
-    "runtimeMin": 0,
-    "certificate": "",
-    "releaseDate": "2026-11-27",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "As America's fight for independence begins, a young drummer boy, an enslaved woman and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
-    "cast": [
-      "Joel David Smallbone"
-    ],
-    "director": "Joel David Smallbone",
-    "posterUrl": "/images/posters/drummer-boy.webp",
-    "backdropUrl": "/images/backdrops/drummer-boy.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=rXaR4nXRvOY"
-  },
-  {
     "id": "scope-kotu-sinhala",
     "slug": "kotu-sinhala",
     "title": "Kotu - කොටු",
@@ -83,26 +61,6 @@
     "posterUrl": "/images/posters/kotu-sinhala.webp",
     "backdropUrl": "/images/backdrops/kotu-sinhala.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
-  },
-  {
-    "id": "scope-i-play-rocky",
-    "slug": "i-play-rocky",
-    "title": "I Play Rocky",
-    "language": "English",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-11-13",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "A true account of an unknown actor who believed he wasn't meant to just write \\\\\"Rocky\\\\\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds.",
-    "cast": [
-      "Anthony Ippolito"
-    ],
-    "director": "Peter Farrelly",
-    "posterUrl": "/images/posters/i-play-rocky.webp",
-    "backdropUrl": "/images/backdrops/i-play-rocky.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=V_g_Ut0jO-0"
   },
   {
     "id": "scope-ramayana-rise-of-a-legend-hindi",
@@ -155,50 +113,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
   },
   {
-    "id": "scope-scene-tamil",
-    "slug": "scene-tamil",
-    "title": "Scene",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Crime"
-    ],
-    "runtimeMin": 149,
-    "certificate": "",
-    "releaseDate": "2026-11-06",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
-    "cast": [
-      "Suriya"
-    ],
-    "director": "Jithu Madhavan",
-    "posterUrl": "/images/posters/scene-tamil.webp",
-    "backdropUrl": "/images/backdrops/scene-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=LM4ByXufv2w"
-  },
-  {
-    "id": "scope-viragaya-1987",
-    "slug": "viragaya-1987",
-    "title": "Viragaya - විරාගය (1987)",
-    "language": "Sinhala",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-11-26",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Adapted from Martin Wickremasinghe's eponymous novel, this psychological drama attempts to dwell into the mind of Aravinda (Sanath Gunatilake), whose Buddhist empathy and detachment is contrasted with his worldly friends and relatives. The english translation of the title, \\\\\"The Way of the Lotus\\\\\" implies Aravinda as a Lotus--rising above dirt and mud to blossom.",
-    "cast": [
-      "Sabeetha Perera",
-      "Sanath Gunathilake"
-    ],
-    "director": "Tissa Abeysekera",
-    "posterUrl": "/images/posters/viragaya-1987.webp",
-    "backdropUrl": "/images/backdrops/viragaya-1987.webp",
-    "trailerUrl": ""
-  },
-  {
     "id": "scope-eda-re-sinhala",
     "slug": "eda-re-sinhala",
     "title": "Eda Re - එදා රෑ",
@@ -210,7 +124,7 @@
     "certificate": "",
     "releaseDate": "2026-09-18",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "Eda Raa (One Voice, Million Hearts) is a highly anticipated 2026 Sri Lankan Sinhala biographical drama film that chronicles the life, true-to-life struggles, and enduring musical legacy of the legendary vocalist Milton Mallawarachchi.",
     "cast": [
       "Roshan Ravindra",
@@ -237,7 +151,7 @@
     "certificate": "",
     "releaseDate": "2026-11-20",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
     "cast": [
       "Dhanush"
@@ -272,53 +186,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=lYXtL5TreOE"
   },
   {
-    "id": "scope-the-further-mis-adventures-of-cliff-booth",
-    "slug": "the-further-mis-adventures-of-cliff-booth",
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "language": "English",
-    "genres": [
-      "Dark Comedy"
-    ],
-    "runtimeMin": 140,
-    "certificate": "",
-    "releaseDate": "2026-11-25",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
-    "cast": [
-      "Brad Pitt"
-    ],
-    "director": "David Fincher",
-    "posterUrl": "/images/posters/the-further-mis-adventures-of-cliff-booth.webp",
-    "backdropUrl": "/images/backdrops/the-further-mis-adventures-of-cliff-booth.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=RjEZaUBbUvU"
-  },
-  {
-    "id": "scope-sanda-dadayama-sinhala",
-    "slug": "sanda-dadayama-sinhala",
-    "title": "Sanda Dadayama - සඳ දඩයම",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 90,
-    "certificate": "",
-    "releaseDate": "2026-11-27",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "opens in the grim aftermath of late-1980s Sri Lanka amid nighttime violence, political turmoil, and bodies of young men turning up on roads and railway tracks.",
-    "cast": [
-      "Kaushalaya Fernando",
-      "Mahendra Perera",
-      "W. Jayasiri",
-      "Rukmal Nirosh"
-    ],
-    "director": "Asoka Handagama",
-    "posterUrl": "/images/posters/sanda-dadayama-sinhala.webp",
-    "backdropUrl": "/images/backdrops/sanda-dadayama-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=hwMuDEQD77k"
-  },
-  {
     "id": "scope-godzilla-minus-zero",
     "slug": "godzilla-minus-zero",
     "title": "Godzilla Minus Zero (Japanese)",
@@ -343,24 +210,27 @@
     "trailerUrl": "https://www.youtube.com/watch?v=B-cZQN06bCM"
   },
   {
-    "id": "scope-sathyavan-savithiri-tamil",
-    "slug": "sathyavan-savithiri-tamil",
-    "title": "Sathyavan Savithiri",
+    "id": "scope-train-tamil",
+    "slug": "train-tamil",
+    "title": "Train",
     "language": "Tamil",
-    "genres": [],
-    "runtimeMin": null,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "runtimeMin": 122,
     "certificate": "",
-    "releaseDate": "2026-11-20",
+    "releaseDate": "2026-12-04",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice.",
+    "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
     "cast": [
-      "Charukesh"
+      "Vijay Sethupathi"
     ],
-    "director": "Praveen S. Vijaay",
-    "posterUrl": "/images/posters/sathyavan-savithiri-tamil.webp",
-    "backdropUrl": "/images/backdrops/sathyavan-savithiri-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=43hxXUSCIYs"
+    "director": "Mysskin",
+    "posterUrl": "/images/posters/train-tamil.webp",
+    "backdropUrl": "/images/backdrops/train-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=RpjvbsqyUUQ"
   },
   {
     "id": "scope-ebenezer",
@@ -387,6 +257,52 @@
     "trailerUrl": "https://www.youtube.com/watch?v=l_Ozo1xUgbU"
   },
   {
+    "id": "scope-hello-kadhal-tamil",
+    "slug": "hello-kadhal-tamil",
+    "title": "Hello Kadhal",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "runtimeMin": 125,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A gambler in Pondicherry falls for a woman who came to interview him. Their budding romance faces complications when his past relationship resurfaces, forcing him to confront his life choices.",
+    "cast": [
+      "Arya",
+      "Nikhila Vimal",
+      "Vaishnavi Chaitanya"
+    ],
+    "director": "Nikhil Muraly",
+    "posterUrl": "/images/posters/hello-kadhal-tamil.webp",
+    "backdropUrl": "/images/backdrops/hello-kadhal-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=w_xelqOAdRk"
+  },
+  {
+    "id": "scope-maatrubhumi-hindi",
+    "slug": "maatrubhumi-hindi",
+    "title": "Maatrubhumi",
+    "language": "Hindi",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers.",
+    "cast": [
+      "Salman Khan"
+    ],
+    "director": "Apoorva Lakhia",
+    "posterUrl": "/images/posters/maatrubhumi-hindi.webp",
+    "backdropUrl": "/images/backdrops/maatrubhumi-hindi.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=fA8-gXDoAk8"
+  },
+  {
     "id": "scope-focker-in-law",
     "slug": "focker-in-law",
     "title": "Focker-In-Law",
@@ -410,27 +326,94 @@
     "trailerUrl": "https://www.youtube.com/watch?v=vyISuWUWcFs"
   },
   {
-    "id": "scope-coco-sinhala",
-    "slug": "coco-sinhala",
-    "title": "Coco - කොකො",
+    "id": "scope-ekageyi-sokari-sinhala",
+    "slug": "ekageyi-sokari-sinhala",
+    "title": "Eka Geyi Sokari - එක ගෙයි සොකරි",
+    "language": "Sinhala",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
+    "cast": [
+      "Akila Anthony",
+      "Sajitha Anuththara",
+      "Warnakulasooriya Udari"
+    ],
+    "director": "Jackson Anthony",
+    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
+    "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
+  },
+  {
+    "id": "scope-maya-bonchi-sinhala",
+    "slug": "maya-bonchi-sinhala",
+    "title": "Maya Bonchi - මායා බෝංචි",
     "language": "Sinhala",
     "genres": [
-      "Drama"
+      "Drama",
+      "Family",
+      "Adventure"
     ],
     "runtimeMin": 120,
     "certificate": "",
-    "releaseDate": "2026-11-27",
+    "releaseDate": "2026-12-04",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "The story centers on a touching bond between a young girl and a street dog named Coco, highlighting love, compassion, pain, hope, and people's responsibility toward animals.",
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
     "cast": [
-      "Sanuthi Gayanga Herath",
-      "Senali Fonseka"
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
     ],
-    "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
-    "posterUrl": "/images/posters/coco-sinhala.webp",
-    "backdropUrl": "/images/backdrops/coco-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=QBoz3xXUioY"
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
+    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
+  },
+  {
+    "id": "scope-dune-part-three",
+    "slug": "dune-part-three",
+    "title": "Dune: Part Three",
+    "language": "English",
+    "genres": [
+      "Sci-Fi Epic",
+      "Action"
+    ],
+    "runtimeMin": 135,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "status": "coming_soon",
+    "featured": false,
+    "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
+    "cast": [
+      "Florence Pugh"
+    ],
+    "director": "Denis Villeneuve",
+    "posterUrl": "/images/posters/dune-part-three.webp",
+    "backdropUrl": "/images/backdrops/dune-part-three.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
+  },
+  {
+    "id": "scope-rbo-manon",
+    "slug": "rbo-manon",
+    "title": "Manon (Rbo)",
+    "language": "English",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-12-12",
+    "status": "coming_soon",
+    "featured": false,
+    "synopsis": "In the seedy underbelly of 18th-century Paris, money is king. Nothing is sacred – even love itself can be bought for the right price. A native of this hedonistic underworld, Manon is caught between twin desires when she falls in love with the student Des Grieux. Steadfast and devoted, he offers the possibility of an honourable life – but the riches promised by the world of Parisian society remain tempting.",
+    "cast": [
+      "YASMINE NAGHDI"
+    ],
+    "director": "WILLIAM BRACEWELL",
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=r2bDFbpRFpo"
   },
   {
     "id": "scope-avengers-doomsday",
@@ -445,7 +428,7 @@
     "runtimeMin": 151,
     "certificate": "",
     "releaseDate": "2026-12-18",
-    "status": "now_showing",
+    "status": "coming_soon",
     "featured": false,
     "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
     "cast": [
@@ -456,51 +439,6 @@
     "posterUrl": "/images/posters/avengers-doomsday.webp",
     "backdropUrl": "/images/backdrops/avengers-doomsday.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=irVNGjRFZGk"
-  },
-  {
-    "id": "scope-avengers-doomsday-tamil",
-    "slug": "avengers-doomsday-tamil",
-    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Adventure"
-    ],
-    "runtimeMin": 151,
-    "certificate": "",
-    "releaseDate": "2026-12-17",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
-    "cast": [
-      "Robert Downey Jr.",
-      "Pedro Pascal"
-    ],
-    "director": "Anthony Russo",
-    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
-    "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
-  },
-  {
-    "id": "scope-yeh-prem-mol-liya-hindi",
-    "slug": "yeh-prem-mol-liya-hindi",
-    "title": "Yeh Prem Mol Liya",
-    "language": "Hindi",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-11-27",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "A man who refuses to marry few times because he doesn't want his wife to make him angry. So he convince his father and say that he doesn't want to marry. So his father arrange him a swayamvar but he finally get married with Maya.",
-    "cast": [
-      "Sharvari",
-      "Ayushmann Khurrana"
-    ],
-    "director": "Sooraj R. Barjatya",
-    "posterUrl": "/images/posters/yeh-prem-mol-liya-hindi.webp",
-    "backdropUrl": "/images/backdrops/yeh-prem-mol-liya-hindi.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=vdhNar4uxm4"
   },
   {
     "id": "scope-jumanji-open-world",
@@ -524,24 +462,48 @@
     "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs"
   },
   {
-    "id": "scope-dune-part-three",
-    "slug": "dune-part-three",
-    "title": "Dune: Part Three",
-    "language": "English",
+    "id": "scope-avengers-doomsday-tamil",
+    "slug": "avengers-doomsday-tamil",
+    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "runtimeMin": 151,
+    "certificate": "",
+    "releaseDate": "2026-12-17",
+    "status": "coming_soon",
+    "featured": false,
+    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+    "cast": [
+      "Robert Downey Jr.",
+      "Pedro Pascal"
+    ],
+    "director": "Anthony Russo",
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
+  },
+  {
+    "id": "scope-makkal-kaavalan-tamil",
+    "slug": "makkal-kaavalan-tamil",
+    "title": "Makkal Kaavalan",
+    "language": "Tamil",
     "genres": [],
     "runtimeMin": null,
     "certificate": "",
-    "releaseDate": "2026-12-18",
+    "releaseDate": "2026-12-11",
     "status": "coming_soon",
     "featured": false,
-    "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
+    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
     "cast": [
-      "Florence Pugh"
+      "Manikandan K."
     ],
-    "director": "Denis Villeneuve",
-    "posterUrl": "/images/posters/dune-part-three.webp",
-    "backdropUrl": "/images/backdrops/dune-part-three.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
+    "director": "Santhosh Kumar",
+    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
+    "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
   },
   {
     "id": "scope-king-hindi",
@@ -565,79 +527,137 @@
     "trailerUrl": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E"
   },
   {
-    "id": "scope-ekageyi-sokari-sinhala",
-    "slug": "ekageyi-sokari-sinhala",
-    "title": "Ekageyi Sokari - එක ගෙයි සොකරි",
+    "id": "jp-ekagei-solaris",
+    "slug": "ekagei-solaris",
+    "title": "එකගෙයි සොකරි : Ekagei Sokari",
     "language": "Sinhala",
-    "genres": [],
-    "runtimeMin": null,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "runtimeMin": 120,
     "certificate": "",
-    "releaseDate": "",
-    "status": "coming_soon",
+    "releaseDate": "2026-11-30",
+    "status": "now_showing",
     "featured": false,
     "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
     "cast": [
-      "Akila Anthony",
+      "Akhila Dhanuddhara",
       "Sajitha Anuththara",
-      "Warnakulasooriya Udari"
+      "Udari Warnakulasooriya",
+      "Senali Fonseka",
+      "Susila Kottage",
+      "Wilson Gunaratne"
     ],
     "director": "Jackson Anthony",
-    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
-    "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
+    "posterUrl": "/images/posters/ekagei-solaris.webp",
+    "backdropUrl": "/images/backdrops/ekagei-solaris.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
-    "id": "scope-maya-bonchi-sinhala",
-    "slug": "maya-bonchi-sinhala",
-    "title": "Maya Bonchi",
+    "id": "jp-sanda-dadayama-i",
+    "slug": "sanda-dadayama-i",
+    "title": "සඳ දඩයම I Sanda Dadayama",
     "language": "Sinhala",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
-    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
-  },
-  {
-    "id": "jp-jailer-2",
-    "slug": "jailer-2",
-    "title": "JAILER 2",
-    "language": "Tamil",
     "genres": [
-      "Action",
       "Drama"
     ],
-    "runtimeMin": 165,
-    "certificate": "U/A",
-    "releaseDate": "2026-10-15",
+    "runtimeMin": 100,
+    "certificate": "",
+    "releaseDate": "2026-11-24",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy.",
+    "synopsis": "The narrative begins with nighttime violence and the grim aftermath of late-1980s Sri Lanka, when bodies of young men were found on roads.",
     "cast": [
-      "Rajinikanth",
-      "Hrithik Roshan",
-      "Vijay Sethupathi",
-      "Mohanlal",
-      "Vidya Balan"
+      "Kaushalaya Fernando",
+      "Mahendra Perera",
+      "W. Jayasiri",
+      "Rukmal Nirosh"
     ],
-    "director": "Nelson Dilipkumar",
-    "posterUrl": "/images/posters/jailer-2.webp",
+    "director": "Asoka Handagama",
+    "posterUrl": "/images/posters/sanda-dadayama-i.webp",
+    "backdropUrl": "/images/backdrops/sanda-dadayama-i.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=hwMuDEQD77k"
+  },
+  {
+    "id": "jp-coco-a-wet-heart",
+    "slug": "coco-a-wet-heart",
+    "title": "COCO : කොකො",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "live animals"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-11-24",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "The story centers on a touching bond between a young girl and a street dog named Coco, highlighting love, compassion, pain, hope, and people's responsibility toward animals.",
+    "cast": [],
+    "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
+    "posterUrl": "/images/posters/coco-a-wet-heart.webp",
     "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=BwHqyKzgV_o"
+    "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
+  },
+  {
+    "id": "eap-maatrubhumi-may-war-rest-in-peace-hindi",
+    "slug": "maatrubhumi-may-war-rest-in-peace-hindi-eap",
+    "title": "Maatrubhumi: May War Rest in Peace",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "History",
+      "War"
+    ],
+    "runtimeMin": 155,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
+    "cast": [
+      "Salman Khan",
+      "Chitrangda Singh",
+      "Mukesh Rishi"
+    ],
+    "director": "Apoorva Lakhia",
+    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
+    "backdropUrl": "/images/backdrops/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=fA8-gXDoAk8"
+  },
+  {
+    "id": "eap-manithee-the-fire-bird-tamil",
+    "slug": "manithee-the-fire-bird-tamil-eap",
+    "title": "Manithee: The Fire Bird",
+    "language": "Tamil",
+    "genres": [
+      "Fantasy",
+      "Thriller",
+      "Mystery"
+    ],
+    "runtimeMin": 98,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Manithee is a feature film that explores the emotional journey of a common man who stands up against social injustice and moral decay in society.",
+    "cast": [
+      "Ravimany Anuravithy",
+      "A. Klarance",
+      "Luxmanan",
+      "Maithili",
+      "D. Mithunkumar"
+    ],
+    "director": "MJ Nitharsan",
+    "posterUrl": "/images/posters/manithee-the-fire-bird-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/manithee-the-fire-bird-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=u5gBiaU7N8M"
   },
   {
     "id": "eap-agini-jaya-2d-sinhala",
     "slug": "agini-jaya-2d-sinhala-eap",
-    "title": "Agini Jaya",
+    "title": "Agni Jaya",
     "language": "Sinhala",
     "genres": [
       "Action",
@@ -664,6 +684,28 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZKoa33502WQ"
   },
   {
+    "id": "eap-rahai-jeewithe-sinhala",
+    "slug": "rahai-jeewithe-sinhala-eap",
+    "title": "Rahai Jeewithe",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "Family",
+      "Romance"
+    ],
+    "runtimeMin": 127,
+    "certificate": "",
+    "releaseDate": "2026-11-06",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A heartwarming blend of romance, family dynamics, and lighthearted comedy that celebrates the unexpected turns and enduring magic of love.",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/rahai-jeewithe-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/rahai-jeewithe-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=o5nlrvV4oXg"
+  },
+  {
     "id": "eap-om-operation-mole-tamil",
     "slug": "om-operation-mole-tamil-eap",
     "title": "O.M Operation Mole",
@@ -684,6 +726,45 @@
     "posterUrl": "/images/posters/om-operation-mole-tamil-eap.webp",
     "backdropUrl": "/images/backdrops/om-operation-mole-tamil-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=aGSOpb_6kv8"
+  },
+  {
+    "id": "eap-scene-tamil",
+    "slug": "scene-tamil-eap",
+    "title": "Scene",
+    "language": "Tamil",
+    "genres": [],
+    "runtimeMin": 147,
+    "certificate": "",
+    "releaseDate": "2026-11-06",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/scene-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/scene-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=LM4ByXufv2w"
+  },
+  {
+    "id": "eap-mookuthi-amman-2-tamil",
+    "slug": "mookuthi-amman-2-tamil-eap",
+    "title": "Mookuthi Amman 2",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "runtimeMin": 143,
+    "certificate": "",
+    "releaseDate": "2026-11-13",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A queen sacrifices herself to save her son, the prince, from invading enemies. Mookuthi Amman returns to save the child and confronts a mysterious woman who represents a new evil power.",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/mookuthi-amman-2-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/mookuthi-amman-2-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=tbnwnLatH1g"
   },
   {
     "id": "eap-appa-kutty-tamil",
@@ -712,25 +793,122 @@
     "trailerUrl": "https://www.youtube.com/watch?v=mm55UVZ0AxM"
   },
   {
-    "id": "eap-rahai-jeewithe-sinhala",
-    "slug": "rahai-jeewithe-sinhala-eap",
-    "title": "Rahai Jeewithe",
+    "id": "eap-ayu-sinhala-1809",
+    "slug": "ayu-sinhala-1809-eap",
+    "title": "Ayu",
     "language": "Sinhala",
     "genres": [
-      "Drama",
-      "Family",
-      "Romance"
+      "Action",
+      "Crime"
     ],
-    "runtimeMin": 127,
+    "runtimeMin": 116,
     "certificate": "",
-    "releaseDate": "2026-11-06",
+    "releaseDate": "2026-11-04",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "A heartwarming blend of romance, family dynamics, and lighthearted comedy that celebrates the unexpected turns and enduring magic of love.",
+    "synopsis": "After getting in a car accident, a pregnant woman discovers a deadly secret about her life that begins to destroy everything and everyone she loves until she decides to escape her present and journey out digging deep hoping to find answers.",
+    "cast": [
+      "test actor"
+    ],
+    "director": "Nelson Dilipkumar",
+    "posterUrl": "/images/posters/ayu-sinhala-1809-eap.webp",
+    "backdropUrl": "/images/backdrops/ayu-sinhala-1809-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=CfRBqKJTPrY"
+  },
+  {
+    "id": "eap-cricket-sadu-sinhala-1999",
+    "slug": "cricket-sadu-sinhala-1999-eap",
+    "title": "Cricket Sadu",
+    "language": "Sinhala",
+    "genres": [],
+    "runtimeMin": 66,
+    "certificate": "",
+    "releaseDate": "2026-11-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "It follows a gifted boy named Nuwan and a compassionate young monk as they navigate childhood, faith, and the social pressures of sport.",
     "cast": [],
     "director": "",
-    "posterUrl": "/images/posters/rahai-jeewithe-sinhala-eap.webp",
-    "backdropUrl": "/images/backdrops/rahai-jeewithe-sinhala-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=o5nlrvV4oXg"
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": ""
+  },
+  {
+    "id": "eap-jailer-2-tamil-2032",
+    "slug": "jailer-2-tamil-2032-eap",
+    "title": "Jailer 2",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "runtimeMin": 175,
+    "certificate": "",
+    "releaseDate": "2026-11-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy.",
+    "cast": [],
+    "director": "Nelson Dilipkumar",
+    "posterUrl": "/images/posters/jailer-2-tamil-2032-eap.webp",
+    "backdropUrl": "/images/backdrops/jailer-2-tamil-2032-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=FW_PPcr1sPE"
+  },
+  {
+    "id": "eap-adaraneeya-tharuwak-sinhala-m00000014",
+    "slug": "adaraneeya-tharuwak-sinhala-m00000014-eap",
+    "title": "Adaraneeya Tharuwak",
+    "language": "Sinhala",
+    "genres": [],
+    "runtimeMin": 118,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/adaraneeya-tharuwak-sinhala-m00000014-eap.webp",
+    "backdropUrl": "/images/backdrops/adaraneeya-tharuwak-sinhala-m00000014-eap.webp",
+    "trailerUrl": ""
+  },
+  {
+    "id": "eap-mandaadi-tamil-m00000012",
+    "slug": "mandaadi-tamil-m00000012-eap",
+    "title": "Mandaadi",
+    "language": "Tamil",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "",
+    "cast": [],
+    "director": "",
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": ""
+  },
+  {
+    "id": "eap-john-doe-tamil-m00000013",
+    "slug": "john-doe-tamil-m00000013-eap",
+    "title": "John Doe",
+    "language": "Tamil",
+    "genres": [
+      "Crime",
+      "Horror"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "",
+    "cast": [],
+    "director": "",
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=AvM8PZUgxRI"
   }
 ]

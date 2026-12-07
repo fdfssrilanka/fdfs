@@ -1,4 +1,4 @@
-import { mkdir, writeFile, access } from "node:fs/promises";
+import { mkdir, writeFile, access, readFile } from "node:fs/promises";
 import path from "node:path";
 import { download } from "./lib/http";
 import { toWebp } from "./lib/images";
@@ -88,6 +88,16 @@ async function main() {
     }
     for (const st of e.showtimes) showtimes.push({ ...st, movieId: ids.get(st.movieId) ?? st.movieId });
     for (const l of e.listings) listings.push({ ...l, movieId: ids.get(l.movieId) ?? l.movieId });
+  }
+
+  // A source that is challenged by Cloudflare can't be refreshed. Keep the sessions we collected from it
+  // last time that have not elapsed yet, rather than dropping the whole chain from the site.
+  const blockedTheatres = new Set([...(s.blocked ? s.theatres : []), ...(e.blocked ? e.theatres : [])].map((th) => th.id));
+  if (blockedTheatres.size) {
+    const previous: Showtime[] = await readFile(path.join(DATA, "showtimes.json"), "utf8").then(JSON.parse, () => []);
+    const kept = previous.filter((st) => blockedTheatres.has(st.theatreId) && isUpcomingShowtime(st));
+    showtimes.push(...kept);
+    console.warn(`blocked sources (${[s.blocked && "Scope", e.blocked && "EAP"].filter(Boolean).join(", ")}): kept ${kept.length} not-yet-elapsed sessions from the previous collection`);
   }
 
   for (const m of movies) {

@@ -27,15 +27,6 @@
     "validTo": "2026-12-30"
   },
   {
-    "id": "jp-corporate-wednesdays",
-    "cinemaId": "jp",
-    "title": "Corporate Wednesdays",
-    "description": "CORPORATE WEDNESDAYS Take a well-deserved midweek break! Gather your colleagues and enjoy 40% OFF selected movies every Wednesday after 5:00 PM at JP CINEPLEX. Si",
-    "imageUrl": "/images/offers/jp-corporate-wednesdays.webp",
-    "url": "https://www.jpcineplex.com/deals/corporate-wednesdays",
-    "validTo": "2026-11-29"
-  },
-  {
     "id": "jp-birthday-parties-at-the-movies",
     "cinemaId": "jp",
     "title": "Birthday Parties at the Movies",

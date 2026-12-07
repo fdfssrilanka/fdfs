@@ -1,6 +1,10 @@
 # Data sources
 
-Showtimes last refreshed on 2026-11-27 by `npm run update-data`, with manual research collected 2026-10-20 to 2026-10-21. The published showtime list includes only sessions that have not elapsed in `Asia/Colombo`; it is available as `data/showtimes.json` and `/showtimes.csv`. All scraping sends a `fdfs.lk-bot` user agent, waits 1 s between requests, and only touches paths allowed by each site's `robots.txt`.
+Showtimes last refreshed on 2026-12-08 by `npm run update-data` (Scope and EAP showtimes were not refreshed that day, see below), with manual research collected 2026-10-20 to 2026-10-21. The published showtime list includes only sessions that have not elapsed in `Asia/Colombo`; it is available as `data/showtimes.json` and `/showtimes.csv`. All scraping sends a `fdfs.lk-bot` user agent, waits 1 s between requests, and only touches paths allowed by each site's `robots.txt`.
+
+## Blocked on 2026-12-08: Scope and EAP showtimes
+- Cloudflare now answers a bot challenge (HTTP 403, `cf-mitigated: challenge`) on `scopecinemas.com/movies/<slug>/showtimes` and `eapmovies.com/showtimes`. Their other pages (movie pages, `/locations`, `/movies`, `/offers`) still load normally. We do not try to get past the challenge.
+- The scrapers now log a warning and carry on. `update-data` keeps the Scope and EAP sessions collected on 2026-11-27 that have not elapsed yet (254 sessions, Scope only), so those times are **stale** until the block is lifted or a feed is agreed with the cinemas. JP Cineplex and ticketmaster.lk were refreshed normally.
 
 ## Scope Cinemas — https://www.scopecinemas.com
 - **robots.txt:** allows `/`; disallows `/auth-*`, `/authenticate`, `/qr`, `/ticket`. We read none of those.
