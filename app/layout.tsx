@@ -23,6 +23,9 @@ const siteStructuredData = {
       "@id": `${SITE_URL}/#organization`,
       name: "fdfs.lk",
       url: SITE_URL,
+      logo: `${SITE_URL}/icon.svg`,
+      description: siteDescription,
+      areaServed: { "@type": "Country", name: "Sri Lanka" },
     },
     {
       "@type": "WebSite",
