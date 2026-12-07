@@ -58,7 +58,7 @@ else {
 ```
 
 3. `get_page_text`, then write everything after the `---` line, unchanged, to `data/raw/eap.json`.
-4. Check: `node -e 'const j=require("./data/raw/eap.json");let n=0;for(const m of j.movies)for(const l of m.locations)for(const s of l.sess)n+=s.split("|")[2].split(",").length;console.log(n)'` must equal `sessions` from step 2. If not (or the JSON does not parse), restore with `git checkout data/raw/eap.json`.
+4. Check: the file must parse, have the same number of films as `movies` from step 2, and its length in characters must equal `bytes` from step 2. The tool may mask the `sessions` value in its output ("[BLOCKED: Sensitive key]"); that is a filter on the tool, so do not rename keys to get around it, just rely on the film count and `bytes`. Count the sessions in the file for your report: `node -e 'const j=require("./data/raw/eap.json");let n=0;for(const m of j.movies)for(const l of m.locations)for(const s of l.sess)n+=s.split("|")[2].split(",").length;console.log(n)'`. If the JSON does not parse or either check fails, restore with `git checkout data/raw/eap.json`.
 
 ## Finish
 
