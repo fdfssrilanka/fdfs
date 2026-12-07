@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { get } from "../lib/http";
 import { titleCase } from "./scope";
 import type { Cinema, Listing, Movie, Showtime, Theatre } from "../../lib/types";
@@ -72,6 +74,32 @@ interface ListMovie { slug: string; name: string; image: string; genres: { genre
 interface SiteTheatre { name: string; city: string; slug: string; address_line1: string; map_url: string; experiences: string[] }
 
 /**
+ * data/raw/eap.json: the /showtimes page as read in a normal browser session, used only while the plain
+ * request is challenged by Cloudflare. Rebuilt into the same shape the live page gives.
+ */
+async function snapshotMovies(): Promise<SessionMovie[]> {
+  let snap: { snapshot: string; movies: any[] };
+  try {
+    snap = JSON.parse(await readFile(path.join(process.cwd(), "data", "raw", "eap.json"), "utf8"));
+  } catch {
+    return [];
+  }
+  const movies: SessionMovie[] = snap.movies.map((m) => ({
+    movie_slug: m.movie_slug, movie_name: m.movie_name, movie_image: m.movie_image, genres: m.genres, language: m.language,
+    run_time: m.run_time, release_date: m.release_date, movie_data: { trailer_youtube_url: m.trailer },
+    locations: m.locations.map((l: any) => ({
+      location_slug: l.ls, theater_name: l.tn, city: l.c, map_url: "", tel_no1: l.tel,
+      sessions: l.sess.flatMap((x: string) => {
+        const [date, experience_name, times] = x.split("|");
+        return times.split(",").map((t) => ({ date, experience_name, session_start_time: `${date}T${t.slice(0, 2)}:${t.slice(2)}:00` }));
+      }),
+    })),
+  }));
+  console.warn(`EAP: using the browser snapshot taken ${snap.snapshot} (${movies.length} movies)`);
+  return movies;
+}
+
+/**
  * eapmovies.com (relaunched as "Savoy Cinemas" in November 2026). Three kinds of page are read:
  * /locations (the halls), /showtimes (every session of every movie for all published dates) and /movies/<slug> (cast, director, synopsis).
  */
@@ -84,8 +112,9 @@ export async function scrape() {
   try {
     sessionMovies = arrayAt<SessionMovie>(flight(await get(`${BASE}/showtimes`)), "sessionsList");
   } catch (err) {
-    blocked = true;
-    console.warn(`EAP showtimes unavailable, continuing without them: ${(err as Error).message}`);
+    console.warn(`EAP showtimes unavailable live: ${(err as Error).message}`);
+    sessionMovies = await snapshotMovies();
+    blocked = !sessionMovies.length;
   }
   const listed = arrayAt<ListMovie>(flight(await get(`${BASE}/movies`)), "initialMovieList");
   if (!site.length || (!blocked && !sessionMovies.length)) throw new Error("eapmovies.com: no theatres or sessions found; the page layout has probably changed");

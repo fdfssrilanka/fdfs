@@ -1,0 +1,234 @@
+SNAPSHOT 2026-12-07T22:28:28Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare; dates 8-24 Dec)
+MOVIES slug|genres|minutes|rating
+godzilla-minus-zero|Epic/Action|135|
+ekageyi-sokari-sinhala|Drama|110|
+maya-bonchi-sinhala|Drama|0|
+ramayana-rise-of-a-legend-hindi|Action/Adventure/Drama|195|
+focker-in-law|Comedy|100|
+eda-re-sinhala|Drama|140|
+ebenezer|Drama/Comedy/Thriller|0|
+kotu-sinhala|Drama/Comedy|108|
+teardrop-nation-episodes-1-2|Documentary|159|
+the-hunger-games-sunrise-on-the-reaping-1|Sci-Fi/Adventure|158|
+maatrubhumi-hindi|History/Action|155|
+teardrop-nation-episodes-3-4|Documentary|142|
+rbo-manon||190|
+avengers-doomsday|Action/Adventure/Sci-Fi|151|
+dune-part-three|Action/Adventure|150|
+hello-kadhal-tamil|Romance/Drama|125|
+train-tamil|Action/Thriller|125|
+om-chapter-1-udhiram-the-blood-wood-tamil|Crime/Thriller/Action|176|
+avengers-doomsday-tamil|Action/Adventure|151|
+ramayana-rise-of-a-legend-tamil|Action/Adventure/Drama|195|
+SESSIONS slug|cinema|experience|date|times(HHMM)
+godzilla-minus-zero|CCC|Gold Class|2026-12-08|1000
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-08|1000,1245
+maya-bonchi-sinhala|CCC|Digital 2D|2026-12-08|1000
+ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-08|1015,1400,2115
+focker-in-law|CCC|Digital 2D|2026-12-08|1030
+eda-re-sinhala|CCC|Digital 2D|2026-12-08|1045,1240,1530,1830,2100
+ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-08|1230,1610,2200
+ebenezer|CCC|Digital 2D|2026-12-08|1230,1530
+kotu-sinhala|CCC|Digital 2D|2026-12-08|1345,1515,1800,2120
+teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-08|1745
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-08|1800
+ebenezer|CCC|Gold Class|2026-12-08|1945
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-08|2015
+maatrubhumi-hindi|CCC|Digital 2D|2026-12-08|2030
+godzilla-minus-zero|CCC|Gold Class|2026-12-09|1000
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-09|1000,1245,1545
+maya-bonchi-sinhala|CCC|Digital 2D|2026-12-09|1000
+ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-09|1030,1415,2130
+eda-re-sinhala|CCC|Digital 2D|2026-12-09|1030,1240,1530,1830,2115
+focker-in-law|CCC|Digital 2D|2026-12-09|1030
+ebenezer|CCC|Digital 2D|2026-12-09|1230,1530
+ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-09|1230,1610,2200
+kotu-sinhala|CCC|Digital 2D|2026-12-09|1330,1515,1800,2120
+teardrop-nation-episodes-3-4|CCC|Digital 2D|2026-12-09|1745
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-09|1815
+godzilla-minus-zero|CCC|Digital 2D|2026-12-09|1825
+ebenezer|CCC|Gold Class|2026-12-09|1945
+maatrubhumi-hindi|CCC|Digital 2D|2026-12-09|2030
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-09|2115
+godzilla-minus-zero|CCC|Gold Class|2026-12-10|1000
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-10|1000,1245,1545
+maya-bonchi-sinhala|CCC|Digital 2D|2026-12-10|1000
+ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-10|1015,1400,2115
+eda-re-sinhala|CCC|Digital 2D|2026-12-10|1030,1240,1530,1830,2100
+focker-in-law|CCC|Digital 2D|2026-12-10|1030
+ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-10|1230,1610,2200
+ebenezer|CCC|Digital 2D|2026-12-10|1230,1530
+kotu-sinhala|CCC|Digital 2D|2026-12-10|1330,1515,1800,2120
+teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-10|1745
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-10|1800
+godzilla-minus-zero|CCC|Digital 2D|2026-12-10|1825
+ebenezer|CCC|Gold Class|2026-12-10|1945
+maatrubhumi-hindi|CCC|Digital 2D|2026-12-10|2030
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-10|2115
+rbo-manon|CCC|Digital 2D|2026-12-12|1740
+rbo-manon|CCC|Digital 2D|2026-12-13|1730
+avengers-doomsday|CCC|Dolby Atmos|2026-12-17|0600,0915,1230,1545,1900,2210
+avengers-doomsday|CCC|Gold Class|2026-12-17|0600,1515,1845,2200
+avengers-doomsday|CCC|Digital 3D|2026-12-17|0615,0615,0925,1245,1600,1915,2230
+avengers-doomsday|CCC|Digital 2D|2026-12-17|0630,0940,1300,1615,1930,2245
+dune-part-three|CCC|Gold Class|2026-12-17|1210
+dune-part-three|CCC|Digital 2D|2026-12-17|1240,1535,2130
+avengers-doomsday|CCC|Dolby Atmos|2026-12-18|0600,0930,1240,1550,2215
+avengers-doomsday|CCC|Gold Class|2026-12-18|0600,0915,1230,1845,2200
+avengers-doomsday|CCC|Digital 3D|2026-12-18|0610,0615,0925,1245,1600,2230
+avengers-doomsday|CCC|Digital 2D|2026-12-18|0630,0940,1300,1615,1930,2245
+dune-part-three|CCC|Digital 2D|2026-12-18|1230,1830,2130
+dune-part-three|CCC|Gold Class|2026-12-18|1545
+avengers-doomsday|CCC|Dolby Atmos|2026-12-19|0600,0920,1230,1545,2210
+avengers-doomsday|CCC|Gold Class|2026-12-19|0600,1535,1845,2200
+avengers-doomsday|CCC|Digital 3D|2026-12-19|0615,0615,0925,1245,1600,1915,2230
+avengers-doomsday|CCC|Digital 2D|2026-12-19|0630,0940,1300,1615,1930,2245
+dune-part-three|CCC|Gold Class|2026-12-19|0915,1220
+dune-part-three|CCC|Digital 2D|2026-12-19|0930,1240,1535,1830,2130
+avengers-doomsday|CCC|Dolby Atmos|2026-12-20|0600,0920,1240,1600,1920,2245
+avengers-doomsday|CCC|Gold Class|2026-12-20|0600,1535,1845,2200
+avengers-doomsday|CCC|Digital 3D|2026-12-20|0615,0615,0925,1245,1600,1915,2230
+avengers-doomsday|CCC|Digital 2D|2026-12-20|0630,0940,1300,1615,1930,2245
+dune-part-three|CCC|Digital 2D|2026-12-20|0930,1240,1535,1830,2130
+avengers-doomsday|CCC|Dolby Atmos|2026-12-21|0700,1000,1305,1615,2230
+avengers-doomsday|CCC|Digital 3D|2026-12-21|0715
+avengers-doomsday|CCC|Gold Class|2026-12-21|1015,1330,1945,2255
+dune-part-three|CCC|Digital 2D|2026-12-21|1940,2245
+avengers-doomsday|CCC|Digital 3D|2026-12-22|0715
+avengers-doomsday|CCC|Gold Class|2026-12-22|1015,1330,1945,2255
+dune-part-three|CCC|Digital 2D|2026-12-22|1030,1940,2245
+avengers-doomsday|CCC|Dolby Atmos|2026-12-22|1305,1615,1920,2230
+avengers-doomsday|CCC|Dolby Atmos|2026-12-24|0700,1000,1305,1615,1920,2230
+avengers-doomsday|CCC|Digital 3D|2026-12-24|0715
+avengers-doomsday|CCC|Gold Class|2026-12-24|1015,1330,1945,2255
+dune-part-three|CCC|Digital 2D|2026-12-24|1030,1940,2245
+dune-part-three|CCC|Gold Class|2026-12-24|1645
+godzilla-minus-zero|HCM|IMAX with Laser|2026-12-08|0930
+ramayana-rise-of-a-legend-hindi|HCM|Dolby Atmos|2026-12-08|0930,2150
+ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-08|0945,1230,1515,1830,2115
+eda-re-sinhala|HCM|Digital 2D|2026-12-08|1000,1250,1540,1830,2120
+focker-in-law|HCM|Digital 2D|2026-12-08|1010
+kotu-sinhala|HCM|Digital 2D|2026-12-08|1015,1220
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-08|1210,1840
+maya-bonchi-sinhala|HCM|Digital 2D|2026-12-08|1240
+kotu-sinhala|HCM|Dolby Atmos|2026-12-08|1315
+maatrubhumi-hindi|HCM|Digital 2D|2026-12-08|1445,2110
+hello-kadhal-tamil|HCM|Digital 2D|2026-12-08|1510
+the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-08|1530,1845
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-08|1545
+train-tamil|HCM|Digital 2D|2026-12-08|1800
+teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-08|1800
+om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-08|2100
+godzilla-minus-zero|HCM|IMAX with Laser|2026-12-09|0930
+ramayana-rise-of-a-legend-hindi|HCM|Dolby Atmos|2026-12-09|0930,2150
+ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-09|0945,1230,1515,1830,2115
+eda-re-sinhala|HCM|Digital 2D|2026-12-09|1000,1250,1540,1830,2120
+focker-in-law|HCM|Digital 2D|2026-12-09|1010
+kotu-sinhala|HCM|Digital 2D|2026-12-09|1015,1220
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-09|1210,1840
+maya-bonchi-sinhala|HCM|Digital 2D|2026-12-09|1240
+kotu-sinhala|HCM|Dolby Atmos|2026-12-09|1315
+maatrubhumi-hindi|HCM|Digital 2D|2026-12-09|1445,2110
+hello-kadhal-tamil|HCM|Digital 2D|2026-12-09|1510
+the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-09|1535,1845
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-09|1545
+train-tamil|HCM|Digital 2D|2026-12-09|1800
+teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-09|1800
+om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-09|2100
+godzilla-minus-zero|HCM|IMAX with Laser|2026-12-10|0930
+ramayana-rise-of-a-legend-hindi|HCM|Dolby Atmos|2026-12-10|0930,2150
+ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-10|0945,1230,1515,1830,2115
+eda-re-sinhala|HCM|Digital 2D|2026-12-10|1000,1250,1540,1830,2120
+focker-in-law|HCM|Digital 2D|2026-12-10|1010
+kotu-sinhala|HCM|Digital 2D|2026-12-10|1015,1220
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-10|1210,1840
+maya-bonchi-sinhala|HCM|Digital 2D|2026-12-10|1240
+kotu-sinhala|HCM|Dolby Atmos|2026-12-10|1315
+maatrubhumi-hindi|HCM|Digital 2D|2026-12-10|1445,2110
+hello-kadhal-tamil|HCM|Digital 2D|2026-12-10|1510
+the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-10|1535,1845
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-10|1545
+teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-10|1800
+train-tamil|HCM|Digital 2D|2026-12-10|1800
+om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-10|2100
+avengers-doomsday|HCM|Dolby Atmos|2026-12-17|0600,0910,1220,1530,1840,2145
+avengers-doomsday|HCM|Digital 3D|2026-12-17|0600,0615,0925,1230,1235,1550,1900,1915,2230
+dune-part-three|HCM|IMAX with Laser|2026-12-17|0900,1200,1515,2215
+avengers-doomsday|HCM|Digital 2D|2026-12-17|0925,1540
+avengers-doomsday|HCM|Dolby Atmos|2026-12-18|0600,0920,1225,1535,1845,2150
+avengers-doomsday|HCM|Digital 3D|2026-12-18|0600,0615,0925,1230,1235,1550,1850,1915,2230
+dune-part-three|HCM|IMAX with Laser|2026-12-18|0900,1200,1500,1820,2120
+avengers-doomsday|HCM|Digital 2D|2026-12-18|0925,1540
+dune-part-three|HCM|Digital 2D|2026-12-18|1840,2140
+avengers-doomsday-tamil|HCM|Digital 3D|2026-12-18|2200
+avengers-doomsday|HCM|Dolby Atmos|2026-12-19|0600,0910,1220,1530,1850,2155
+avengers-doomsday|HCM|Digital 3D|2026-12-19|0600,0615,0925,1230,1235,1550,1845,1915,2230
+dune-part-three|HCM|IMAX with Laser|2026-12-19|0900,1200,1500,1820,2120
+avengers-doomsday|HCM|Digital 2D|2026-12-19|0925,1540
+dune-part-three|HCM|Digital 2D|2026-12-19|2205
+avengers-doomsday-tamil|HCM|Digital 3D|2026-12-19|2215
+avengers-doomsday|HCM|Dolby Atmos|2026-12-20|0600,0910,1220,1530,1840,2145
+avengers-doomsday|HCM|Digital 3D|2026-12-20|0600,0615,0925,1230,1235,1550,1900,1915,2230
+dune-part-three|HCM|IMAX with Laser|2026-12-20|0900,1200,1500,1820,2120
+avengers-doomsday|HCM|Digital 2D|2026-12-20|0925,1540
+dune-part-three|HCM|Digital 2D|2026-12-20|1840,2140
+avengers-doomsday-tamil|HCM|Digital 3D|2026-12-20|2215
+avengers-doomsday|HCM|Dolby Atmos|2026-12-21|0700,1010,1315,1620,1925,2230
+avengers-doomsday|HCM|Digital 3D|2026-12-21|0715,1025,1225,1330,1635,1940,2145,2245
+dune-part-three|HCM|IMAX with Laser|2026-12-21|0900,1200,1500,1820,2120
+avengers-doomsday|HCM|Digital 2D|2026-12-21|0920,1535
+dune-part-three|HCM|Digital 2D|2026-12-21|1845
+avengers-doomsday|HCM|Dolby Atmos|2026-12-22|0700,1010,1315,1620,1925,2230
+avengers-doomsday|HCM|Digital 3D|2026-12-22|0715,1025,1225,1330,1635,1940,2145,2245
+dune-part-three|HCM|IMAX with Laser|2026-12-22|0900,1200,1500,1820,2120
+avengers-doomsday|HCM|Digital 2D|2026-12-22|0920,1535
+dune-part-three|HCM|Digital 2D|2026-12-22|1845
+avengers-doomsday|HCM|Dolby Atmos|2026-12-24|0700,1010,1315,1620,1925,2230
+avengers-doomsday|HCM|Digital 3D|2026-12-24|0715,1025,1225,1330,1635,1940,2245
+dune-part-three|HCM|IMAX with Laser|2026-12-24|0900,1200,1500,1820,2120
+avengers-doomsday|HCM|Digital 2D|2026-12-24|0920,1535
+ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-08|1000,1600,1900,2130
+train-tamil|LIBERTY|Digital 2D|2026-12-08|1015
+ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-08|1230,1830
+hello-kadhal-tamil|LIBERTY|Digital 2D|2026-12-08|1315
+eda-re-sinhala|LIBERTY|Digital 2D|2026-12-08|1615
+maatrubhumi-hindi|LIBERTY|Digital 2D|2026-12-08|2215
+ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-09|1000,1600,1900,2130
+train-tamil|LIBERTY|Digital 2D|2026-12-09|1015
+ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-09|1230,1830
+hello-kadhal-tamil|LIBERTY|Digital 2D|2026-12-09|1315
+eda-re-sinhala|LIBERTY|Digital 2D|2026-12-09|1615
+maatrubhumi-hindi|LIBERTY|Digital 2D|2026-12-09|2215
+ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-10|1000,1600,1900,2130
+train-tamil|LIBERTY|Digital 2D|2026-12-10|1015
+ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-10|1230,1830
+hello-kadhal-tamil|LIBERTY|Digital 2D|2026-12-10|1315
+eda-re-sinhala|LIBERTY|Digital 2D|2026-12-10|1615
+maatrubhumi-hindi|LIBERTY|Digital 2D|2026-12-10|2215
+avengers-doomsday|LIBERTY|Digital 3D|2026-12-17|0600,0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
+avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-17|1215,1515
+avengers-doomsday|LIBERTY|Digital 3D|2026-12-18|0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
+avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-18|1215,1515
+avengers-doomsday|LIBERTY|Digital 3D|2026-12-19|0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
+avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-19|1215,1515
+avengers-doomsday|LIBERTY|Digital 3D|2026-12-20|0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
+avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-20|1215,1515
+kotu-sinhala|KIT|Digital 2D|2026-12-08|1030
+ekageyi-sokari-sinhala|KIT|Digital 2D|2026-12-08|1300
+eda-re-sinhala|KIT|Digital 2D|2026-12-08|1545,1845
+ramayana-rise-of-a-legend-hindi|KIT|Digital 3D|2026-12-08|2145
+kotu-sinhala|KIT|Digital 2D|2026-12-09|1030
+ekageyi-sokari-sinhala|KIT|Digital 2D|2026-12-09|1300
+eda-re-sinhala|KIT|Digital 2D|2026-12-09|1545,1845
+ramayana-rise-of-a-legend-hindi|KIT|Digital 3D|2026-12-09|2145
+kotu-sinhala|KIT|Digital 2D|2026-12-10|1030
+ekageyi-sokari-sinhala|KIT|Digital 2D|2026-12-10|1300
+eda-re-sinhala|KIT|Digital 2D|2026-12-10|1545,1845
+ramayana-rise-of-a-legend-hindi|KIT|Digital 3D|2026-12-10|2145
+avengers-doomsday|KIT|Digital 3D|2026-12-17|0600,0930,1230,1530,1830,2130
+avengers-doomsday|KIT|Digital 3D|2026-12-18|0630,0930,1230,1530,1830,2130
+avengers-doomsday|KIT|Digital 3D|2026-12-19|0630,0930,1230,1530,1830,2130
+avengers-doomsday|KIT|Digital 3D|2026-12-20|0630,0930,1230,1530,1830,2130
+avengers-doomsday|KIT|Digital 3D|2026-12-21|0630,0930,1230,1530,1830,2130
+avengers-doomsday|KIT|Digital 3D|2026-12-22|0630,0930,1230,1530,1830,2130
+avengers-doomsday|KIT|Digital 3D|2026-12-24|0630,0930,1230,1530,1830,2130

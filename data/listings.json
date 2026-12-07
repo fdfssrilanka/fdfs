@@ -1,35 +1,5 @@
 [
   {
-    "movieId": "eap-maatrubhumi-may-war-rest-in-peace-hindi",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/maatrubhumi-may-war-rest-in-peace-hindi"
-  },
-  {
-    "movieId": "eap-manithee-the-fire-bird-tamil",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/manithee-the-fire-bird-tamil"
-  },
-  {
-    "movieId": "scope-hello-kadhal-tamil",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/hello-kadhal-tamil"
-  },
-  {
-    "movieId": "scope-train-tamil",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/train-tamil"
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/maya-bonchi-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/eka-gei-sokari-sinhala"
-  },
-  {
     "movieId": "eap-agini-jaya-2d-sinhala",
     "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/agini-jaya-2d-sinhala"
@@ -45,11 +15,6 @@
     "bookingUrl": "https://eapmovies.com/movies/rahai-jeewithe-sinhala"
   },
   {
-    "movieId": "eap-om-operation-mole-tamil",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/om-operation-mole-tamil"
-  },
-  {
     "movieId": "eap-scene-tamil",
     "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/scene-tamil"
@@ -62,27 +27,12 @@
   {
     "movieId": "scope-ramayana-rise-of-a-legend-hindi",
     "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/ramayana-rise-of-a-legend-tamil"
-  },
-  {
-    "movieId": "scope-ramayana-rise-of-a-legend-hindi",
-    "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/ramayana-rise-of-a-legend-hindi"
   },
   {
     "movieId": "eap-appa-kutty-tamil",
     "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/appa-kutty-tamil"
-  },
-  {
-    "movieId": "scope-kotu-sinhala",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/kotu-sinhala"
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/eda-re-sinhala"
   },
   {
     "movieId": "eap-ayu-sinhala-1809",

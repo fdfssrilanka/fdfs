@@ -218,7 +218,7 @@
       "Action",
       "Thriller"
     ],
-    "runtimeMin": 122,
+    "runtimeMin": 125,
     "certificate": "",
     "releaseDate": "2026-12-04",
     "status": "now_showing",
@@ -262,9 +262,8 @@
     "title": "Hello Kadhal",
     "language": "Tamil",
     "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
     "runtimeMin": 125,
     "certificate": "",
@@ -287,8 +286,11 @@
     "slug": "maatrubhumi-hindi",
     "title": "Maatrubhumi",
     "language": "Hindi",
-    "genres": [],
-    "runtimeMin": null,
+    "genres": [
+      "History",
+      "Action"
+    ],
+    "runtimeMin": 155,
     "certificate": "",
     "releaseDate": "2026-12-04",
     "status": "now_showing",
@@ -330,8 +332,10 @@
     "slug": "ekageyi-sokari-sinhala",
     "title": "Eka Geyi Sokari - එක ගෙයි සොකරි",
     "language": "Sinhala",
-    "genres": [],
-    "runtimeMin": null,
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 110,
     "certificate": "",
     "releaseDate": "",
     "status": "now_showing",
@@ -353,9 +357,7 @@
     "title": "Maya Bonchi - මායා බෝංචි",
     "language": "Sinhala",
     "genres": [
-      "Drama",
-      "Family",
-      "Adventure"
+      "Drama"
     ],
     "runtimeMin": 120,
     "certificate": "",
@@ -373,38 +375,15 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
-    "id": "scope-dune-part-three",
-    "slug": "dune-part-three",
-    "title": "Dune: Part Three",
-    "language": "English",
-    "genres": [
-      "Sci-Fi Epic",
-      "Action"
-    ],
-    "runtimeMin": 135,
-    "certificate": "",
-    "releaseDate": "2026-12-18",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
-    "cast": [
-      "Florence Pugh"
-    ],
-    "director": "Denis Villeneuve",
-    "posterUrl": "/images/posters/dune-part-three.webp",
-    "backdropUrl": "/images/backdrops/dune-part-three.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
-  },
-  {
     "id": "scope-rbo-manon",
     "slug": "rbo-manon",
     "title": "Manon (Rbo)",
     "language": "English",
     "genres": [],
-    "runtimeMin": null,
+    "runtimeMin": 190,
     "certificate": "",
     "releaseDate": "2026-12-12",
-    "status": "coming_soon",
+    "status": "now_showing",
     "featured": false,
     "synopsis": "In the seedy underbelly of 18th-century Paris, money is king. Nothing is sacred – even love itself can be bought for the right price. A native of this hedonistic underworld, Manon is caught between twin desires when she falls in love with the student Des Grieux. Steadfast and devoted, he offers the possibility of an honourable life – but the riches promised by the world of Parisian society remain tempting.",
     "cast": [
@@ -428,7 +407,7 @@
     "runtimeMin": 151,
     "certificate": "",
     "releaseDate": "2026-12-18",
-    "status": "coming_soon",
+    "status": "now_showing",
     "featured": false,
     "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
     "cast": [
@@ -439,6 +418,53 @@
     "posterUrl": "/images/posters/avengers-doomsday.webp",
     "backdropUrl": "/images/backdrops/avengers-doomsday.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=irVNGjRFZGk"
+  },
+  {
+    "id": "scope-dune-part-three",
+    "slug": "dune-part-three",
+    "title": "Dune: Part Three",
+    "language": "English",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "runtimeMin": 150,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
+    "cast": [
+      "Florence Pugh"
+    ],
+    "director": "Denis Villeneuve",
+    "posterUrl": "/images/posters/dune-part-three.webp",
+    "backdropUrl": "/images/backdrops/dune-part-three.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
+  },
+  {
+    "id": "scope-avengers-doomsday-tamil",
+    "slug": "avengers-doomsday-tamil",
+    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "runtimeMin": 151,
+    "certificate": "",
+    "releaseDate": "2026-12-17",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+    "cast": [
+      "Robert Downey Jr.",
+      "Pedro Pascal"
+    ],
+    "director": "Anthony Russo",
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
   },
   {
     "id": "scope-jumanji-open-world",
@@ -460,30 +486,6 @@
     "posterUrl": "/images/posters/jumanji-open-world.webp",
     "backdropUrl": "/images/backdrops/jumanji-open-world.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs"
-  },
-  {
-    "id": "scope-avengers-doomsday-tamil",
-    "slug": "avengers-doomsday-tamil",
-    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Adventure"
-    ],
-    "runtimeMin": 151,
-    "certificate": "",
-    "releaseDate": "2026-12-17",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
-    "cast": [
-      "Robert Downey Jr.",
-      "Pedro Pascal"
-    ],
-    "director": "Anthony Russo",
-    "posterUrl": "",
-    "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
   },
   {
     "id": "scope-makkal-kaavalan-tamil",
@@ -627,6 +629,28 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fA8-gXDoAk8"
   },
   {
+    "id": "eap-om-operation-mole-tamil",
+    "slug": "om-operation-mole-tamil-eap",
+    "title": "O.M Operation Mole",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Crime"
+    ],
+    "runtimeMin": 172,
+    "certificate": "",
+    "releaseDate": "2026-11-20",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
+    "cast": [],
+    "director": "Rajkumar Periasamy",
+    "posterUrl": "/images/posters/om-operation-mole-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/om-operation-mole-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=aGSOpb_6kv8"
+  },
+  {
     "id": "eap-manithee-the-fire-bird-tamil",
     "slug": "manithee-the-fire-bird-tamil-eap",
     "title": "Manithee: The Fire Bird",
@@ -704,28 +728,6 @@
     "posterUrl": "/images/posters/rahai-jeewithe-sinhala-eap.webp",
     "backdropUrl": "/images/backdrops/rahai-jeewithe-sinhala-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=o5nlrvV4oXg"
-  },
-  {
-    "id": "eap-om-operation-mole-tamil",
-    "slug": "om-operation-mole-tamil-eap",
-    "title": "O.M Operation Mole",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Drama",
-      "Crime"
-    ],
-    "runtimeMin": 172,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
-    "cast": [],
-    "director": "Rajkumar Periasamy",
-    "posterUrl": "/images/posters/om-operation-mole-tamil-eap.webp",
-    "backdropUrl": "/images/backdrops/om-operation-mole-tamil-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=aGSOpb_6kv8"
   },
   {
     "id": "eap-scene-tamil",

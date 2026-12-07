@@ -108,6 +108,38 @@ export function artworkMatches(slug: string, url: string): boolean {
   return file.includes(key(slug.replace(/-(sinhala|tamil|hindi|english|telugu|malayalam)$/, "")).slice(0, 6));
 }
 
+
+/**
+ * data/raw/scope.txt: the sessions page as read in a normal browser session, used only while the plain
+ * request is challenged by Cloudflare. Same fields the live page gives, one line per movie/cinema/format/date.
+ */
+async function snapshotSessions(): Promise<any[]> {
+  let text: string;
+  try {
+    text = await readFile(path.join(process.cwd(), "data", "raw", "scope.txt"), "utf8");
+  } catch {
+    return [];
+  }
+  const taken = text.match(/^SNAPSHOT (\S+)/)?.[1] ?? "unknown date";
+  const movies = new Map<string, any>();
+  const sessions: any[] = [];
+  let part = "";
+  for (const line of text.split("\n").slice(1)) {
+    if (line.startsWith("MOVIES") || line.startsWith("SESSIONS")) { part = line.slice(0, 3); continue; }
+    const f = line.split("|");
+    if (part === "MOV" && f.length >= 3) {
+      const minutes = +f[2] || 0;
+      movies.set(f[0], { slug: f[0], genres: f[1] ? f[1].split("/") : [], duration: { hours: Math.floor(minutes / 60), minutes: minutes % 60 }, rating: f[3] || undefined });
+    } else if (part === "SES" && f.length === 5) {
+      for (const hhmm of f[4].split(",")) {
+        sessions.push({ Cinema_strID: f[1], Session_strStatus: "O", date: f[3], date_time: `${f[3]}T${hhmm.slice(0, 2)}:${hhmm.slice(2)}:00`, experience_name: f[2], movie_data: movies.get(f[0]) ?? { slug: f[0], genres: [], duration: { hours: 0, minutes: 0 } } });
+      }
+    }
+  }
+  console.warn(`Scope: using the browser snapshot taken ${taken} (${sessions.length} sessions)`);
+  return sessions;
+}
+
 export async function scrape() {
   const nowHtml = await get(`${BASE}/movies/now-showing`);
   const soonHtml = await get(`${BASE}/movies/coming-soon`);
@@ -125,8 +157,9 @@ export async function scrape() {
     const page = await get(`${BASE}/movies/${nowSlugs[0]}/showtimes`);
     sessions = extractArray(page, "sessionList");
   } catch (err) {
-    blocked = true;
-    console.warn(`Scope showtimes unavailable, continuing without them: ${(err as Error).message}`);
+    console.warn(`Scope showtimes unavailable live: ${(err as Error).message}`);
+    sessions = await snapshotSessions();
+    blocked = !sessions.length;
   }
   // Genres, runtime and certificate only come with the sessions, so keep the last known values.
   const previous = new Map<string, Movie>();
