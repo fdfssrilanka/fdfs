@@ -53,7 +53,7 @@ export const ALSO_KNOWN_AS: Record<string, string[]> = {
   "nfc-tarzan-kegalle": ["New Tarzan Cinema Kegalle", "Tarzen Cinema Kegalle"],
   "nfc-c-k-kirindiwela": ["CK Cinema Kirindiwela"],
   "nfc-s-k-matara": ["SK Cinema Matara"],
-  "eap-willmax": ["Wilmax Anuradhapura"],
+  "eap-willmax": ["Wilmax Anuradhapura", "Will Max Anuradhapura", "Wilmax cinema", "Willmax time table"],
   "eap-sinexpo-3d": ["Cinexpo Kurunegala"],
   "eap-cinemax-3d": ["Ja-Ela Cinemax", "Reality Plaza cinema Ja-ela"],
   "eap-savoy-3d-dolby-atmos": ["Savoy cinema Wellawatte"],
