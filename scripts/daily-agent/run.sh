@@ -32,9 +32,15 @@ LOG="$LOGS/$(TZ=Asia/Colombo date +%F).log"
   fi
 
   PROMPT="$(cat scripts/daily-agent/prompt.md)"
-  [ "${FDFS_DRY_RUN:-0}" = "1" ] && PROMPT="FDFS_DRY_RUN=1 is set: this is a dry run, do not commit or push.
+  if [ "${FDFS_DRY_RUN:-0}" = "1" ]; then
+    PROMPT="THIS IS A DRY RUN: do not commit or push.
 
 $PROMPT"
+  else
+    PROMPT="THIS IS A REAL RUN, not a dry run: after the checks pass, commit and push as described in step 6.
+
+$PROMPT"
+  fi
 
   # Allowlist instead of skipping permissions: files, git, the update script, read-only helpers and the Chrome tools.
   TOOLS="Read,Write,Edit,Glob,Grep,ToolSearch,Bash(git:*),Bash(npm run update-data:*),Bash(node:*),Bash(curl:*),Bash(awk:*),Bash(date:*),Bash(TZ=Asia/Colombo date:*),Bash(tail:*),Bash(head:*),Bash(ls:*),Bash(wc:*),Bash(cat:*),mcp__claude-in-chrome"
