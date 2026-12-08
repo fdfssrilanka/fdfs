@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import LegalPage, { Contact, H2 } from "@/components/LegalPage";
+import { GTM_ID } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Cookie Policy | fdfs.lk",
@@ -30,7 +31,7 @@ export default function Cookies() {
       <p>A cookie is a small file a website places in your browser. Local storage is similar: a small piece of data kept by your browser for the site. Both can remember choices between visits.</p>
 
       <H2 id="ours">What we store</H2>
-      <p>fdfs.lk sets <strong>no tracking or advertising cookies of its own</strong>. It uses browser local storage for three preferences:</p>
+      <p>fdfs.lk sets <strong>no tracking or advertising cookies of its own</strong>{GTM_ID ? " (Google Analytics, listed below, sets its own)" : ""}. It uses browser local storage for three preferences:</p>
       <div className="mt-4 overflow-x-auto rounded-xl border border-line">
         <table className="w-full min-w-[32rem] text-left text-sm">
           <thead className="bg-surface text-xs uppercase tracking-wider text-muted">
@@ -47,6 +48,7 @@ export default function Cookies() {
 
       <H2 id="third">Third parties</H2>
       <ul>
+        {GTM_ID && <li><strong>Google Analytics</strong> sets cookies named _ga and _ga_ followed by letters and numbers, kept for up to two years, to tell visits apart and count pages and clicks. They are not set for visitors in the European Economic Area, the UK and Switzerland.</li>}
         <li><strong>Cloudflare</strong> may set technical cookies to keep the site secure and working, for example to tell real visitors from automated traffic.</li>
         <li><strong>Google AdSense</strong>, when ads are switched on, may set advertising cookies or use similar identifiers to show and measure ads. In regions that require it, Google asks for your consent first.</li>
         <li><strong>YouTube</strong> (youtube-nocookie.com) may set cookies once you press play on a trailer.</li>
@@ -57,6 +59,7 @@ export default function Cookies() {
       <ul>
         <li>Remove saved items and your city choice by clearing the site&apos;s data in your browser settings.</li>
         <li>Block or delete cookies in your browser settings. The site still works; you may need to choose your city each visit.</li>
+        {GTM_ID && <li>Stop Google Analytics with the browser add-on at <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">tools.google.com/dlpage/gaoptout</a>.</li>}
         <li>Manage Google ads personalisation at <a href="https://adssettings.google.com" rel="noopener noreferrer">adssettings.google.com</a>.</li>
       </ul>
 

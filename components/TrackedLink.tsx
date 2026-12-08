@@ -12,6 +12,7 @@ export default function TrackedLink({ href, track, children, onClick, onAuxClick
   return (
     <a
       {...rest}
+      data-tracked=""
       href={href}
       target="_blank"
       rel="noopener"

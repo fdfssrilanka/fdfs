@@ -4,4 +4,7 @@ export const host = (url: string) => new URL(url).hostname.replace(/^www\./, "")
 
 /** Public contact address shown on the legal pages. Set NEXT_PUBLIC_CONTACT_EMAIL; nothing is shown while it is empty. */
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
-export const LEGAL_UPDATED = "21 October 2026";
+/** Google Tag Manager container (GTM-XXXXXXX). Google Analytics runs from inside it. Set NEXT_PUBLIC_GTM_ID to "off" to load nothing; the analytics wording on the legal pages follows this. */
+const gtm = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-TG6DLS2K";
+export const GTM_ID = gtm === "off" ? "" : gtm;
+export const LEGAL_UPDATED = "8 December 2026";

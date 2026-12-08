@@ -19,10 +19,13 @@ export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-"
 export const getMovies = () => M;
 export const getMovie = (slug: string) => M.find((m) => m.slug === slug);
 export const getMovieById = (id: string) => M.find((m) => m.id === id);
-export const getNowShowing = () => M.filter((m) => m.status === "now_showing");
+/** Now showing first, newest release first within each group, so films that just opened lead the rows. Films with no release date go last. */
+const newestFirst = (list: Movie[]) =>
+  [...list].sort((a, b) => Number(a.status !== "now_showing") - Number(b.status !== "now_showing") || (b.releaseDate || "").localeCompare(a.releaseDate || ""));
+export const getNowShowing = () => newestFirst(M.filter((m) => m.status === "now_showing"));
 export const getComingSoon = () => M.filter((m) => m.status === "coming_soon");
 export const getFeatured = () => M.filter((m) => m.featured);
-export const getMoviesByLanguage = (lang: string) => M.filter((m) => m.language.toLowerCase() === lang.toLowerCase());
+export const getMoviesByLanguage = (lang: string) => newestFirst(M.filter((m) => m.language.toLowerCase() === lang.toLowerCase()));
 export const getLanguages = () => [...new Set(M.map((m) => m.language).filter(Boolean))];
 
 export const getCinema = (id: string) => C.find((c) => c.id === id);

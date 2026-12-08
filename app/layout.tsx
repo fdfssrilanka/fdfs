@@ -3,6 +3,8 @@ import { Figtree, League_Gothic } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import AdBanner from "@/components/AdBanner";
+import Analytics from "@/components/Analytics";
+import ClickTracker from "@/components/ClickTracker";
 import CityProvider from "@/components/CityProvider";
 import FavoritesProvider from "@/components/FavoritesProvider";
 import Footer from "@/components/Footer";
@@ -72,6 +74,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
       <body className="min-h-dvh antialiased">
         <JsonLd data={siteStructuredData} />
+        <Analytics />
+        <ClickTracker />
         {process.env.NEXT_PUBLIC_ADSENSE_CLIENT && (
           <Script async strategy="afterInteractive" crossOrigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT}`} />
         )}
