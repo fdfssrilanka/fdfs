@@ -12,8 +12,9 @@ import HeartButton from "@/components/HeartButton";
 import JsonLd from "@/components/JsonLd";
 import TheatreMovies from "@/components/TheatreMovies";
 import Link from "next/link";
-import { getCinema, getMovieById, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
-import { formatLkr, formatTime, shortDate, todayInColombo } from "@/lib/format";
+import { getCinema, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
+import { formatLkr, shortDate } from "@/lib/format";
+import { timetable } from "@/lib/timetable";
 import { ALSO_KNOWN_AS, joinList, theatreNames } from "@/lib/seo";
 import { getChainForTheatre } from "@/lib/chains";
 import { host, SITE_URL } from "@/lib/site";
@@ -21,19 +22,6 @@ import { t } from "@/lib/i18n";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => getTheatres().map((x) => ({ slug: x.slug }));
-
-/** Today's sessions at a theatre (or the first day after today that has any), grouped by film: what a searcher for "show time today" wants to read. */
-function timetable(theatreId: string) {
-  const today = todayInColombo();
-  const all = getShowtimesForTheatre(theatreId).filter((s) => s.date >= today).sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time));
-  const date = all[0]?.date;
-  const byFilm = new Map<string, string[]>();
-  for (const s of all.filter((x) => x.date === date)) {
-    const title = getMovieById(s.movieId)?.title;
-    if (title) byFilm.set(title, [...(byFilm.get(title) ?? []), formatTime(s.time)]);
-  }
-  return { date, today, films: [...byFilm].map(([title, times]) => ({ title, times: [...new Set(times)] })) };
-}
 
 const priceSentence = (th: { priceFrom?: number; priceTo?: number; priceAsOf?: string }, short: string) =>
   th.priceFrom
@@ -128,7 +116,7 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
       </p>
       {th.details && !specs.length && <p className="mt-2 text-sm font-semibold text-ink/80">{th.details}</p>}
       {(ALSO_KNOWN_AS[th.id] ?? []).length > 0 && <p className="mt-2 text-sm text-muted">Also searched as: {(ALSO_KNOWN_AS[th.id] ?? []).join(" · ")}</p>}
-      {getTown(th) && <p className="mt-2 text-sm"><Link href={`/areas/${slugify(getTown(th)!)}`} className="text-link underline underline-offset-2">All film halls and cinemas in {getTown(th)}</Link></p>}
+      {getTown(th) && <p className="mt-2 text-sm"><Link href={`/film-halls/${slugify(getTown(th)!)}`} className="text-link underline underline-offset-2">All film halls and cinemas in {getTown(th)}</Link></p>}
       {getChainForTheatre(th) && <p className="mt-2 text-sm"><Link href={`/cinemas/${getChainForTheatre(th)!.slug}`} className="text-link underline underline-offset-2">All {getChainForTheatre(th)!.name} locations</Link></p>}
       <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold">
         <HeartButton id={th.id} name={th.name} label className="border border-line px-4" />

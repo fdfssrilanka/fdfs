@@ -32,7 +32,7 @@ export default function TheatresNearYou({ theatres, chains, cities }: { theatres
         <button onClick={locate} disabled={locating} className="inline-flex min-h-9 items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-link hover:underline disabled:opacity-60">
           <LocateFixed className="size-4" aria-hidden /> {locating ? "Locating…" : "Use my location"}
         </button>
-        <Link href={city ? `/cities/${city.toLowerCase().replace(/[^a-z0-9]+/g, "-")}` : "/theatres"} className="text-xs font-bold uppercase tracking-wide text-link hover:underline">
+        <Link href={city ? `/film-halls/${city.toLowerCase().replace(/[^a-z0-9]+/g, "-")}` : "/theatres"} className="text-xs font-bold uppercase tracking-wide text-link hover:underline">
           See more theatres
         </Link>
       </div>

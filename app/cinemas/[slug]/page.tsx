@@ -7,7 +7,7 @@ import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
 import TheatreCard from "@/components/TheatreCard";
 import { getChain, getChainMovies, getChains, getChainTheatres } from "@/lib/chains";
-import { getOffersForCinemas, getPremiumFormats, getTag, hasShowtimes, slugify } from "@/lib/data";
+import { getOffersForCinemas, getPremiumFormats, getTag, hasShowtimes, regionSlug, slugify } from "@/lib/data";
 import { regionOf } from "@/lib/geo";
 import { joinList } from "@/lib/seo";
 
@@ -45,7 +45,7 @@ export default async function ChainPage({ params }: { params: Promise<{ slug: st
       <p className="mb-10 text-sm">
         By city:{" "}
         {regions.map((r, i) => (
-          <span key={r}>{i > 0 && " · "}<Link href={`/cities/${slugify(r)}`} className="text-link underline underline-offset-2">Cinemas in {r}</Link></span>
+          <span key={r}>{i > 0 && " · "}<Link href={`/film-halls/${regionSlug(r)}`} className="text-link underline underline-offset-2">Cinemas in {r}</Link></span>
         ))}
       </p>
       {movies.length > 0 && (

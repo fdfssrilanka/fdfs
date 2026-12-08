@@ -1,7 +1,7 @@
 import { mkdir, writeFile, access, readFile } from "node:fs/promises";
 import path from "node:path";
 import { download } from "./lib/http";
-import { toWebp } from "./lib/images";
+import { ensureSmallPoster, toWebp } from "./lib/images";
 import * as scope from "./scrapers/scope";
 import * as eap from "./scrapers/eap";
 import * as pvr from "./scrapers/pvr";
@@ -29,6 +29,7 @@ const exists = (p: string) => access(p).then(() => true, () => false);
 async function localImage(url: string, dir: "posters" | "backdrops" | "offers", slug: string): Promise<string> {
   if (!url) return "";
   const webp = path.join(IMG, dir, `${slug}.webp`);
+  if (dir === "posters" && (await exists(webp))) await ensureSmallPoster(webp);
   if (!(await exists(webp))) {
     await mkdir(path.dirname(webp), { recursive: true });
     const ext = path.extname(new URL(url).pathname).toLowerCase() || ".jpg";

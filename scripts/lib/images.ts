@@ -1,4 +1,4 @@
-import { rm } from "node:fs/promises";
+import { access, rm } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -13,5 +13,13 @@ export async function toWebp(file: string, kind: keyof typeof SIZES): Promise<st
   const { rename } = await import("node:fs/promises");
   await rename(`${out}.tmp`, out);
   if (path.resolve(out) !== path.resolve(file)) await rm(file, { force: true });
+  if (kind === "posters") await ensureSmallPoster(out);
   return out;
+}
+
+/** The 200px copy of a poster (name.w200.webp) that lib/image-loader.ts serves to phones and 1x screens. Skipped if it already exists. */
+export async function ensureSmallPoster(webp: string): Promise<void> {
+  const small = webp.replace(/\.webp$/, ".w200.webp");
+  if (await access(small).then(() => true, () => false)) return;
+  await sharp(webp).resize({ width: 200, withoutEnlargement: true }).webp({ quality: 66 }).toFile(small);
 }

@@ -30,7 +30,7 @@ export default function ContactNumbersPage() {
       </p>
       {cities.map((c) => (
         <section key={c.slug} id={c.slug} className="mb-8 scroll-mt-24">
-          <h2 className="mb-3 text-xl font-extrabold"><Link href={`/cities/${c.slug}`} className="hover:text-accent">Cinemas in {c.name}</Link></h2>
+          <h2 className="mb-3 text-xl font-extrabold"><Link href={`/film-halls/${c.slug}`} className="hover:text-accent">Cinemas in {c.label}</Link></h2>
           <div className="overflow-x-auto rounded-xl border border-line">
             <table className="w-full min-w-[34rem] text-left text-sm">
               <thead className="text-xs uppercase tracking-wider text-muted">

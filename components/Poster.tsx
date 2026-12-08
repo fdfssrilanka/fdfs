@@ -5,7 +5,7 @@ export default function Poster({ src, title, sizes = "200px", priority = false, 
   return (
     <div className="relative aspect-[2/3] w-full overflow-hidden bg-surface-2">
       {src ? (
-        <Image src={src} alt={`${title} poster`} fill sizes={sizes} priority={priority} loading={eager && !priority ? "eager" : undefined} className="object-cover" />
+        <Image src={src} alt={`${title} poster`} fill sizes={sizes} priority={priority} fetchPriority={priority ? "high" : undefined} loading={eager && !priority ? "eager" : undefined} className="object-cover" />
       ) : (
         <div className="flex h-full items-center justify-center p-3 text-center text-sm font-bold text-muted">{title}</div>
       )}

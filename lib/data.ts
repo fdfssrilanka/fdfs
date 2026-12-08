@@ -20,7 +20,7 @@ export const getMovies = () => M;
 export const getMovie = (slug: string) => M.find((m) => m.slug === slug);
 export const getMovieById = (id: string) => M.find((m) => m.id === id);
 /** Now showing first, newest release first within each group, so films that just opened lead the rows. Films with no release date go last. */
-const newestFirst = (list: Movie[]) =>
+export const newestFirst = (list: Movie[]) =>
   [...list].sort((a, b) => Number(a.status !== "now_showing") - Number(b.status !== "now_showing") || (b.releaseDate || "").localeCompare(a.releaseDate || ""));
 export const getNowShowing = () => newestFirst(M.filter((m) => m.status === "now_showing"));
 export const getComingSoon = () => M.filter((m) => m.status === "coming_soon");
@@ -33,7 +33,11 @@ export const getTheatres = () => T;
 export const getTheatre = (slug: string) => T.find((t) => t.slug === slug);
 export const getTheatreById = (id: string) => T.find((t) => t.id === id);
 // "Cities" are regions: Colombo includes its suburbs (Wellawatte, Rajagiriya, Dehiwala...).
-export const getCities = () => [...new Set(T.map((t) => regionOf(t.city)))].sort().map((name) => ({ name, slug: slugify(name) }));
+// Spelling people use in the address and in searches ("ja ela cinema"); the data keeps the cinema sites' own "Jaela".
+const REGION_LABEL: Record<string, string> = { Jaela: "Ja-Ela" };
+export const regionLabel = (name: string) => REGION_LABEL[name] ?? name;
+export const regionSlug = (name: string) => slugify(regionLabel(name));
+export const getCities = () => [...new Set(T.map((t) => regionOf(t.city)))].sort().map((name) => ({ name, label: regionLabel(name), slug: regionSlug(name) }));
 export const getCity = (slug: string) => getCities().find((c) => c.slug === slug);
 export const getTheatresByCity = (city: string) => T.filter((t) => regionOf(t.city) === city);
 
@@ -94,7 +98,7 @@ export function getTown(t: Theatre): string | null {
   if (!raw || /^colombo\b/i.test(raw)) return null;
   const name = TOWN_FIX[raw.toLowerCase().replace(/[^a-z]/g, "")] ?? raw;
   // The region pages already cover a district or city by its own name.
-  if (getCities().some((c) => c.name.toLowerCase() === name.toLowerCase())) return null;
+  if (getCities().some((c) => [c.name, c.label].some((n) => n.toLowerCase() === name.toLowerCase()))) return null;
   return name;
 }
 

@@ -84,7 +84,7 @@ export default function Home() {
         <div className="max-w-3xl space-y-3 text-sm leading-relaxed text-ink/80">
           <h2 className="text-base font-extrabold uppercase tracking-wide text-ink sm:text-lg">Now showing movies in Sri Lanka</h2>
           <p>
-            fdfs.lk lists movie showtimes for cinemas across Sri Lanka, from <Link href="/cities/colombo" className="text-link underline underline-offset-2">cinemas in Colombo</Link> to
+            fdfs.lk lists movie showtimes for cinemas across Sri Lanka, from <Link href="/film-halls/colombo" className="text-link underline underline-offset-2">cinemas in Colombo</Link> to
             Kandy, Negombo and more. See which new movies are on today, compare movie times by theatre, and go straight to the cinema to book.
           </p>
           <p>
@@ -97,7 +97,7 @@ export default function Home() {
             <Link href="/book-movie-tickets" className="text-link underline underline-offset-2">how to book movie tickets online</Link>.
           </p>
           <p>
-            Looking for a particular hall? See <Link href="/areas" className="text-link underline underline-offset-2">film halls by town</Link>,{" "}
+            Looking for a particular hall? See <Link href="/film-halls" className="text-link underline underline-offset-2">film halls by city and town</Link>,{" "}
             {getChains().map((c) => (
               <span key={c.slug}><Link href={`/cinemas/${c.slug}`} className="text-link underline underline-offset-2">{c.name}</Link>, </span>
             ))}

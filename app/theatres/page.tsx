@@ -17,7 +17,7 @@ export default function TheatresPage() {
     <div className="mx-auto max-w-7xl px-4 py-8">
       <PageIntro h1="Cinema halls and movie theatres in Sri Lanka">Find a city cinema by town, with addresses, premium formats and links to showtimes and online booking.</PageIntro>
       <p className="mb-8 max-w-3xl text-sm leading-loose">
-        Browse <Link href="/areas" className="text-link underline underline-offset-2">film halls by town</Link>,{" "}
+        Browse <Link href="/film-halls" className="text-link underline underline-offset-2">film halls by city and town</Link>,{" "}
         {getChains().map((c) => (
           <span key={c.slug}><Link href={`/cinemas/${c.slug}`} className="text-link underline underline-offset-2">{c.name}</Link>, </span>
         ))}
@@ -26,7 +26,7 @@ export default function TheatresPage() {
       <TheatresNearYou theatres={getTheatres()} chains={Object.fromEntries(getTheatres().map((x) => [x.cinemaId, getCinema(x.cinemaId)?.name ?? ""]))} cities={getCities().map((c) => c.name)} />
       {getCities().map((c) => (
         <section key={c.slug} className="mb-8">
-          <h2 className="mb-3 text-xl font-extrabold"><Link href={`/cities/${c.slug}`} className="hover:text-accent">{c.name}</Link></h2>
+          <h2 className="mb-3 text-xl font-extrabold"><Link href={`/film-halls/${c.slug}`} className="hover:text-accent">{c.label}</Link></h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {getTheatresByCity(c.name).map((x) => (
               <TheatreCard key={x.id} theatre={x} chain={getCinema(x.cinemaId)?.name} />
