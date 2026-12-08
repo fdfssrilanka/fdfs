@@ -41,6 +41,7 @@ export default function Home() {
   const next = [...soon].filter((m) => m.releaseDate).sort((a, b) => a.releaseDate.localeCompare(b.releaseDate))[0];
   const promos: Promo[] = [
     { icon: "ticket", lead: `${now.length} movies now showing`, text: "Pick a movie to see every theatre and showtime.", href: "/movies" },
+    { icon: "ticket", lead: "Show times today", text: "Every cinema in Sri Lanka, by city.", href: "/showtimes/today" },
     ...now.filter((m) => m.trailerUrl).slice(0, 3).map((m) => ({ icon: "ticket" as const, lead: `Get tickets for ${m.title}`, text: `${m.language} · see showtimes at every cinema`, href: `/movies/${m.slug}#showtimes` })),
     ...(imaxMovie && imaxTheatre ? [{ icon: "imax" as const, lead: "In IMAX with Laser:", text: `${imaxMovie.title.replace(/\s*-\s*IMAX$/i, "")} at ${imaxTheatre.name.replace("Multiplex - ", "")}`, href: `/movies/${imaxMovie.slug}#showtimes` }] : []),
     ...(next ? [{ icon: "soon" as const, lead: "Coming soon:", text: `${next.title} · ${formatReleaseDate(next.releaseDate)}`, href: `/movies/${next.slug}` }] : []),
@@ -85,6 +86,9 @@ export default function Home() {
           <p>
             fdfs.lk lists movie showtimes for cinemas across Sri Lanka, from <Link href="/cities/colombo" className="text-link underline underline-offset-2">cinemas in Colombo</Link> to
             Kandy, Negombo and more. See which new movies are on today, compare movie times by theatre, and go straight to the cinema to book.
+          </p>
+          <p>
+            See <Link href="/showtimes/today" className="text-link underline underline-offset-2">movie show times today</Link> and <Link href="/showtimes/tomorrow" className="text-link underline underline-offset-2">tomorrow</Link> for every cinema, or compare <Link href="/ticket-prices" className="text-link underline underline-offset-2">cinema ticket prices</Link>.
           </p>
           <p>
             Browse <Link href="/language/tamil" className="text-link underline underline-offset-2">Tamil movies</Link>, <Link href="/language/sinhala" className="text-link underline underline-offset-2">Sinhala films</Link>,{" "}

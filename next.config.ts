@@ -16,6 +16,15 @@ const nextConfig: NextConfig = {
       .map(([from, to]) => ({ source: `/theatres/${from}`, destination: `/theatres/${to}`, permanent: true }))
       // Halls EAP stopped listing when its site relaunched (November 2026); they remain as directory entries.
       .concat([
+        // Addresses people search for, pointed at the page that covers them.
+        { source: "/now-showing", destination: "/movies", permanent: true },
+        { source: "/showtimes", destination: "/showtimes/today", permanent: false },
+        { source: "/sinhala-movies", destination: "/language/sinhala", permanent: true },
+        { source: "/tamil-movies", destination: "/language/tamil", permanent: true },
+        { source: "/english-movies", destination: "/language/english", permanent: true },
+        { source: "/hindi-movies", destination: "/language/hindi", permanent: true },
+        { source: "/book-movie-tickets-online", destination: "/book-movie-tickets", permanent: true },
+        { source: "/cinemas-near-me", destination: "/theatres", permanent: true },
         { source: "/theatres/savoy-premiere-roxy-cinema-wellawatte", destination: "/theatres/savoy-premier", permanent: true },
         { source: "/theatres/samantha-2d-dematagoda", destination: "/theatres/samantha-dematagoda", permanent: true },
         // Movies whose cinema changed the page name for the same film.

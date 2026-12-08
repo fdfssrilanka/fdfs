@@ -28,5 +28,5 @@ launchctl bootout gui/$(id -u)/com.fdfs.daily-agent
 rm ~/Library/LaunchAgents/com.fdfs.daily-agent.plist
 ```
 
-Not covered: BookMyShow (Lite, PVR, Regal and Cine City times) still comes from the hand-collected
-`data/raw/bookmyshow.txt`; the agent only reports when it is stale.
+BookMyShow (Lite, PVR, Regal, Cine City and other halls, plus ticket prices) is re-read in Chrome each run. Films and venues the importer
+has no mapping for are skipped and listed in the report; add them to `scripts/scrapers/bookmyshow.ts` by hand.

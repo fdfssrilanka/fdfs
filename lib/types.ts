@@ -50,6 +50,10 @@ export interface Theatre {
   confirmed?: boolean;
   /** Where tickets for this theatre can be booked online, when it has an online booking page. */
   bookingUrl?: string;
+  /** Lowest listed ticket price in LKR across the sessions seen, with the priciest session's lowest price, and the date the prices were read (from the BookMyShow snapshot). */
+  priceFrom?: number;
+  priceTo?: number;
+  priceAsOf?: string;
 }
 
 export interface Showtime {

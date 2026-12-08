@@ -18,6 +18,16 @@ export function formatTimeShort(t: string) {
   return `${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")}${h < 12 ? "a" : "p"}`;
 }
 
+export const addDays = (date: string, n: number) => new Date(Date.parse(`${date}T12:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
+
+export const formatLkr = (n: number) => `Rs ${n.toLocaleString("en-US")}`;
+
+/** "Mon 8 Dec" */
+export function shortDate(date: string) {
+  const p = dateParts(date);
+  return `${p.day} ${p.num} ${p.month}`;
+}
+
 export const isPast = (date: string, time: string, now: { date: string; time: string }) =>
   date < now.date || (date === now.date && time <= now.time);
 

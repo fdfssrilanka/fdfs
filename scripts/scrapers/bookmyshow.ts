@@ -75,6 +75,7 @@ export interface BmsResult { added: number; theatresWith: number; skippedHasOwnT
 
 /** Adds BookMyShow showtimes (with prices) for theatres that have none yet, creating the few theatres we were missing. Mutates both arrays. */
 export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: Movie[], file = new URL("../../data/raw/bookmyshow.txt", import.meta.url)): BmsResult {
+  for (const t of theatres) { delete t.priceFrom; delete t.priceTo; delete t.priceAsOf; }
   const text = readFileSync(file, "utf8").split("\n");
   const snapshotDate = text[0]?.match(/^SNAPSHOT (\d{4}-\d{2}-\d{2})/)?.[1];
   const today = colomboDateTime().date;
@@ -125,6 +126,7 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
   const touched = new Set<string>();
   const unmatched = new Set<string>();
   const skipped = new Set<string>();
+  const prices = new Map<string, { from: number; to: number }>();
 
   const theatreFor = (v: { code: string; name: string; lat: string; lng: string }): Theatre | undefined => {
     const known = VENUE_TO_THEATRE[v.code];
@@ -138,10 +140,17 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
     const [mi, vi, gi] = key.split(".");
     const [times, days] = rest.split("@");
     const movie = movies.get(mi)!;
-    const movieId = MOVIE_TO_ID[movie.slug];
-    if (!movieId || !movieList.some((candidate) => candidate.id === movieId)) { unmatched.add(movie.slug); continue; }
     const venue = venues.get(vi)!;
     const th = theatreFor(venue);
+    // Ticket prices are noted for every venue we can match, including halls whose own site supplies the times.
+    if (th) {
+      for (const t of times.split(",")) {
+        const p = Number(t.split(":")[1]?.split("-")[0]);
+        if (p > 0) { const r = prices.get(th.id); prices.set(th.id, r ? { from: Math.min(r.from, p), to: Math.max(r.to, p) } : { from: p, to: p }); }
+      }
+    }
+    const movieId = MOVIE_TO_ID[movie.slug];
+    if (!movieId || !movieList.some((candidate) => candidate.id === movieId)) { unmatched.add(movie.slug); continue; }
     if (!th) continue;
     if (hasOwn.has(th.id)) { skipped.add(th.id); continue; }
     const format = /3D$/.test(groups.get(gi) ?? "") ? "3D" : "2D";
@@ -160,6 +169,10 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
       }
     }
     touched.add(th.id);
+  }
+  for (const [id, r] of prices) {
+    const t = byId.get(id);
+    if (t) { t.priceFrom = r.from; t.priceTo = r.to; t.priceAsOf = snapshotDate; }
   }
   for (const id of touched) {
     const t = byId.get(id)!;

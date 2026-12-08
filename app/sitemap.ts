@@ -12,6 +12,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const u = (path: string, priority: number, fresh = true) => ({ url: `${SITE_URL}${path}`, priority, ...(fresh ? { lastModified } : {}) });
   return [
     u("/", 1),
+    u("/showtimes/today", 0.9),
+    u("/showtimes/tomorrow", 0.8),
+    u("/ticket-prices", 0.8),
     u("/movies", 0.9),
     u("/theatres", 0.8),
     u("/areas", 0.6),

@@ -28,11 +28,11 @@ export default function Footer() {
           <Logo />
           <p className="mt-3 text-sm text-muted">{getNowShowing().length} movies now showing across Sri Lanka.</p>
         </div>
-        <Col title="Movies" links={[{ label: t("row.nowShowing"), href: "/movies" }, { label: t("row.comingSoon"), href: "/coming-soon" }, { label: "New releases by month", href: "/new-releases" }, ...getGenrePages().slice(0, 4).map((g) => ({ label: `${g.name} movies`, href: `/genres/${g.slug}` }))]} />
+        <Col title="Movies" links={[{ label: "Show times today", href: "/showtimes/today" }, { label: "Show times tomorrow", href: "/showtimes/tomorrow" }, { label: t("row.nowShowing"), href: "/movies" }, { label: t("row.comingSoon"), href: "/coming-soon" }, { label: "New releases by month", href: "/new-releases" }, ...getGenrePages().slice(0, 4).map((g) => ({ label: `${g.name} movies`, href: `/genres/${g.slug}` }))]} />
         <Col title="Theatres" links={[{ label: "All theatres", href: "/theatres" }, { label: "Film halls by town", href: "/areas" }, ...getChains().map((c) => ({ label: c.name, href: `/cinemas/${c.slug}` })), { label: "Cinema contact numbers", href: "/cinema-contact-numbers" }]} />
         <Col title="Cities" wide className="col-span-2 sm:col-span-3 lg:col-span-1" links={cities.map((c) => ({ label: c.name, href: `/cities/${c.slug}` }))} />
         <Col title="Languages" links={["Tamil", "Sinhala", "English", "Hindi"].map((l) => ({ label: l, href: `/language/${l.toLowerCase()}` }))} />
-        <Col title="More" links={[{ label: "Book movie tickets", href: "/book-movie-tickets" }, { label: "Current showtimes list (CSV)", href: "/showtimes.csv" }, { label: "IMAX cinemas", href: "/imax" }, { label: "Cinema experiences", href: "/experiences" }, { label: "Special offers", href: "/offers" }, { label: "About fdfs.lk", href: "/about" }]} />
+        <Col title="More" links={[{ label: "Cinema ticket prices", href: "/ticket-prices" }, { label: "Book movie tickets", href: "/book-movie-tickets" }, { label: "Current showtimes list (CSV)", href: "/showtimes.csv" }, { label: "IMAX cinemas", href: "/imax" }, { label: "Cinema experiences", href: "/experiences" }, { label: "Special offers", href: "/offers" }, { label: "About fdfs.lk", href: "/about" }]} />
       </div>
       <div className="border-t border-line py-4 text-center text-xs text-muted">
         <p className="px-4">{t("footer.disclaimer")}</p>

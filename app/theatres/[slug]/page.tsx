@@ -12,7 +12,8 @@ import HeartButton from "@/components/HeartButton";
 import JsonLd from "@/components/JsonLd";
 import TheatreMovies from "@/components/TheatreMovies";
 import Link from "next/link";
-import { getCinema, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
+import { getCinema, getMovieById, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
+import { formatLkr, formatTime, shortDate, todayInColombo } from "@/lib/format";
 import { ALSO_KNOWN_AS, joinList, theatreNames } from "@/lib/seo";
 import { getChainForTheatre } from "@/lib/chains";
 import { host, SITE_URL } from "@/lib/site";
@@ -21,19 +22,45 @@ import { t } from "@/lib/i18n";
 export const dynamicParams = false;
 export const generateStaticParams = () => getTheatres().map((x) => ({ slug: x.slug }));
 
+/** Today's sessions at a theatre (or the first day after today that has any), grouped by film: what a searcher for "show time today" wants to read. */
+function timetable(theatreId: string) {
+  const today = todayInColombo();
+  const all = getShowtimesForTheatre(theatreId).filter((s) => s.date >= today).sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time));
+  const date = all[0]?.date;
+  const byFilm = new Map<string, string[]>();
+  for (const s of all.filter((x) => x.date === date)) {
+    const title = getMovieById(s.movieId)?.title;
+    if (title) byFilm.set(title, [...(byFilm.get(title) ?? []), formatTime(s.time)]);
+  }
+  return { date, today, films: [...byFilm].map(([title, times]) => ({ title, times: [...new Set(times)] })) };
+}
+
+const priceSentence = (th: { priceFrom?: number; priceTo?: number; priceAsOf?: string }, short: string) =>
+  th.priceFrom
+    ? `Lowest ticket prices at ${short} run from ${formatLkr(th.priceFrom)}${th.priceTo && th.priceTo > th.priceFrom ? ` to ${formatLkr(th.priceTo)}` : ""} depending on the screen, day and time (as listed on BookMyShow${th.priceAsOf ? ` on ${shortDate(th.priceAsOf)}` : ""}). Confirm the price on the booking page.`
+    : "";
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const th = getTheatre((await params).slug);
   if (!th) return {};
   const { short, title } = theatreNames(th);
   const hasTimes = getShowtimesForTheatre(th.id).length > 0;
   const dirOnly = th.source === "nfc" && !hasTimes;
+  const tt = timetable(th.id);
+  const films = tt.films.slice(0, 3).map((f) => f.title);
   return {
-    title: dirOnly ? `${title} – Cinema in ${th.city}, Sri Lanka | fdfs.lk` : `${title} – Movies Today, Showtimes & Ticket Booking | fdfs.lk`,
-    description: dirOnly
-      ? `${th.name}, a cinema in ${th.address || th.city}${th.details ? ` (${th.details})` : ""}.${th.phone ? ` Call ${th.phone} to ask what's showing.` : ""}`
+    title: dirOnly
+      ? `${title} – Cinema in ${th.city}: Contact Number & Address | fdfs.lk`
       : hasTimes
-      ? `Movies at ${short} today: showtimes, formats and online ticket booking for ${th.name} in ${th.city}.`
-      : `${th.name} in ${th.city}: address, formats and a link to the cinema's own site for showtimes and online ticket booking.`,
+      ? `${title} – Show Times Today, Time Table & Tickets | fdfs.lk`
+      : `${title} – Now Showing, Ticket Booking & Contact | fdfs.lk`,
+    description: dirOnly
+      ? `${th.name}, a cinema in ${th.address || th.city}${th.details ? ` (${th.details})` : ""}.${th.phone ? ` Contact number ${th.phone}: call to ask what's showing.` : ""}`
+      : hasTimes && films.length
+      ? `${short} show times ${tt.date === tt.today ? "today" : shortDate(tt.date!)}: ${joinList(films)}${tt.films.length > 3 ? " and more" : ""}. Time table${th.priceFrom ? `, tickets from ${formatLkr(th.priceFrom)}` : ""} and booking link for ${th.name}, ${th.city}.`
+      : hasTimes
+      ? `Movies at ${short}: show times, time table and online ticket booking for ${th.name} in ${th.city}.`
+      : `${th.name} in ${th.city}: address, contact number, formats and a link to the cinema's own site for show times and online ticket booking.`,
     alternates: { canonical: `/theatres/${th.slug}` },
   };
 }
@@ -52,7 +79,12 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
   const dirOnly = th.source === "nfc" && showtimes.length === 0;
   const place = th.address.toLowerCase().includes(th.city.toLowerCase()) ? th.address : [th.address, th.city].filter(Boolean).join(", ");
 
+  const tt = timetable(th.id);
+  const price = priceSentence(th, short);
   const faq = [
+    ...(tt.films.length ? [{ q: `What time are the shows at ${short} ${tt.date === tt.today ? "today" : `on ${shortDate(tt.date!)}`}?`, a: `${tt.date === tt.today ? "Today" : shortDate(tt.date!)} at ${short}: ${tt.films.slice(0, 6).map((f) => `${f.title} at ${joinList(f.times.slice(0, 5))}`).join("; ")}${tt.films.length > 6 ? "; and more" : ""}. Times are as published by the cinema; confirm on the booking page.` }] : []),
+    ...(price ? [{ q: `How much are tickets at ${short}?`, a: price }] : []),
+    ...(th.phone ? [{ q: `What is the ${short} contact number?`, a: `The phone number for ${th.name} is ${th.phone}.` }] : []),
     ...(movies.length ? [{ q: `What movies are showing at ${short}?`, a: `${short} currently has showtimes for ${joinList(movies.slice(0, 8).map((m) => m.title))}${movies.length > 8 ? " and more" : ""}. Pick a date above to see the times.` }] : []),
     th.source === "nfc" && !th.bookingUrl
       ? { q: `How do I find out what's showing at ${short}?`, a: th.phone ? `${short} doesn't publish showtimes online that we can list. Call ${th.phone} to ask what's on.` : `${short} doesn't publish showtimes online that we can list. Ask the cinema directly.` }
@@ -76,6 +108,7 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
           telephone: th.phone || undefined,
           address: { "@type": "PostalAddress", streetAddress: th.address || undefined, addressLocality: th.city, addressCountry: "LK" },
           hasMap: th.mapsUrl,
+          priceRange: th.priceFrom ? `${formatLkr(th.priceFrom)}${th.priceTo && th.priceTo > th.priceFrom ? ` - ${formatLkr(th.priceTo)}` : ""}` : undefined,
         }}
       />
       <div className="flex flex-wrap items-center gap-3">
@@ -115,6 +148,23 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
 
       <OffersSection offers={getOffersForCinemas([th.cinemaId])} className="mt-8" />
 
+      {tt.films.length > 0 && (
+        <section aria-labelledby="timetable" className="mt-8 rounded-2xl border border-line bg-surface p-4 sm:p-5">
+          <h2 id="timetable" className="text-xl font-extrabold">{short} show times {tt.date === tt.today ? "today" : shortDate(tt.date!)}</h2>
+          <p className="mt-1 text-xs text-muted">Time table for {shortDate(tt.date!)}. Pick another date below.</p>
+          <ul className="mt-3 space-y-2 text-sm">
+            {tt.films.map((f) => (
+              <li key={f.title}><span className="font-bold">{f.title}</span>: <span className="text-ink/80">{f.times.join(" · ")}</span></li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {price && (
+        <section aria-labelledby="prices" className="mt-4 rounded-2xl border border-line p-4 sm:p-5">
+          <h2 id="prices" className="text-base font-extrabold">{short} ticket prices</h2>
+          <p className="mt-1 text-sm text-ink/80">{price} <Link href="/ticket-prices" className="text-link underline underline-offset-2">Compare cinema ticket prices</Link></p>
+        </section>
+      )}
       <h2 className="mb-1 mt-10 text-xl font-extrabold">Movies at {short} today</h2>
       {showtimes.length > 0 ? (
         <TheatreMovies movies={movies} showtimes={showtimes} />
