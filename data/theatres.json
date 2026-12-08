@@ -330,7 +330,8 @@
     "specs": [
       "9 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "jp-kandy",
@@ -528,7 +529,8 @@
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "chelva-jaffna",
@@ -626,7 +628,7 @@
   },
   {
     "id": "nfc-majestic-city",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "majestic-city",
     "name": "Majestic City",
     "city": "Colombo",
@@ -643,11 +645,11 @@
     ],
     "phone": "+94769371960",
     "details": "3 screens · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-vijayanthi-kaduwela",
@@ -679,7 +681,7 @@
   },
   {
     "id": "nfc-ritz-borella",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "ritz-borella",
     "name": "Ritz Borella",
     "city": "Colombo",
@@ -695,11 +697,11 @@
     ],
     "phone": "+94112695384",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-rio-colombo",
@@ -765,7 +767,7 @@
   },
   {
     "id": "nfc-regal-dematagoda",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "regal-dematagoda",
     "name": "Regal Dematagoda",
     "city": "Colombo",
@@ -782,11 +784,11 @@
     ],
     "phone": "+94723535530",
     "details": "3 screens · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-samantha-dematagoda",
@@ -915,7 +917,7 @@
   },
   {
     "id": "nfc-cinecity-maradana",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "cinecity-maradana",
     "name": "Cinecity Maradana",
     "city": "Colombo",
@@ -932,11 +934,11 @@
     ],
     "phone": "+94115355055",
     "details": "3 screens · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-ruby-maligawatta",
@@ -988,7 +990,7 @@
   },
   {
     "id": "nfc-eros-pamankada",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "eros-pamankada",
     "name": "Eros Pamankada",
     "city": "Colombo",
@@ -1004,7 +1006,6 @@
     ],
     "phone": "+94776770129",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "confirmed": true,
     "specs": [
       "1 Screen",
@@ -1066,7 +1067,7 @@
   },
   {
     "id": "nfc-regal-katubedda",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "regal-katubedda",
     "name": "Regal Katubedda",
     "city": "Colombo",
@@ -1083,11 +1084,11 @@
     ],
     "phone": "+94112183470",
     "details": "3 screens · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-city-cinema",
@@ -1144,7 +1145,7 @@
   },
   {
     "id": "nfc-regal-gampaha",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "regal-gampaha",
     "name": "Regal Gampaha",
     "city": "Gampaha",
@@ -1161,11 +1162,11 @@
     ],
     "phone": "+94115999999",
     "details": "2 screens · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-himali-kiribathgoda",
@@ -1190,7 +1191,7 @@
   },
   {
     "id": "nfc-roo-katunayake",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "roo-katunayake",
     "name": "Roo Katunayake",
     "city": "Gampaha",
@@ -1206,11 +1207,11 @@
     ],
     "phone": "+94773903336",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-new-jayalath",
@@ -1313,7 +1314,7 @@
   },
   {
     "id": "nfc-wijya-cinema",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "wijya-cinema",
     "name": "Wijya Cinema",
     "city": "Gampaha",
@@ -1330,15 +1331,15 @@
     ],
     "phone": "+94741880216",
     "details": "1 screen · A/C · 4K digital",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-prasanna-lite",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "prasanna-lite",
     "name": "Prasanna Lite",
     "city": "Gampaha",
@@ -1354,11 +1355,11 @@
     ],
     "phone": "+94778233521",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-city-cinema-gampaha",
@@ -1386,7 +1387,7 @@
   },
   {
     "id": "nfc-c-k-kirindiwela",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "c-k-kirindiwela",
     "name": "C.K. Kirindiwela",
     "city": "Gampaha",
@@ -1402,11 +1403,11 @@
     ],
     "phone": "+94332267960",
     "details": "1 screen · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-wins-wadduwa",
@@ -1476,7 +1477,7 @@
   },
   {
     "id": "nfc-new-janaki",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "new-janaki",
     "name": "New Janaki",
     "city": "Kalutara",
@@ -1490,10 +1491,10 @@
     "experiences": [],
     "phone": "+94342211720",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-new-champika",
@@ -1629,7 +1630,7 @@
   },
   {
     "id": "nfc-regal-nuwara-eliya",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "regal-nuwara-eliya",
     "name": "Regal Nuwara Eliya",
     "city": "Nuwara Eliya",
@@ -1646,11 +1647,11 @@
     ],
     "phone": "+9452222582",
     "details": "2 screens · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-central-matale",
@@ -1748,7 +1749,7 @@
   },
   {
     "id": "nfc-s-k-matara",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "s-k-matara",
     "name": "S.K. Matara",
     "city": "Matara",
@@ -1764,11 +1765,11 @@
     ],
     "phone": "+94412222151",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-h-r-dickwella",
@@ -1885,7 +1886,7 @@
   },
   {
     "id": "nfc-rex-badulla",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "rex-badulla",
     "name": "Rex Badulla",
     "city": "Badulla",
@@ -1899,10 +1900,10 @@
     "experiences": [],
     "phone": "+94773650269",
     "details": "2 screens · Non A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "2 Screens"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-regal-diyathalawa",
@@ -1927,7 +1928,7 @@
   },
   {
     "id": "nfc-regal-bandarawela",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "regal-bandarawela",
     "name": "Regal Bandarawela",
     "city": "Badulla",
@@ -1944,11 +1945,11 @@
     ],
     "phone": "+94572051638",
     "details": "2 screens · A/C · 2K digital",
-    "source": "nfc",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-h-h-p-monaragala",
@@ -1973,7 +1974,7 @@
   },
   {
     "id": "nfc-seran-cinema",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "seran-cinema",
     "name": "Seran Cinema",
     "city": "Kilinochchi",
@@ -1989,11 +1990,11 @@
     ],
     "phone": "",
     "details": "1 screen · A/C",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-sas-trincomalee",
@@ -2472,7 +2473,7 @@
   },
   {
     "id": "nfc-samanala-melsiripura",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "samanala-melsiripura",
     "name": "Samanala Melsiripura",
     "city": "Kurunegala",
@@ -2488,11 +2489,11 @@
     ],
     "phone": "+94760171210",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-ramoga-wennappuwa",
@@ -2679,7 +2680,7 @@
   },
   {
     "id": "nfc-tarzan-kegalle",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "tarzan-kegalle",
     "name": "Tarzan Kegalle",
     "city": "Kegalle",
@@ -2693,10 +2694,10 @@
     "experiences": [],
     "phone": "+94352233677",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "1 Screen"
-    ]
+    ],
+    "confirmed": true
   },
   {
     "id": "nfc-regent-rambukkana",
@@ -2916,7 +2917,7 @@
     "city": "Kurunegala",
     "town": "Kurunegala",
     "address": "Kurunegala, Kurunegala",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7.487,80.367",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7.48657,80.3671",
     "formats": [
       "2D"
     ],
@@ -2932,7 +2933,7 @@
     "city": "Polonnaruwa",
     "town": "Polonnaruwa",
     "address": "Polonnaruwa, Polonnaruwa",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7.943,81.012",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7.94268,81.0116",
     "formats": [
       "2D"
     ],
@@ -2948,7 +2949,7 @@
     "city": "Badulla",
     "town": "Badulla",
     "address": "Badulla, Badulla",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=6.982,81.059",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=6.98203,81.0593",
     "formats": [
       "2D"
     ],

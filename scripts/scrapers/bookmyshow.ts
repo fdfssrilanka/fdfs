@@ -21,7 +21,7 @@ const VENUE_TO_THEATRE: Record<string, string> = {
   JPRP: "eap-jothi", LSSK: "scope-kiribathgoda", LLLM: "nfc-lekha-homagama", NLCD: "lite-neela-dankotuwa", NJCM: "nfc-new-janaki",
   NNCC: "nfc-nikado-kadawatha", RCGA: "nfc-regal-gampaha", RCAG: "eap-regal", RCBB: "nfc-ritz-borella", SCCA: "nfc-sarasavi-alawwa",
   SMGS: "eap-savoy-metro-gampaha", SCMA: "eap-savoy-metro-maharagama", SSCO: "nfc-shamrock-wennappuwa", SNKG: "eap-sinexpo-3d",
-  VLCK: "nfc-vijayanthi-kaduwela", RCAC: "nfc-ricky-colombo-02",
+  VLCK: "nfc-vijayanthi-kaduwela", RCAC: "nfc-ricky-colombo-02", ECCC: "nfc-eros-pamankada",
   // Same halls as the film-corporation directory entries, under BookMyShow's spelling (one page each, not two).
   RCNM: "nfc-roo-katunayake", CKCK: "nfc-c-k-kirindiwela", SKCM: "nfc-s-k-matara", TCCK: "nfc-tarzan-kegalle",
 };
@@ -42,6 +42,15 @@ const MOVIE_TO_ID: Record<string, string> = {
   baththa: "scope-baththa-tamil", clayface: "scope-clayface-2026", "heart-of-the-beast": "scope-heart-of-the-beast",
   "meesaya-murukku-2": "eap-2020", "cricket-sadu": "scope-cricket-sadu-sinhala", "avengers-endgame-encore-3d": "scope-avengers-endgame-encore-2026",
   digger: "scope-digger-2026", "resident-evil": "scope-resident-evil", "linkin-park-unshatter": "scope-linkin-park-unshatter",
+  // December 2026 listings. The "-3d" and "-tamil" pages are separate BookMyShow events for the same film; the 3D format comes from the snapshot's group.
+  "eka-gei-sokari": "scope-ekageyi-sokari-sinhala", train: "scope-train-tamil", "maya-bonchi": "scope-maya-bonchi-sinhala",
+  "hello-kadhal": "scope-hello-kadhal-tamil", kotu: "scope-kotu-sinhala", "the-hunger-games-sunrise-on-the-reaping": "scope-the-hunger-games-sunrise-on-the-reaping-1",
+  "ebenezer-a-christmas-carol": "scope-ebenezer", "teardrop-nation-episode-1-and-2": "scope-teardrop-nation-episodes-1-2",
+  "teardrop-nation-episode-3-and-4": "scope-teardrop-nation-episodes-3-4", "maatrubhumi-may-war-rest-in-peace": "eap-maatrubhumi-may-war-rest-in-peace-hindi",
+  "godzilla-minus-zero-japanese": "scope-godzilla-minus-zero", manon: "scope-rbo-manon", "focker-in-law": "scope-focker-in-law",
+  "sanda-dadayama": "jp-sanda-dadayama-i", "om-operation-mole": "eap-om-operation-mole-tamil", "dune-part-three": "scope-dune-part-three",
+  coco: "jp-coco-a-wet-heart", "rahai-jeewithe": "eap-rahai-jeewithe-sinhala", "avengers-doomsday": "scope-avengers-doomsday",
+  "avengers-doomsday-3d": "scope-avengers-doomsday", "avengers-doomsday-tamil": "scope-avengers-doomsday-tamil", "avengers-doomsday-3d-tamil": "scope-avengers-doomsday-tamil",
 };
 
 /** Movies BookMyShow lists that no other source had. Details from each movie's BookMyShow page; posters saved in public/images/posters. */
@@ -58,6 +67,9 @@ const EXTRA_MOVIES: (Omit<Movie, "id" | "status" | "featured" | "certificate" | 
 ];
 
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/** How many days past its date a snapshot is still imported. */
+const MAX_SNAPSHOT_AGE_DAYS = 2;
 
 export interface BmsResult { added: number; theatresWith: number; skippedHasOwnTimes: number; unmatchedMovies: string[] }
 
@@ -84,14 +96,21 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
     theatres.push(t);
     byId.set(id, t);
   }
-  if (snapshotDate !== today) {
+  // The snapshot is re-collected by hand or by the daily agent. Keep using it for a couple of days (sessions that have started are dropped
+  // later) so a missed collection does not empty these theatres overnight; anything older is treated as stale.
+  const age = snapshotDate ? (Date.parse(today) - Date.parse(snapshotDate)) / 86_400_000 : NaN;
+  if (!(age >= 0 && age <= MAX_SNAPSHOT_AGE_DAYS)) {
     console.warn(`BookMyShow snapshot is dated ${snapshotDate ?? "unknown"}; Colombo date is ${today}, so its showtimes were not imported.`);
     return emptyResult;
   }
+  if (age > 0) console.warn(`BookMyShow snapshot is ${age} day(s) old (${snapshotDate}); its showtimes were imported but may have changed.`);
   const movies = new Map(section("MOVIES").map((l) => { const [i, rest] = l.split("="); const [code, slug] = rest.split("|"); return [i, { code, slug }]; }));
   const groups = new Map(section("GROUPS").map((l) => { const [i, g] = l.split("="); return [i, g]; }));
 
+  // Only films this snapshot lists: adding one BookMyShow has dropped would show a film with no showtimes.
+  const listed = new Set([...movies.values()].map((v) => v.slug));
   for (const m of EXTRA_MOVIES) {
+    if (!listed.has(m.bms)) continue;
     const id = `bms-${m.slug}`;
     MOVIE_TO_ID[m.bms] = id;
     const { bms: _bms, status, ...rest } = m;
