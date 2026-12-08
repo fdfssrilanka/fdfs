@@ -7,7 +7,7 @@ const CONSENT_REGIONS = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU M
 /**
  * Google Tag Manager, installed the way Google documents it: consent defaults first, then the container loader
  * (which pushes gtm.start itself), plus the no-script frame. Google Analytics and its events are set up inside the
- * container; the site sends them with trackEvent in lib/track.ts. Renders nothing when GTM_ID is empty.
+ * container; the site sends its click events with gtag('event') from trackEvent in lib/track.ts, which the container's Google tag picks up. Renders nothing when GTM_ID is empty.
  */
 export default function Analytics() {
   if (!GTM_ID) return null;

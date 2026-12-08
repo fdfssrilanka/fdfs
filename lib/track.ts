@@ -13,14 +13,14 @@ export interface ClickEvent {
 }
 
 /**
- * Pushes an event to the Google Tag Manager data layer (see components/Analytics.tsx); Tag Manager passes it on to Google Analytics.
+ * Sends a Google Analytics event through the Google tag inside the Tag Manager container (see components/Analytics.tsx).
  * Does nothing when Tag Manager is not loaded. Empty values are left out.
  */
 export function trackEvent(name: string, params: Record<string, string | undefined> = {}) {
   try {
-    const layer = (window as unknown as { dataLayer?: unknown[] }).dataLayer;
-    if (!layer) return;
-    layer.push({ event: name, ...Object.fromEntries(Object.entries(params).filter(([, v]) => v)) });
+    const gtag = (window as unknown as { gtag?: (command: "event", name: string, params: Record<string, string>) => void }).gtag;
+    if (!gtag) return;
+    gtag("event", name, Object.fromEntries(Object.entries(params).filter((e): e is [string, string] => !!e[1])));
   } catch {}
 }
 
