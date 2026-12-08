@@ -1,4 +1,4 @@
-SNAPSHOT 2026-12-07T22:28:28Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare; dates 8-24 Dec)
+SNAPSHOT 2026-12-08T01:45:28Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
 MOVIES slug|genres|minutes|rating
 godzilla-minus-zero|Epic/Action|135|
 ekageyi-sokari-sinhala|Drama|110|
