@@ -10,7 +10,7 @@ export default function ImaxBanner() {
   if (!movie || !theatre) return null;
   const img = movie.backdropUrl || movie.posterUrl;
   return (
-    <section className="cv-auto mx-auto w-full max-w-7xl px-4 py-6">
+    <section className="mx-auto w-full max-w-7xl px-4 py-6">
       <div className="relative isolate flex min-h-60 items-center overflow-hidden rounded-2xl border border-line">
         <Image src={img} alt="" fill sizes="1280px" className="-z-10 object-cover object-right" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-bg via-bg/80 to-transparent" />

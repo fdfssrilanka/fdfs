@@ -22,7 +22,7 @@ export default function TheatresNearYou({ theatres, chains, cities }: { theatres
     .slice(0, 12);
 
   return (
-    <section className="cv-auto mx-auto w-full max-w-7xl px-4 py-6">
+    <section className="mx-auto w-full max-w-7xl px-4 py-6">
       <h2 className="text-base font-extrabold uppercase tracking-wide sm:text-lg">{t("row.theatresNear")}</h2>
       <div className="mb-3 mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
         <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-muted">

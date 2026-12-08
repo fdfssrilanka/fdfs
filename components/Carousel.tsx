@@ -11,15 +11,15 @@ interface Props {
   id?: string;
   slideClass: string;
   arrowTop?: string;
-  /** Defer rendering until near the viewport (rows below the first screen). */
-  defer?: boolean;
+  /** Defer rendering until near the viewport (rows below the first screen); the kind picks the placeholder height in globals.css. */
+  defer?: "posters" | "trailers";
   /** Drop the page-width container (when already inside one). */
   bare?: boolean;
   children: React.ReactNode;
 }
 
 /** Section heading plus a draggable row with arrows on larger screens. */
-export default function Carousel({ title, href, linkLabel = "See all", id, slideClass, arrowTop = "top-[30%]", defer = false, bare = false, children }: Props) {
+export default function Carousel({ title, href, linkLabel = "See all", id, slideClass, arrowTop = "top-[30%]", defer, bare = false, children }: Props) {
   const [ref, api] = useEmblaCarousel({ dragFree: true, align: "start", containScroll: "trimSnaps" });
   const [prev, setPrev] = useState(false);
   const [next, setNext] = useState(true);
@@ -41,7 +41,7 @@ export default function Carousel({ title, href, linkLabel = "See all", id, slide
 
   const arrow = "absolute hidden size-11 items-center justify-center rounded-full border border-soft bg-bg/80 text-soft shadow-lg hover:border-accent hover:text-accent disabled:opacity-0 md:flex";
   return (
-    <section id={id} className={`${bare ? "" : "mx-auto w-full max-w-7xl px-4 py-6"} ${defer ? "cv-auto" : ""}`}>
+    <section id={id} className={`${bare ? "" : "mx-auto w-full max-w-7xl px-4 py-6"} ${defer ? `cv-${defer}` : ""}`}>
       <h2 className="text-base font-extrabold uppercase tracking-wide sm:text-lg">{title}</h2>
       {href && (
         <Link href={href} className="mb-3 mt-0.5 inline-block text-xs font-bold uppercase tracking-wide text-link hover:underline">

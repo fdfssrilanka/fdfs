@@ -62,15 +62,15 @@ export default function Home() {
       <Carousel title={t("row.nowShowing")} href="/movies" linkLabel="See all movies" slideClass={POSTER_SLIDE}>
         <Posters movies={now} first />
       </Carousel>
-      <Carousel title={t("row.comingSoon")} href="/coming-soon" linkLabel="See all movies" slideClass={POSTER_SLIDE} defer>
+      <Carousel title={t("row.comingSoon")} href="/coming-soon" linkLabel="See all movies" slideClass={POSTER_SLIDE} defer="posters">
         <Posters movies={soon} />
       </Carousel>
       {["Tamil", "Sinhala", "English", "Hindi"].map((lang) => (
-        <Carousel key={lang} title={t("row.language", { lang })} href={`/language/${lang.toLowerCase()}`} linkLabel="See all movies" slideClass={POSTER_SLIDE} defer>
+        <Carousel key={lang} title={t("row.language", { lang })} href={`/language/${lang.toLowerCase()}`} linkLabel="See all movies" slideClass={POSTER_SLIDE} defer="posters">
           <Posters movies={getMoviesByLanguage(lang).filter((m) => m.status === "now_showing")} />
         </Carousel>
       ))}
-      <Carousel title="Trailers" id="trailers" slideClass="basis-[80%] sm:basis-[48%] lg:basis-[32%]" arrowTop="top-[28%]" defer>
+      <Carousel title="Trailers" id="trailers" slideClass="basis-[80%] sm:basis-[48%] lg:basis-[32%]" arrowTop="top-[28%]" defer="trailers">
         {trailers.map((m) => (
           <TrailerCard key={m.id} title={`Trailer: ${m.title}`} subtitle={m.synopsis} image={m.backdropUrl || m.posterUrl} url={m.trailerUrl} />
         ))}
