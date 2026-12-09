@@ -1,52 +1,38 @@
-SNAPSHOT 2026-12-09T01:32:42Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
+SNAPSHOT 2026-12-09T19:38:19Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
 MOVIES slug|genres|minutes|rating
 godzilla-minus-zero|Epic/Action|135|
 ekageyi-sokari-sinhala|Drama|110|
 maya-bonchi-sinhala|Drama|0|
 ramayana-rise-of-a-legend-hindi|Action/Adventure/Drama|195|
-eda-re-sinhala|Drama|140|
 focker-in-law|Comedy|100|
+eda-re-sinhala|Drama|140|
 ebenezer|Drama/Comedy/Thriller|0|
 kotu-sinhala|Drama/Comedy|108|
-teardrop-nation-episodes-3-4|Documentary|142|
+teardrop-nation-episodes-1-2|Documentary|159|
 the-hunger-games-sunrise-on-the-reaping-1|Sci-Fi/Adventure|158|
 maatrubhumi-hindi|History/Action|155|
-teardrop-nation-episodes-1-2|Documentary|159|
 zero-a-d-the-birth-of-christ|Thriller|115|
+teardrop-nation-episodes-3-4|Documentary|142|
 rbo-manon||190|
 avengers-doomsday|Action/Adventure/Sci-Fi|151|
 dune-part-three|Action/Adventure|150|
 hello-kadhal-tamil|Romance/Drama|125|
 train-tamil|Action/Thriller|125|
 om-chapter-1-udhiram-the-blood-wood-tamil|Crime/Thriller/Action|176|
+makkal-kaavalan-tamil|Action/Thriller|168|
 mr-bhaarath-tamil|Comedy|135|
 avengers-doomsday-tamil|Action/Adventure|151|
 ramayana-rise-of-a-legend-tamil|Action/Adventure/Drama|195|
 annamalai-1992-tamil|Comdy/Drama|165|
 SESSIONS slug|cinema|experience|date|times(HHMM)
-godzilla-minus-zero|CCC|Gold Class|2026-12-09|1000
-ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-09|1000,1245,1545
-maya-bonchi-sinhala|CCC|Digital 2D|2026-12-09|1000
-ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-09|1030,1415,2130
-eda-re-sinhala|CCC|Digital 2D|2026-12-09|1030,1240,1530,1830,2115
-focker-in-law|CCC|Digital 2D|2026-12-09|1030
-ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-09|1230,1610,2200
-ebenezer|CCC|Digital 2D|2026-12-09|1230,1530
-kotu-sinhala|CCC|Digital 2D|2026-12-09|1330,1515,1800,2120
-teardrop-nation-episodes-3-4|CCC|Digital 2D|2026-12-09|1745
-the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-09|1815
-godzilla-minus-zero|CCC|Digital 2D|2026-12-09|1825
-ebenezer|CCC|Gold Class|2026-12-09|1945
-maatrubhumi-hindi|CCC|Digital 2D|2026-12-09|2030
-the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-09|2115
 godzilla-minus-zero|CCC|Gold Class|2026-12-10|1000
 ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-10|1000,1245,1545
 maya-bonchi-sinhala|CCC|Digital 2D|2026-12-10|1000
 ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-10|1015,1400,2115
-eda-re-sinhala|CCC|Digital 2D|2026-12-10|1030,1240,1530,1830,2100
 focker-in-law|CCC|Digital 2D|2026-12-10|1030
-ebenezer|CCC|Digital 2D|2026-12-10|1230,1530
+eda-re-sinhala|CCC|Digital 2D|2026-12-10|1030,1240,1530,1830,2100
 ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-10|1230,1610,2200
+ebenezer|CCC|Digital 2D|2026-12-10|1230,1530
 kotu-sinhala|CCC|Digital 2D|2026-12-10|1330,1515,1800,2120
 teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-10|1745
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-10|1800
@@ -55,10 +41,10 @@ ebenezer|CCC|Gold Class|2026-12-10|1945
 maatrubhumi-hindi|CCC|Digital 2D|2026-12-10|2030
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-10|2115
 godzilla-minus-zero|CCC|Gold Class|2026-12-11|1000
-the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-11|1000,2140
 ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-11|1000,1245,1545,1825,2000
-eda-re-sinhala|CCC|Digital 2D|2026-12-11|1015,1700,1745,2035
+the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-11|1000,2140
 maya-bonchi-sinhala|CCC|Digital 2D|2026-12-11|1015
+eda-re-sinhala|CCC|Digital 2D|2026-12-11|1015,1700,1745,2035
 ebenezer|CCC|Digital 2D|2026-12-11|1030,1525
 ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-11|1230,2115
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-11|1240
@@ -72,10 +58,10 @@ ebenezer|CCC|Gold Class|2026-12-11|1900
 maatrubhumi-hindi|CCC|Digital 2D|2026-12-11|2020
 ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-11|2105
 godzilla-minus-zero|CCC|Gold Class|2026-12-12|1000
-ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-12|1000,1245,1545,1825,2000
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-12|1000,2135
-maya-bonchi-sinhala|CCC|Digital 2D|2026-12-12|1015
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-12|1000,1245,1545,1825,2000
 eda-re-sinhala|CCC|Digital 2D|2026-12-12|1015,1700,1745,2035
+maya-bonchi-sinhala|CCC|Digital 2D|2026-12-12|1015
 ebenezer|CCC|Digital 2D|2026-12-12|1030,1525
 ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-12|1230,2115
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-12|1240
@@ -130,21 +116,15 @@ the-hunger-games-sunrise-on-the-reaping-1|CCC|Gold Class|2026-12-15|1600
 ebenezer|CCC|Gold Class|2026-12-15|1900
 ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-15|2105
 godzilla-minus-zero|CCC|Gold Class|2026-12-16|1000
-the-hunger-games-sunrise-on-the-reaping-1|CCC|Digital 2D|2026-12-16|1000,2135
-ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-16|1000,1245,1545,1825,2000
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-16|1000,1545,1825,2000
 eda-re-sinhala|CCC|Digital 2D|2026-12-16|1015,1700,1745,2035
-maya-bonchi-sinhala|CCC|Digital 2D|2026-12-16|1015
-ebenezer|CCC|Digital 2D|2026-12-16|1030,1525
+ebenezer|CCC|Digital 2D|2026-12-16|1030
 ramayana-rise-of-a-legend-hindi|CCC|Gold Class|2026-12-16|1230,2115
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Dolby Atmos|2026-12-16|1240
 ramayana-rise-of-a-legend-hindi|CCC|Digital 3D|2026-12-16|1300
-zero-a-d-the-birth-of-christ|CCC|Digital 2D|2026-12-16|1310
-kotu-sinhala|CCC|Digital 2D|2026-12-16|1310,1530,1800,2230
-focker-in-law|CCC|Digital 2D|2026-12-16|1535
+kotu-sinhala|CCC|Digital 2D|2026-12-16|1310,1530,2230
 the-hunger-games-sunrise-on-the-reaping-1|CCC|Gold Class|2026-12-16|1600
-teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-16|1800
 ebenezer|CCC|Gold Class|2026-12-16|1900
-maatrubhumi-hindi|CCC|Digital 2D|2026-12-16|2020
 ramayana-rise-of-a-legend-hindi|CCC|Dolby Atmos|2026-12-16|2105
 avengers-doomsday|CCC|Dolby Atmos|2026-12-17|0600,0915,1230,1545,1900,2210
 avengers-doomsday|CCC|Gold Class|2026-12-17|0600,1515,1845,2200
@@ -173,31 +153,15 @@ avengers-doomsday|CCC|Dolby Atmos|2026-12-21|0700,1000,1305,1615,2230
 avengers-doomsday|CCC|Digital 3D|2026-12-21|0715
 avengers-doomsday|CCC|Gold Class|2026-12-21|1015,1330,1945,2255
 dune-part-three|CCC|Digital 2D|2026-12-21|1940,2245
+avengers-doomsday|CCC|Dolby Atmos|2026-12-22|0700,1000,1305,1615,1920,2230
 avengers-doomsday|CCC|Digital 3D|2026-12-22|0715
 avengers-doomsday|CCC|Gold Class|2026-12-22|1015,1330,1945,2255
 dune-part-three|CCC|Digital 2D|2026-12-22|1030,1940,2245
-avengers-doomsday|CCC|Dolby Atmos|2026-12-22|1305,1615,1920,2230
 avengers-doomsday|CCC|Dolby Atmos|2026-12-24|0700,1000,1305,1615,1920,2230
 avengers-doomsday|CCC|Digital 3D|2026-12-24|0715
 avengers-doomsday|CCC|Gold Class|2026-12-24|1015,1330,1945,2255
 dune-part-three|CCC|Digital 2D|2026-12-24|1030,1940,2245
 dune-part-three|CCC|Gold Class|2026-12-24|1645
-godzilla-minus-zero|HCM|IMAX with Laser|2026-12-09|0930
-ramayana-rise-of-a-legend-hindi|HCM|Dolby Atmos|2026-12-09|0930,2150
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-09|0945,1230,1515,1830,2115
-eda-re-sinhala|HCM|Digital 2D|2026-12-09|1000,1250,1540,1830,2120
-focker-in-law|HCM|Digital 2D|2026-12-09|1010
-kotu-sinhala|HCM|Digital 2D|2026-12-09|1015,1220
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-09|1210,1840
-maya-bonchi-sinhala|HCM|Digital 2D|2026-12-09|1240
-kotu-sinhala|HCM|Dolby Atmos|2026-12-09|1315
-maatrubhumi-hindi|HCM|Digital 2D|2026-12-09|1445,2110
-hello-kadhal-tamil|HCM|Digital 2D|2026-12-09|1510
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-09|1535,1845
-the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-09|1545
-train-tamil|HCM|Digital 2D|2026-12-09|1800
-teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-09|1800
-om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-09|2100
 godzilla-minus-zero|HCM|IMAX with Laser|2026-12-10|0930
 ramayana-rise-of-a-legend-hindi|HCM|Dolby Atmos|2026-12-10|0930,2150
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-10|0945,1230,1515,1830,2115
@@ -211,89 +175,100 @@ maatrubhumi-hindi|HCM|Digital 2D|2026-12-10|1445,2130
 hello-kadhal-tamil|HCM|Digital 2D|2026-12-10|1510
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-10|1535,1845
 the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-10|1545
-train-tamil|HCM|Digital 2D|2026-12-10|1800
 teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-10|1800
+train-tamil|HCM|Digital 2D|2026-12-10|1800
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-10|2100
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-11|0945,1030,1310,1550,1845,1930,2130
 ebenezer|HCM|Digital 2D|2026-12-11|1000,1710
 eda-re-sinhala|HCM|Digital 2D|2026-12-11|1000,1250,1540,1830,2120
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-11|1015,1400,1815
 maya-bonchi-sinhala|HCM|Digital 2D|2026-12-11|1015
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-11|1130,1815
 focker-in-law|HCM|Digital 2D|2026-12-11|1215
 kotu-sinhala|HCM|Digital 2D|2026-12-11|1230
 ebenezer|HCM|Dolby Atmos|2026-12-11|1245
 zero-a-d-the-birth-of-christ|HCM|Digital 2D|2026-12-11|1430
+makkal-kaavalan-tamil|HCM|Digital 2D|2026-12-11|1445
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-11|1510,1815
-teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-11|1800
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-11|1515
+teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-11|1800
 maatrubhumi-hindi|HCM|Digital 2D|2026-12-11|2115
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-11|2125
 mr-bhaarath-tamil|HCM|Digital 2D|2026-12-11|2200
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-12|0945,1030,1310,1550,1845,1930,2130
 ebenezer|HCM|Digital 2D|2026-12-12|1000,1710
 eda-re-sinhala|HCM|Digital 2D|2026-12-12|1000,1250,1540,1830,2120
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-12|1015,1400,1815
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-12|1130,1815
 focker-in-law|HCM|Digital 2D|2026-12-12|1215
 kotu-sinhala|HCM|Digital 2D|2026-12-12|1230
 ebenezer|HCM|Dolby Atmos|2026-12-12|1245
 zero-a-d-the-birth-of-christ|HCM|Digital 2D|2026-12-12|1430
+makkal-kaavalan-tamil|HCM|Digital 2D|2026-12-12|1445
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-12|1510,1815
-teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-12|1800
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-12|1515
+teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-12|1800
 maatrubhumi-hindi|HCM|Digital 2D|2026-12-12|2115
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-12|2125
 mr-bhaarath-tamil|HCM|Digital 2D|2026-12-12|2200
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-13|0945,1030,1310,1550,1845,1930,2130
 ebenezer|HCM|Digital 2D|2026-12-13|1000,1710
 eda-re-sinhala|HCM|Digital 2D|2026-12-13|1000,1250,1540,1830,2120
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-13|1015,1400,1815
 maya-bonchi-sinhala|HCM|Digital 2D|2026-12-13|1015
 focker-in-law|HCM|Digital 2D|2026-12-13|1215
 kotu-sinhala|HCM|Digital 2D|2026-12-13|1230
 ebenezer|HCM|Dolby Atmos|2026-12-13|1245
 zero-a-d-the-birth-of-christ|HCM|Digital 2D|2026-12-13|1430
+makkal-kaavalan-tamil|HCM|Digital 2D|2026-12-13|1445
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-13|1510,1815
-teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-13|1800
+teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-13|1800
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-13|1815
 maatrubhumi-hindi|HCM|Digital 2D|2026-12-13|2115
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-13|2125
 mr-bhaarath-tamil|HCM|Digital 2D|2026-12-13|2200
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-14|0945,1030,1310,1550,1845,1930,2130
 ebenezer|HCM|Digital 2D|2026-12-14|1000,1710
 eda-re-sinhala|HCM|Digital 2D|2026-12-14|1000,1250,1540,1830,2120
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-14|1015,1400,1815
 maya-bonchi-sinhala|HCM|Digital 2D|2026-12-14|1015
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-14|1130,1815
 focker-in-law|HCM|Digital 2D|2026-12-14|1215
 kotu-sinhala|HCM|Digital 2D|2026-12-14|1230
 ebenezer|HCM|Dolby Atmos|2026-12-14|1245
 zero-a-d-the-birth-of-christ|HCM|Digital 2D|2026-12-14|1430
+makkal-kaavalan-tamil|HCM|Digital 2D|2026-12-14|1445
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-14|1510,1815
-teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-14|1800
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-14|1515
+teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-14|1800
 maatrubhumi-hindi|HCM|Digital 2D|2026-12-14|2115
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-14|2125
 mr-bhaarath-tamil|HCM|Digital 2D|2026-12-14|2200
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-15|0945,1030,1310,1550,1845,1930,2130
 ebenezer|HCM|Digital 2D|2026-12-15|1000,1710
 eda-re-sinhala|HCM|Digital 2D|2026-12-15|1000,1250,1540,1830,2120
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-15|1015,1400,1815
 maya-bonchi-sinhala|HCM|Digital 2D|2026-12-15|1015
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-15|1130,1815
 focker-in-law|HCM|Digital 2D|2026-12-15|1215
 kotu-sinhala|HCM|Digital 2D|2026-12-15|1230
 ebenezer|HCM|Dolby Atmos|2026-12-15|1245
 zero-a-d-the-birth-of-christ|HCM|Digital 2D|2026-12-15|1430
+makkal-kaavalan-tamil|HCM|Digital 2D|2026-12-15|1445
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-15|1510,1815
-teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-15|1800
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-15|1515
+teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-15|1800
 maatrubhumi-hindi|HCM|Digital 2D|2026-12-15|2115
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-15|2125
 mr-bhaarath-tamil|HCM|Digital 2D|2026-12-15|2200
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-16|0945,1030,1310,1550,1845,1930,2130
 ebenezer|HCM|Digital 2D|2026-12-16|1000,1710
 eda-re-sinhala|HCM|Digital 2D|2026-12-16|1000,1250,1540,1830,2120
-ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-16|1015,1400,1815
 maya-bonchi-sinhala|HCM|Digital 2D|2026-12-16|1015
+ramayana-rise-of-a-legend-hindi|HCM|IMAX with Laser|2026-12-16|1130,1815
 focker-in-law|HCM|Digital 2D|2026-12-16|1215
 kotu-sinhala|HCM|Digital 2D|2026-12-16|1230
 ebenezer|HCM|Dolby Atmos|2026-12-16|1245
 zero-a-d-the-birth-of-christ|HCM|Digital 2D|2026-12-16|1430
+makkal-kaavalan-tamil|HCM|Digital 2D|2026-12-16|1445
 the-hunger-games-sunrise-on-the-reaping-1|HCM|Dolby Atmos|2026-12-16|1510,1815
-teardrop-nation-episodes-1-2|HCM|Digital 2D|2026-12-16|1800
+the-hunger-games-sunrise-on-the-reaping-1|HCM|IMAX with Laser|2026-12-16|1515
+teardrop-nation-episodes-3-4|HCM|Digital 2D|2026-12-16|1800
 maatrubhumi-hindi|HCM|Digital 2D|2026-12-16|2115
 om-chapter-1-udhiram-the-blood-wood-tamil|HCM|Digital 2D|2026-12-16|2125
 mr-bhaarath-tamil|HCM|Digital 2D|2026-12-16|2200
@@ -333,11 +308,6 @@ avengers-doomsday|HCM|Dolby Atmos|2026-12-24|0700,1010,1315,1620,1925,2230
 avengers-doomsday|HCM|Digital 3D|2026-12-24|0715,1025,1225,1330,1635,1940,2245
 dune-part-three|HCM|IMAX with Laser|2026-12-24|0900,1200,1500,1820,2120
 avengers-doomsday|HCM|Digital 2D|2026-12-24|0920,1535
-ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-09|1000,1600,1900,2130
-train-tamil|LIBERTY|Digital 2D|2026-12-09|1015
-ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-09|1230,1830
-hello-kadhal-tamil|LIBERTY|Digital 2D|2026-12-09|1315
-eda-re-sinhala|LIBERTY|Digital 2D|2026-12-09|1615
 ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-10|1000,1600,1900,2130
 train-tamil|LIBERTY|Digital 2D|2026-12-10|1015
 ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-10|1230,1830
@@ -347,23 +317,29 @@ ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-11|1015,1300,1530,1815,2115
 annamalai-1992-tamil|LIBERTY|Digital 2D|2026-12-11|1030
 ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-11|1345
 mr-bhaarath-tamil|LIBERTY|Digital 2D|2026-12-11|1730
+makkal-kaavalan-tamil|LIBERTY|Digital 2D|2026-12-11|2030
 ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-12|1015,1300,1530,1815,2115
 annamalai-1992-tamil|LIBERTY|Digital 2D|2026-12-12|1030
 ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-12|1345
 mr-bhaarath-tamil|LIBERTY|Digital 2D|2026-12-12|1730
+makkal-kaavalan-tamil|LIBERTY|Digital 2D|2026-12-12|2030
 ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-13|1015,1300,1530,1815,2115
 annamalai-1992-tamil|LIBERTY|Digital 2D|2026-12-13|1030
 ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-13|1345
 mr-bhaarath-tamil|LIBERTY|Digital 2D|2026-12-13|1730
+makkal-kaavalan-tamil|LIBERTY|Digital 2D|2026-12-13|2030
 ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-14|1015,1300,1530,1815,2115
 annamalai-1992-tamil|LIBERTY|Digital 2D|2026-12-14|1030
 ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-14|1345
 mr-bhaarath-tamil|LIBERTY|Digital 2D|2026-12-14|1730
+makkal-kaavalan-tamil|LIBERTY|Digital 2D|2026-12-14|2030
 ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-15|1015,1300,1530,1815,2115
 annamalai-1992-tamil|LIBERTY|Digital 2D|2026-12-15|1030
 ramayana-rise-of-a-legend-tamil|LIBERTY|Digital 2D|2026-12-15|1345
 mr-bhaarath-tamil|LIBERTY|Digital 2D|2026-12-15|1730
+makkal-kaavalan-tamil|LIBERTY|Digital 2D|2026-12-15|2030
 ekageyi-sokari-sinhala|LIBERTY|Digital 2D|2026-12-16|1015,1300,1530,1815,2115
+makkal-kaavalan-tamil|LIBERTY|Digital 2D|2026-12-16|1830,2130
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-17|0600,0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-17|1215,1515
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-18|0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
@@ -372,10 +348,6 @@ avengers-doomsday|LIBERTY|Digital 3D|2026-12-19|0615,0900,0915,1200,1500,1800,18
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-19|1215,1515
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-20|0615,0900,0915,1200,1500,1800,1815,2100,2115,2359
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-20|1215,1515
-kotu-sinhala|KIT|Digital 2D|2026-12-09|1030
-ekageyi-sokari-sinhala|KIT|Digital 2D|2026-12-09|1300
-eda-re-sinhala|KIT|Digital 2D|2026-12-09|1545,1845
-ramayana-rise-of-a-legend-hindi|KIT|Digital 3D|2026-12-09|2145
 kotu-sinhala|KIT|Digital 2D|2026-12-10|1030
 ekageyi-sokari-sinhala|KIT|Digital 2D|2026-12-10|1300
 eda-re-sinhala|KIT|Digital 2D|2026-12-10|1545,1845

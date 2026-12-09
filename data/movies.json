@@ -466,6 +466,29 @@
     "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
   },
   {
+    "id": "scope-makkal-kaavalan-tamil",
+    "slug": "makkal-kaavalan-tamil",
+    "title": "Makkal Kaavalan",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "runtimeMin": 168,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
+    "cast": [
+      "Manikandan K."
+    ],
+    "director": "Santhosh Kumar",
+    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
+    "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
+  },
+  {
     "id": "scope-mr-bhaarath-tamil",
     "slug": "mr-bhaarath-tamil",
     "title": "Mr Bhaarath",
@@ -554,26 +577,6 @@
     "posterUrl": "/images/posters/jumanji-open-world.webp",
     "backdropUrl": "/images/backdrops/jumanji-open-world.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs"
-  },
-  {
-    "id": "scope-makkal-kaavalan-tamil",
-    "slug": "makkal-kaavalan-tamil",
-    "title": "Makkal Kaavalan",
-    "language": "Tamil",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
-    "cast": [
-      "Manikandan K."
-    ],
-    "director": "Santhosh Kumar",
-    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
-    "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
   },
   {
     "id": "scope-king-hindi",
