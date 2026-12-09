@@ -22,13 +22,13 @@
     ],
     "phone": "+94112083065",
     "details": "6 screens · A/C · 4K digital",
-    "priceFrom": 1200,
-    "priceTo": 3300,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "6 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 1200,
+    "priceTo": 3300,
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "scope-hcm",
@@ -54,13 +54,13 @@
     ],
     "phone": "+94112590814",
     "details": "6 screens · A/C · IMAX",
-    "priceFrom": 1200,
-    "priceTo": 4100,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "6 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 1200,
+    "priceTo": 4100,
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "scope-colpetty",
@@ -80,13 +80,13 @@
     ],
     "phone": "+94112325266",
     "details": "2 screens · A/C · 2K digital",
-    "priceFrom": 650,
-    "priceTo": 650,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 650,
+    "priceTo": 700,
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "scope-kiribathgoda",
@@ -107,13 +107,13 @@
     ],
     "phone": "+94112269005",
     "details": "1 screen · A/C · 2K digital",
-    "priceFrom": 450,
-    "priceTo": 600,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 450,
+    "priceTo": 650,
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "eap-savoy-metro-maharagama",
@@ -339,14 +339,14 @@
     ],
     "phone": "+94766447664",
     "details": "9 screens · A/C · 4K digital",
-    "confirmed": true,
-    "priceFrom": 900,
-    "priceTo": 3900,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "9 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 900,
+    "priceTo": 3900,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "jp-kandy",
@@ -541,14 +541,14 @@
     ],
     "phone": "+94212227712",
     "details": "3 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 800,
-    "priceTo": 2000,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 800,
+    "priceTo": 1300,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "chelva-jaffna",
@@ -615,9 +615,9 @@
     ],
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "confirmed": true,
-    "priceFrom": 400,
+    "priceFrom": 450,
     "priceTo": 500,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-vox-lite",
@@ -648,7 +648,7 @@
     "confirmed": true,
     "priceFrom": 350,
     "priceTo": 450,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-majestic-city",
@@ -669,14 +669,14 @@
     ],
     "phone": "+94769371960",
     "details": "3 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 1000,
-    "priceTo": 2300,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 1000,
+    "priceTo": 2300,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-vijayanthi-kaduwela",
@@ -707,7 +707,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-ritz-borella",
@@ -727,14 +727,14 @@
     ],
     "phone": "+94112695384",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 600,
-    "priceTo": 600,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 600,
+    "priceTo": 600,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-rio-colombo",
@@ -817,14 +817,14 @@
     ],
     "phone": "+94723535530",
     "details": "3 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 800,
-    "priceTo": 1300,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 800,
+    "priceTo": 1300,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-samantha-dematagoda",
@@ -879,7 +879,7 @@
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "priceFrom": 300,
     "priceTo": 500,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-new-rekha",
@@ -931,7 +931,7 @@
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "priceFrom": 350,
     "priceTo": 450,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-sky-lights",
@@ -976,14 +976,14 @@
     ],
     "phone": "+94115355055",
     "details": "3 screens · A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 600,
-    "priceTo": 700,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 600,
+    "priceTo": 600,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-ruby-maligawatta",
@@ -1052,13 +1052,13 @@
     "phone": "+94776770129",
     "details": "1 screen · A/C · digital (E-Cinema)",
     "confirmed": true,
-    "priceFrom": 300,
-    "priceTo": 300,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 300,
+    "priceTo": 300,
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-max-lite",
@@ -1089,7 +1089,7 @@
     "confirmed": true,
     "priceFrom": 450,
     "priceTo": 500,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-savoy-premier",
@@ -1135,14 +1135,14 @@
     ],
     "phone": "+94112183470",
     "details": "3 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 800,
-    "priceTo": 1500,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "3 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 800,
+    "priceTo": 1500,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-city-cinema",
@@ -1173,7 +1173,7 @@
     "confirmed": true,
     "priceFrom": 450,
     "priceTo": 550,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-tharangani-colombo-07",
@@ -1219,14 +1219,14 @@
     ],
     "phone": "+94115999999",
     "details": "2 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 800,
-    "priceTo": 1100,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 800,
+    "priceTo": 1100,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-himali-kiribathgoda",
@@ -1267,14 +1267,14 @@
     ],
     "phone": "+94773903336",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 400,
-    "priceTo": 400,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 400,
+    "priceTo": 400,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-new-jayalath",
@@ -1328,7 +1328,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 500,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-ram-cinema",
@@ -1397,14 +1397,14 @@
     ],
     "phone": "+94741880216",
     "details": "1 screen · A/C · 4K digital",
-    "confirmed": true,
-    "priceFrom": 400,
-    "priceTo": 800,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 400,
+    "priceTo": 800,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-prasanna-lite",
@@ -1424,14 +1424,14 @@
     ],
     "phone": "+94778233521",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 550,
-    "priceTo": 550,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 550,
+    "priceTo": 550,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-city-cinema-gampaha",
@@ -1475,14 +1475,14 @@
     ],
     "phone": "+94332267960",
     "details": "1 screen · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 350,
-    "priceTo": 400,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 350,
+    "priceTo": 400,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-wins-wadduwa",
@@ -1566,13 +1566,13 @@
     "experiences": [],
     "phone": "+94342211720",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 200,
-    "priceTo": 200,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen"
-    ]
+    ],
+    "priceFrom": 200,
+    "priceTo": 200,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-new-champika",
@@ -1725,14 +1725,14 @@
     ],
     "phone": "+9452222582",
     "details": "2 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 450,
-    "priceTo": 750,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 450,
+    "priceTo": 750,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-central-matale",
@@ -1846,14 +1846,14 @@
     ],
     "phone": "+94412222151",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 300,
-    "priceTo": 300,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 300,
+    "priceTo": 300,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-h-r-dickwella",
@@ -1926,7 +1926,7 @@
     "confirmed": true,
     "priceFrom": 350,
     "priceTo": 450,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-ruhunu-tangalle",
@@ -1987,13 +1987,13 @@
     "experiences": [],
     "phone": "+94773650269",
     "details": "2 screens · Non A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 250,
-    "priceTo": 250,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "2 Screens"
-    ]
+    ],
+    "priceFrom": 250,
+    "priceTo": 250,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-regal-diyathalawa",
@@ -2035,14 +2035,14 @@
     ],
     "phone": "+94572051638",
     "details": "2 screens · A/C · 2K digital",
-    "confirmed": true,
-    "priceFrom": 650,
-    "priceTo": 950,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "2 Screens",
       "AC"
-    ]
+    ],
+    "priceFrom": 650,
+    "priceTo": 950,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-h-h-p-monaragala",
@@ -2083,14 +2083,14 @@
     ],
     "phone": "",
     "details": "1 screen · A/C",
-    "confirmed": true,
-    "priceFrom": 500,
-    "priceTo": 500,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 500,
+    "priceTo": 500,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-sas-trincomalee",
@@ -2144,7 +2144,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-bala-chavakachcheri",
@@ -2439,7 +2439,7 @@
     "confirmed": true,
     "priceFrom": 200,
     "priceTo": 250,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "nfc-mahalekam-kuliyapitiya",
@@ -2591,14 +2591,14 @@
     ],
     "phone": "+94760171210",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 250,
-    "priceTo": 250,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen",
       "AC"
-    ]
+    ],
+    "priceFrom": 250,
+    "priceTo": 250,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-ramoga-wennappuwa",
@@ -2799,13 +2799,13 @@
     "experiences": [],
     "phone": "+94352233677",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
-    "confirmed": true,
-    "priceFrom": 250,
-    "priceTo": 250,
-    "priceAsOf": "2026-12-08",
     "specs": [
       "1 Screen"
-    ]
+    ],
+    "priceFrom": 250,
+    "priceTo": 250,
+    "priceAsOf": "2026-12-09",
+    "confirmed": true
   },
   {
     "id": "nfc-regent-rambukkana",
@@ -2991,7 +2991,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "lite-neela-dankotuwa",
@@ -3021,7 +3021,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "bms-imperial-3d-cinema-kurunegala",
@@ -3040,7 +3040,7 @@
     "confirmed": true,
     "priceFrom": 450,
     "priceTo": 650,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
@@ -3059,7 +3059,7 @@
     "confirmed": true,
     "priceFrom": 650,
     "priceTo": 950,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   },
   {
     "id": "bms-cinelma-theater-badulla",
@@ -3078,6 +3078,6 @@
     "confirmed": true,
     "priceFrom": 250,
     "priceTo": 250,
-    "priceAsOf": "2026-12-08"
+    "priceAsOf": "2026-12-09"
   }
 ]

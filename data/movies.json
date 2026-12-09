@@ -375,6 +375,29 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
+    "id": "scope-zero-a-d-the-birth-of-christ",
+    "slug": "zero-a-d-the-birth-of-christ",
+    "title": "Zero A.D.: The Birth Of Christ",
+    "language": "English",
+    "genres": [
+      "Thriller"
+    ],
+    "runtimeMin": 115,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world",
+    "cast": [
+      "Deva Cassel",
+      "Sam Worthington"
+    ],
+    "director": "Alejandro Monteverde",
+    "posterUrl": "/images/posters/zero-a-d-the-birth-of-christ.webp",
+    "backdropUrl": "/images/backdrops/zero-a-d-the-birth-of-christ.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=lRF1Etsd4wo"
+  },
+  {
     "id": "scope-rbo-manon",
     "slug": "rbo-manon",
     "title": "Manon (Rbo)",
@@ -443,9 +466,31 @@
     "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
   },
   {
+    "id": "scope-mr-bhaarath-tamil",
+    "slug": "mr-bhaarath-tamil",
+    "title": "Mr Bhaarath",
+    "language": "Tamil",
+    "genres": [
+      "Comedy"
+    ],
+    "runtimeMin": 135,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective",
+    "cast": [
+      "Samyuktha Viswanathan"
+    ],
+    "director": "Niranjan",
+    "posterUrl": "/images/posters/mr-bhaarath-tamil.webp",
+    "backdropUrl": "/images/backdrops/mr-bhaarath-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
+  },
+  {
     "id": "scope-avengers-doomsday-tamil",
     "slug": "avengers-doomsday-tamil",
-    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே",
+    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday)",
     "language": "Tamil",
     "genres": [
       "Action",
@@ -465,6 +510,29 @@
     "posterUrl": "",
     "backdropUrl": "",
     "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
+  },
+  {
+    "id": "scope-annamalai-1992-tamil",
+    "slug": "annamalai-1992-tamil",
+    "title": "Annamalai – 1992",
+    "language": "Tamil",
+    "genres": [
+      "Comdy",
+      "Drama"
+    ],
+    "runtimeMin": 165,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
+    "cast": [
+      "Rajinikanth"
+    ],
+    "director": "Suresh Krishna",
+    "posterUrl": "/images/posters/annamalai-1992-tamil.webp",
+    "backdropUrl": "/images/backdrops/annamalai-1992-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=9Qln87o5PvE"
   },
   {
     "id": "scope-jumanji-open-world",
