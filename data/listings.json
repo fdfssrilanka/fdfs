@@ -1,11 +1,31 @@
 [
   {
+    "movieId": "eap-maatrubhumi-may-war-rest-in-peace-hindi",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/maatrubhumi-may-war-rest-in-peace-hindi"
+  },
+  {
+    "movieId": "eap-manithee-the-fire-bird-tamil",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/manithee-the-fire-bird-tamil"
+  },
+  {
+    "movieId": "scope-hello-kadhal-tamil",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/hello-kadhal-tamil"
+  },
+  {
+    "movieId": "scope-train-tamil",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/train-tamil"
+  },
+  {
     "movieId": "eap-agini-jaya-2d-sinhala",
     "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/agini-jaya-2d-sinhala"
   },
   {
-    "movieId": "jp-sanda-dadayama-i",
+    "movieId": "eap-sanda-dadayama-2d-sinhala",
     "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/sanda-dadayama-2d-sinhala"
   },
@@ -13,6 +33,11 @@
     "movieId": "eap-rahai-jeewithe-sinhala",
     "cinemaId": "eap",
     "bookingUrl": "https://eapmovies.com/movies/rahai-jeewithe-sinhala"
+  },
+  {
+    "movieId": "eap-om-operation-mole-tamil",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/om-operation-mole-tamil"
   },
   {
     "movieId": "eap-scene-tamil",

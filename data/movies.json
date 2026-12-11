@@ -40,6 +40,28 @@
     "trailerUrl": ""
   },
   {
+    "id": "scope-mr-bhaarath-tamil",
+    "slug": "mr-bhaarath-tamil",
+    "title": "Mr Bhaarath",
+    "language": "Tamil",
+    "genres": [
+      "Comedy"
+    ],
+    "runtimeMin": 135,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective",
+    "cast": [
+      "Samyuktha Viswanathan"
+    ],
+    "director": "Niranjan",
+    "posterUrl": "/images/posters/mr-bhaarath-tamil.webp",
+    "backdropUrl": "/images/backdrops/mr-bhaarath-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
+  },
+  {
     "id": "scope-kotu-sinhala",
     "slug": "kotu-sinhala",
     "title": "Kotu - කොටු",
@@ -113,6 +135,52 @@
     "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
   },
   {
+    "id": "scope-annamalai-1992-tamil",
+    "slug": "annamalai-1992-tamil",
+    "title": "Annamalai – 1992",
+    "language": "Tamil",
+    "genres": [
+      "Comdy",
+      "Drama"
+    ],
+    "runtimeMin": 165,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
+    "cast": [
+      "Rajinikanth"
+    ],
+    "director": "Suresh Krishna",
+    "posterUrl": "/images/posters/annamalai-1992-tamil.webp",
+    "backdropUrl": "/images/backdrops/annamalai-1992-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=9Qln87o5PvE"
+  },
+  {
+    "id": "scope-zero-a-d-the-birth-of-christ",
+    "slug": "zero-a-d-the-birth-of-christ",
+    "title": "Zero A.D.: The Birth Of Christ",
+    "language": "English",
+    "genres": [
+      "Thriller"
+    ],
+    "runtimeMin": 115,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world",
+    "cast": [
+      "Deva Cassel",
+      "Sam Worthington"
+    ],
+    "director": "Alejandro Monteverde",
+    "posterUrl": "/images/posters/zero-a-d-the-birth-of-christ.webp",
+    "backdropUrl": "/images/backdrops/zero-a-d-the-birth-of-christ.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=lRF1Etsd4wo"
+  },
+  {
     "id": "scope-eda-re-sinhala",
     "slug": "eda-re-sinhala",
     "title": "Eda Re - එදා රෑ",
@@ -124,7 +192,7 @@
     "certificate": "",
     "releaseDate": "2026-09-18",
     "status": "now_showing",
-    "featured": true,
+    "featured": false,
     "synopsis": "Eda Raa (One Voice, Million Hearts) is a highly anticipated 2026 Sri Lankan Sinhala biographical drama film that chronicles the life, true-to-life struggles, and enduring musical legacy of the legendary vocalist Milton Mallawarachchi.",
     "cast": [
       "Roshan Ravindra",
@@ -151,7 +219,7 @@
     "certificate": "",
     "releaseDate": "2026-11-20",
     "status": "now_showing",
-    "featured": true,
+    "featured": false,
     "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
     "cast": [
       "Dhanush"
@@ -255,6 +323,29 @@
     "posterUrl": "/images/posters/ebenezer.webp",
     "backdropUrl": "/images/backdrops/ebenezer.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=l_Ozo1xUgbU"
+  },
+  {
+    "id": "scope-makkal-kaavalan-tamil",
+    "slug": "makkal-kaavalan-tamil",
+    "title": "Makkal Kaavalan",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "runtimeMin": 168,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
+    "cast": [
+      "Manikandan K."
+    ],
+    "director": "Santhosh Kumar",
+    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
+    "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
   },
   {
     "id": "scope-hello-kadhal-tamil",
@@ -375,29 +466,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
-    "id": "scope-zero-a-d-the-birth-of-christ",
-    "slug": "zero-a-d-the-birth-of-christ",
-    "title": "Zero A.D.: The Birth Of Christ",
-    "language": "English",
-    "genres": [
-      "Thriller"
-    ],
-    "runtimeMin": 115,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world",
-    "cast": [
-      "Deva Cassel",
-      "Sam Worthington"
-    ],
-    "director": "Alejandro Monteverde",
-    "posterUrl": "/images/posters/zero-a-d-the-birth-of-christ.webp",
-    "backdropUrl": "/images/backdrops/zero-a-d-the-birth-of-christ.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=lRF1Etsd4wo"
-  },
-  {
     "id": "scope-rbo-manon",
     "slug": "rbo-manon",
     "title": "Manon (Rbo)",
@@ -466,51 +534,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
   },
   {
-    "id": "scope-makkal-kaavalan-tamil",
-    "slug": "makkal-kaavalan-tamil",
-    "title": "Makkal Kaavalan",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "runtimeMin": 168,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
-    "cast": [
-      "Manikandan K."
-    ],
-    "director": "Santhosh Kumar",
-    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
-    "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
-  },
-  {
-    "id": "scope-mr-bhaarath-tamil",
-    "slug": "mr-bhaarath-tamil",
-    "title": "Mr Bhaarath",
-    "language": "Tamil",
-    "genres": [
-      "Comedy"
-    ],
-    "runtimeMin": 135,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective",
-    "cast": [
-      "Samyuktha Viswanathan"
-    ],
-    "director": "Niranjan",
-    "posterUrl": "/images/posters/mr-bhaarath-tamil.webp",
-    "backdropUrl": "/images/backdrops/mr-bhaarath-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
-  },
-  {
     "id": "scope-avengers-doomsday-tamil",
     "slug": "avengers-doomsday-tamil",
     "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday)",
@@ -533,29 +556,6 @@
     "posterUrl": "",
     "backdropUrl": "",
     "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
-  },
-  {
-    "id": "scope-annamalai-1992-tamil",
-    "slug": "annamalai-1992-tamil",
-    "title": "Annamalai – 1992",
-    "language": "Tamil",
-    "genres": [
-      "Comdy",
-      "Drama"
-    ],
-    "runtimeMin": 165,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
-    "cast": [
-      "Rajinikanth"
-    ],
-    "director": "Suresh Krishna",
-    "posterUrl": "/images/posters/annamalai-1992-tamil.webp",
-    "backdropUrl": "/images/backdrops/annamalai-1992-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=9Qln87o5PvE"
   },
   {
     "id": "scope-jumanji-open-world",
@@ -628,31 +628,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
-    "id": "jp-sanda-dadayama-i",
-    "slug": "sanda-dadayama-i",
-    "title": "සඳ දඩයම I Sanda Dadayama",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 100,
-    "certificate": "",
-    "releaseDate": "2026-11-24",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "The narrative begins with nighttime violence and the grim aftermath of late-1980s Sri Lanka, when bodies of young men were found on roads.",
-    "cast": [
-      "Kaushalaya Fernando",
-      "Mahendra Perera",
-      "W. Jayasiri",
-      "Rukmal Nirosh"
-    ],
-    "director": "Asoka Handagama",
-    "posterUrl": "/images/posters/sanda-dadayama-i.webp",
-    "backdropUrl": "/images/backdrops/sanda-dadayama-i.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=hwMuDEQD77k"
-  },
-  {
     "id": "jp-coco-a-wet-heart",
     "slug": "coco-a-wet-heart",
     "title": "COCO : කොකො",
@@ -672,6 +647,56 @@
     "posterUrl": "/images/posters/coco-a-wet-heart.webp",
     "backdropUrl": "",
     "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
+  },
+  {
+    "id": "eap-annamalai",
+    "slug": "annamalai-eap",
+    "title": "Annamalai",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Musical"
+    ],
+    "runtimeMin": 164,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
+    "cast": [
+      "Rajinikanth",
+      "Sarath Babu",
+      "Khusbhu Sundar"
+    ],
+    "director": "Suresh Krishna",
+    "posterUrl": "/images/posters/annamalai-eap.webp",
+    "backdropUrl": "/images/backdrops/annamalai-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=YjLixwQlA1w"
+  },
+  {
+    "id": "eap-arivu",
+    "slug": "arivu-eap",
+    "title": "Arivu",
+    "language": "Tamil",
+    "genres": [
+      "Drama",
+      "Docudrama"
+    ],
+    "runtimeMin": 131,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A teacher in a mountain village attempts to recruit students but discovers the women have been conditioned to fear education, putting him and his romantic interest in danger.",
+    "cast": [
+      "Vijay Kumar",
+      "Kayal Anandhi"
+    ],
+    "director": "Sathyasiva",
+    "posterUrl": "/images/posters/arivu-eap.webp",
+    "backdropUrl": "/images/backdrops/arivu-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=v9Tg2zkl8co"
   },
   {
     "id": "eap-maatrubhumi-may-war-rest-in-peace-hindi",
@@ -698,28 +723,6 @@
     "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
     "backdropUrl": "/images/backdrops/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=fA8-gXDoAk8"
-  },
-  {
-    "id": "eap-om-operation-mole-tamil",
-    "slug": "om-operation-mole-tamil-eap",
-    "title": "O.M Operation Mole",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Drama",
-      "Crime"
-    ],
-    "runtimeMin": 172,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
-    "cast": [],
-    "director": "Rajkumar Periasamy",
-    "posterUrl": "/images/posters/om-operation-mole-tamil-eap.webp",
-    "backdropUrl": "/images/backdrops/om-operation-mole-tamil-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=aGSOpb_6kv8"
   },
   {
     "id": "eap-manithee-the-fire-bird-tamil",
@@ -779,6 +782,31 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZKoa33502WQ"
   },
   {
+    "id": "eap-sanda-dadayama-2d-sinhala",
+    "slug": "sanda-dadayama-2d-sinhala-eap",
+    "title": "Sanda Dadayama",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 90,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "",
+    "cast": [
+      "Kaushalaya Fernando",
+      "Mahendra Perera",
+      "W. Jayasiri",
+      "Rukmal Nirosh"
+    ],
+    "director": "Asoka Handagama",
+    "posterUrl": "/images/posters/sanda-dadayama-2d-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/sanda-dadayama-2d-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=hwMuDEQD77k"
+  },
+  {
     "id": "eap-rahai-jeewithe-sinhala",
     "slug": "rahai-jeewithe-sinhala-eap",
     "title": "Rahai Jeewithe",
@@ -799,6 +827,28 @@
     "posterUrl": "/images/posters/rahai-jeewithe-sinhala-eap.webp",
     "backdropUrl": "/images/backdrops/rahai-jeewithe-sinhala-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=o5nlrvV4oXg"
+  },
+  {
+    "id": "eap-om-operation-mole-tamil",
+    "slug": "om-operation-mole-tamil-eap",
+    "title": "O.M Operation Mole",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Crime"
+    ],
+    "runtimeMin": 172,
+    "certificate": "",
+    "releaseDate": "2026-11-20",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
+    "cast": [],
+    "director": "Rajkumar Periasamy",
+    "posterUrl": "/images/posters/om-operation-mole-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/om-operation-mole-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=aGSOpb_6kv8"
   },
   {
     "id": "eap-scene-tamil",
