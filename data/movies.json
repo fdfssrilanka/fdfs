@@ -254,6 +254,48 @@
     "trailerUrl": "https://www.youtube.com/watch?v=lYXtL5TreOE"
   },
   {
+    "id": "scope-the-further-mis-adventures-of-cliff-booth",
+    "slug": "the-further-mis-adventures-of-cliff-booth",
+    "title": "The Further Mis-Adventures Of Cliff Booth",
+    "language": "English",
+    "genres": [
+      "Dark Comedy"
+    ],
+    "runtimeMin": 140,
+    "certificate": "",
+    "releaseDate": "2026-11-25",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+    "cast": [
+      "Brad Pitt"
+    ],
+    "director": "David Fincher",
+    "posterUrl": "/images/posters/the-further-mis-adventures-of-cliff-booth.webp",
+    "backdropUrl": "/images/backdrops/the-further-mis-adventures-of-cliff-booth.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=RjEZaUBbUvU"
+  },
+  {
+    "id": "scope-rbo-manon",
+    "slug": "rbo-manon",
+    "title": "Manon (Rbo)",
+    "language": "English",
+    "genres": [],
+    "runtimeMin": 190,
+    "certificate": "",
+    "releaseDate": "2026-12-12",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "In the seedy underbelly of 18th-century Paris, money is king. Nothing is sacred – even love itself can be bought for the right price. A native of this hedonistic underworld, Manon is caught between twin desires when she falls in love with the student Des Grieux. Steadfast and devoted, he offers the possibility of an honourable life – but the riches promised by the world of Parisian society remain tempting.",
+    "cast": [
+      "YASMINE NAGHDI"
+    ],
+    "director": "WILLIAM BRACEWELL",
+    "posterUrl": "",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=r2bDFbpRFpo"
+  },
+  {
     "id": "scope-godzilla-minus-zero",
     "slug": "godzilla-minus-zero",
     "title": "Godzilla Minus Zero (Japanese)",
@@ -438,7 +480,7 @@
       "Warnakulasooriya Udari"
     ],
     "director": "Jackson Anthony",
-    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
+    "posterUrl": "",
     "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
@@ -464,26 +506,6 @@
     "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
     "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
-  },
-  {
-    "id": "scope-rbo-manon",
-    "slug": "rbo-manon",
-    "title": "Manon (Rbo)",
-    "language": "English",
-    "genres": [],
-    "runtimeMin": 190,
-    "certificate": "",
-    "releaseDate": "2026-12-12",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "In the seedy underbelly of 18th-century Paris, money is king. Nothing is sacred – even love itself can be bought for the right price. A native of this hedonistic underworld, Manon is caught between twin desires when she falls in love with the student Des Grieux. Steadfast and devoted, he offers the possibility of an honourable life – but the riches promised by the world of Parisian society remain tempting.",
-    "cast": [
-      "YASMINE NAGHDI"
-    ],
-    "director": "WILLIAM BRACEWELL",
-    "posterUrl": "",
-    "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=r2bDFbpRFpo"
   },
   {
     "id": "scope-avengers-doomsday",
