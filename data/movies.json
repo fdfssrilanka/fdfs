@@ -485,29 +485,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
-    "id": "scope-maya-bonchi-sinhala",
-    "slug": "maya-bonchi-sinhala",
-    "title": "Maya Bonchi - මායා බෝංචි",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
-    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
-  },
-  {
     "id": "scope-avengers-doomsday",
     "slug": "avengers-doomsday",
     "title": "Avengers: Doomsday",
@@ -554,6 +531,29 @@
     "posterUrl": "/images/posters/dune-part-three.webp",
     "backdropUrl": "/images/backdrops/dune-part-three.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
+  },
+  {
+    "id": "scope-maya-bonchi-sinhala",
+    "slug": "maya-bonchi-sinhala",
+    "title": "Maya Bonchi - මායා බෝංචි",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
+    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
     "id": "scope-avengers-doomsday-tamil",
