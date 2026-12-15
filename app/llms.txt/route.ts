@@ -1,4 +1,5 @@
 import { LANGUAGES, getCities, getComingSoon, getNowShowing, getTheatresByCity, hasShowtimes } from "@/lib/data";
+import { movieIndexable } from "@/lib/indexing";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 // A plain-text guide for AI assistants and search engines (the llms.txt convention). Built from the same data as the site,
@@ -7,8 +8,9 @@ export const dynamic = "force-static";
 
 export function GET() {
   const link = (title: string, path: string, note?: string) => `- [${title}](${SITE_URL}${path})${note ? `: ${note}` : ""}`;
-  const nowShowing = getNowShowing();
-  const comingSoon = getComingSoon();
+  // Only films with something to show (sessions, or a coming-soon page with a synopsis), matching the sitemap.
+  const nowShowing = getNowShowing().filter(movieIndexable);
+  const comingSoon = getComingSoon().filter(movieIndexable);
   const cities = getCities()
     .map((c) => ({ ...c, theatres: getTheatresByCity(c.name).filter((t) => hasShowtimes(t.id)) }))
     .filter((c) => c.theatres.length);

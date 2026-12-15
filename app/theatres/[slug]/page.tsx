@@ -15,6 +15,7 @@ import Link from "next/link";
 import { getCinema, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
 import { formatLkr, shortDate } from "@/lib/format";
 import { timetable } from "@/lib/timetable";
+import { robotsFor } from "@/lib/indexing";
 import { ALSO_KNOWN_AS, joinList, theatreNames } from "@/lib/seo";
 import { getChainForTheatre } from "@/lib/chains";
 import { host, SITE_URL } from "@/lib/site";
@@ -49,6 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       : hasTimes
       ? `Movies at ${short}: show times, time table and online ticket booking for ${th.name} in ${th.city}.`
       : `${th.name} in ${th.city}: address, contact number, formats and a link to the cinema's own site for show times and online ticket booking.`,
+    robots: robotsFor(hasTimes),
     alternates: { canonical: `/theatres/${th.slug}` },
   };
 }

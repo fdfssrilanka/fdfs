@@ -17,6 +17,7 @@ import OffersSection from "@/components/OffersSection";
 import { getCinema, getListings, getMovie, getOffers, getOffersForCinemas, getMovies, getShowtimesForMovie, getTheatreById } from "@/lib/data";
 import { formatReleaseDate, formatRuntime, youtubeId } from "@/lib/format";
 import { regionOf } from "@/lib/geo";
+import { movieIndexable, robotsFor } from "@/lib/indexing";
 import { joinList, theatreNames } from "@/lib/seo";
 import { host, SITE_URL } from "@/lib/site";
 import { t } from "@/lib/i18n";
@@ -43,7 +44,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     ? `${movie.title} (${movie.language}) showtimes${names ? ` at ${names}` : " in Sri Lanka"}. Book ${movie.title} tickets online on the cinema's own site. Ticket prices vary by cinema and format.`
     : `${movie.title} (${movie.language}) is coming to Sri Lankan cinemas${movie.releaseDate ? ` on ${formatReleaseDate(movie.releaseDate)}` : ""}. Watch the trailer and check cinema showtimes and tickets.`;
   const images = movie.posterUrl ? [{ url: movie.posterUrl, width: 400, height: 600, alt: `${movie.title} poster` }] : undefined;
-  return { title, description, alternates: { canonical: `/movies/${movie.slug}` }, openGraph: { title, description, type: "video.movie", images }, twitter: { card: "summary_large_image", title, description } };
+  return { title, description, robots: robotsFor(movieIndexable(movie)), alternates: { canonical: `/movies/${movie.slug}` }, openGraph: { title, description, type: "video.movie", images }, twitter: { card: "summary_large_image", title, description } };
 }
 
 export default async function MoviePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -58,9 +59,9 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   const formats = [...new Set(showtimes.map((s) => s.format))].filter((f) => f !== "2D");
   const vid = youtubeId(movie.trailerUrl);
 
-  const jsonLd: object[] = [
+  // One @graph instead of a script per session: the soonest sessions say the same thing to a crawler, at a fraction of the page weight.
+  const graph: object[] = [
     {
-      "@context": "https://schema.org",
       "@type": "Movie",
       name: movie.title,
       description: movie.synopsis,
@@ -73,10 +74,9 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
       duration: movie.runtimeMin ? `PT${movie.runtimeMin}M` : undefined,
       trailer: vid ? { "@type": "VideoObject", name: `${movie.title} trailer`, embedUrl: `https://www.youtube.com/embed/${vid}`, thumbnailUrl: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`, uploadDate: movie.releaseDate || undefined } : undefined,
     },
-    ...[...showtimes].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).slice(0, 40).map((s) => {
+    ...[...showtimes].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).slice(0, 12).map((s) => {
       const th = getTheatreById(s.theatreId)!;
       return {
-        "@context": "https://schema.org",
         "@type": "ScreeningEvent",
         name: `${movie.title} at ${th.name}`,
         startDate: `${s.date}T${s.time}:00+05:30`,
@@ -99,8 +99,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
     ...(movie.cast.length ? [{ q: `Who stars in ${movie.title}?`, a: movie.cast.join(", ") }] : []),
     ...(movie.synopsis ? [{ q: `What is ${movie.title} about?`, a: movie.synopsis }] : []),
   ];
-  jsonLd.push({
-    "@context": "https://schema.org",
+  graph.push({
     "@type": "FAQPage",
     mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   });
@@ -116,7 +115,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
 
   return (
     <>
-      {jsonLd.map((d, i) => <JsonLd key={i} data={d} />)}
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": graph }} />
       <section className="relative isolate overflow-hidden border-b border-line">
         <Image src={movie.backdropUrl || movie.posterUrl} alt="" fill priority sizes="100vw" className={`-z-10 object-cover ${movie.backdropUrl ? "object-right lg:object-center" : "scale-110 opacity-40 blur-2xl"}`} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-bg via-bg/85 to-bg/10 max-sm:to-bg/60" />

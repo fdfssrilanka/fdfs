@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import PageIntro from "@/components/PageIntro";
 import PosterGrid from "@/components/PosterGrid";
 import { LANGUAGES, getMoviesByLanguage } from "@/lib/data";
+import { languageIndexable, robotsFor } from "@/lib/indexing";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGUAGES.map((l) => ({ lang: l.toLowerCase() }));
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return {
     title: `${COPY[lang].title} | fdfs.lk`,
     description: COPY[lang].intro,
+    robots: robotsFor(languageIndexable(lang)),
     alternates: { canonical: `/language/${lang.toLowerCase()}` },
   };
 }

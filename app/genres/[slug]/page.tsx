@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
 import { getGenre, getGenrePages, getPremiumFormats, getTag } from "@/lib/data";
+import { listIndexable, robotsFor } from "@/lib/indexing";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => getGenrePages().map((g) => ({ slug: g.slug }));
@@ -14,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${g.name} Movies in Sri Lanka – Now Showing & Coming Soon | fdfs.lk`,
     description: `${g.name} movies in Sri Lankan cinemas: ${g.movies.slice(0, 4).map((m) => m.title).join(", ")}. Showtimes, cinemas and ticket booking links.`,
+    robots: robotsFor(listIndexable(g.movies)),
     alternates: { canonical: `/genres/${g.slug}` },
   };
 }

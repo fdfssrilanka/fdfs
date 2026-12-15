@@ -9,6 +9,7 @@ import TheatreCard from "@/components/TheatreCard";
 import { getAreas, getArea, getCinema, getCities, getCity, getMoviesAtTheatre, getMoviesInCity as moviesInCity, getPremiumFormats, newestFirst, getTag, getTheatresByCity, regionLabel, regionSlug } from "@/lib/data";
 import { shortDate } from "@/lib/format";
 import { regionOf } from "@/lib/geo";
+import { cityIndexable, robotsFor, townIndexable } from "@/lib/indexing";
 import { joinList, theatreNames } from "@/lib/seo";
 import { getNearTown, getNearTowns, hallsNear } from "@/lib/nearby";
 import { SITE_URL } from "@/lib/site";
@@ -46,6 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
       title: `Film Halls in ${city.label} – Cinemas, Movies Showing & Time Table Today | fdfs.lk`,
       description: `${theatres.length} cinema${theatres.length === 1 ? "" : "s"} in ${city.label} (${joinList(theatres.slice(0, 3).map((t) => theatreNames(t).short))}): show times today and tomorrow${movies.length ? `, with ${joinList(movies.slice(0, 3).map((m) => m.title))} and more` : ""}, addresses and booking links.`,
+      robots: robotsFor(cityIndexable(city.name)),
       alternates: { canonical },
     };
   }
@@ -54,6 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `Film Halls & Cinemas in ${area.name} – Show Times & Tickets | fdfs.lk`,
     description: `${n} cinema${n === 1 ? "" : "s"} in ${area.name}: ${joinList(area.theatres.slice(0, 3).map((t) => t.name))}. Movies showing, time table, addresses and ticket booking links.`,
+    robots: robotsFor(townIndexable(area.theatres)),
     alternates: { canonical },
   };
 }
