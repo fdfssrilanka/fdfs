@@ -27,8 +27,14 @@ const exists = (p: string) => access(p).then(() => true, () => false);
 
 /** Download artwork once, then keep a resized WebP copy under /public/images. */
 async function localImage(url: string, dir: "posters" | "backdrops" | "offers", slug: string): Promise<string> {
-  if (!url) return "";
   const webp = path.join(IMG, dir, `${slug}.webp`);
+  if (!url) {
+    // The source gave no artwork this time (the film dropped off its "now showing" page but still has sessions,
+    // or the image was rejected). Keep the copy we already downloaded instead of blanking the film's poster.
+    if (!(await exists(webp))) return "";
+    if (dir === "posters") await ensureSmallPoster(webp);
+    return `/images/${dir}/${slug}.webp`;
+  }
   if (dir === "posters" && (await exists(webp))) await ensureSmallPoster(webp);
   if (!(await exists(webp))) {
     await mkdir(path.dirname(webp), { recursive: true });

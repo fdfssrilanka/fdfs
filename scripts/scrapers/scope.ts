@@ -81,13 +81,14 @@ async function movieDetail(slug: string) {
     cast: cast ? cast.split(/,\s*/) : [],
     releaseDate: parseRelease(release),
     trailerUrl: h.match(/"trailer":"(https:\/\/www\.youtube\.com\/[^"]+)"/)?.[1] ?? "",
-    backdropUrl: h.match(/https:\/\/scopecinemas-v2\.s3\.amazonaws\.com\/images\/[^"]*1500-x-425[^"]*\.jpg/)?.[0] ?? "",
+    backdropUrl: h.match(/https:\/\/scopecinemas-v2\.s3\.amazonaws\.com\/images\/[^"]*1500-?x-?425[^"]*\.(?:jpe?g|png|webp)/)?.[0] ?? "",
   };
 }
 
 const slugsFrom = (html: string) => [...new Set([...unescape(html).matchAll(/href="\/movies\/([a-z0-9-]+)"/g)].map((m) => m[1]))].filter((s) => !["now-showing", "coming-soon"].includes(s));
 
-const key = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, "");
+/** Letters and digits of any script, so a Tamil or Sinhala title still gives a key ("அவெஞ்சர்ஸ்: டூம்ஸ்டே" is not empty). */
+const key = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, "");
 
 /** normalised title -> poster URL, from each card's <img alt="The movie TITLE">. Matching by title avoids pairing an image with the next card's link. */
 function postersFrom(html: string): Map<string, string> {
@@ -105,7 +106,9 @@ export function artworkMatches(slug: string, url: string): boolean {
   // A file named only by its size ("400x600jpg.jpeg") says nothing either way, so it is kept.
   if (!file.replace(/\d+|x|jpe?g|png|webp|poster|banner/g, "")) return true;
   // Short titles: compare the title itself, not the language suffix of the slug ("kotu-sinhala" → "kotu").
-  return file.includes(key(slug.replace(/-(sinhala|tamil|hindi|english|telugu|malayalam)$/, "")).slice(0, 6));
+  const name = slug.replace(/-(sinhala|tamil|hindi|english|telugu|malayalam)$/, "");
+  // The file may drop a prefix the slug has ("rbo-manon" → "manon-400-x-600.jpg"), so any whole word of 5+ letters counts too.
+  return file.includes(key(name).slice(0, 6)) || name.split("-").some((w) => w.length >= 5 && file.includes(key(w)));
 }
 
 

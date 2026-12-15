@@ -291,8 +291,8 @@
       "YASMINE NAGHDI"
     ],
     "director": "WILLIAM BRACEWELL",
-    "posterUrl": "",
-    "backdropUrl": "",
+    "posterUrl": "/images/posters/rbo-manon.webp",
+    "backdropUrl": "/images/backdrops/rbo-manon.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=r2bDFbpRFpo"
   },
   {
@@ -480,7 +480,7 @@
       "Warnakulasooriya Udari"
     ],
     "director": "Jackson Anthony",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
     "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
@@ -575,8 +575,8 @@
       "Pedro Pascal"
     ],
     "director": "Anthony Russo",
-    "posterUrl": "",
-    "backdropUrl": "",
+    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
+    "backdropUrl": "/images/backdrops/avengers-doomsday-tamil.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
   },
   {
@@ -974,7 +974,7 @@
     "synopsis": "It follows a gifted boy named Nuwan and a compassionate young monk as they navigate childhood, faith, and the social pressures of sport.",
     "cast": [],
     "director": "",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/cricket-sadu-sinhala-1999-eap.webp",
     "backdropUrl": "",
     "trailerUrl": ""
   },
@@ -1031,7 +1031,7 @@
     "synopsis": "",
     "cast": [],
     "director": "",
-    "posterUrl": "",
+    "posterUrl": "/images/posters/mandaadi-tamil-m00000012-eap.webp",
     "backdropUrl": "",
     "trailerUrl": ""
   },
