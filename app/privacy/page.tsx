@@ -38,7 +38,7 @@ export default function Privacy() {
         <li>Your location is used in your browser to choose a city and sort cinemas. We don&apos;t store it.</li>
         <li>{accounts ? "Without an account, saved movies and theatres stay in your browser." : "Saved movies and theatres stay in your browser."}</li>
         <li>We count booking clicks anonymously, to see which showtimes people use. No cookies and no personal details.</li>
-        {GTM_ID && <li>We use Google Analytics to see which pages and buttons people use. It sets cookies in your browser, except for visitors in the European Economic Area, the UK and Switzerland, where analytics cookies stay off.</li>}
+        {GTM_ID && <li>We use Google Analytics to see which pages, films, cinemas and buttons people use, and what they search for. It sets cookies in your browser, except for visitors in the European Economic Area, the UK and Switzerland, where analytics cookies stay off.</li>}
         <li>We don&apos;t sell tickets and we don&apos;t sell your data.</li>
       </ul>
 
@@ -71,7 +71,7 @@ export default function Privacy() {
       <H2 id="clicks">Booking clicks</H2>
       <p>When you tap a showtime, a Book button, an offer, or a link that takes you to a cinema&apos;s website, we record a simple count: the type of link, the movie and theatre, the format, date and time, the destination website, the page you were on, and your country. We do not record your IP address, and we use no cookies or identifiers for this. The counts are stored with Cloudflare Workers Analytics Engine and are used only to understand which showtimes are useful.</p>
       {GTM_ID && (
-        <p>The same clicks, and clicks on other buttons and links on the site (what the button says, the part of the page it sits in, and where it leads), are also sent to Google Analytics as events, together with the pages you view. Google Analytics uses cookies to tell visits apart, and receives your IP address from your browser but does not log or store it for analytics. We do not turn on advertising features or share this with anyone else. Visitors in the European Economic Area, the UK and Switzerland are not tracked with cookies. You can block this with the browser add-on at <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">tools.google.com/dlpage/gaoptout</a> or in your browser settings.</p>
+        <p>The same clicks, and clicks on other buttons and links on the site (what the button says, the part of the page it sits in, and where it leads), are also sent to Google Analytics as events, together with the pages you view. So are a few other things you do on the site: the film or cinema page you open, the words you type in the search box, the city, date or format you choose, what you save with the heart, and when you share a page or play a trailer. Nothing you type anywhere else is sent. Google Analytics uses cookies to tell visits apart, and receives your IP address from your browser but does not log or store it for analytics. We do not turn on advertising features or share this with anyone else. Visitors in the European Economic Area, the UK and Switzerland are not tracked with cookies. You can block this with the browser add-on at <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">tools.google.com/dlpage/gaoptout</a> or in your browser settings.</p>
       )}
 
       <H2 id="partners">Services we use</H2>

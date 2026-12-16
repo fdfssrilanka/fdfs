@@ -10,6 +10,7 @@ import OfferTag from "@/components/OfferTag";
 import OffersSection from "@/components/OffersSection";
 import HeartButton from "@/components/HeartButton";
 import JsonLd from "@/components/JsonLd";
+import TrackView from "@/components/TrackView";
 import TheatreMovies from "@/components/TheatreMovies";
 import Link from "next/link";
 import { getCinema, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
@@ -88,6 +89,7 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 lg:grid lg:grid-cols-[minmax(0,56rem)_300px] lg:justify-between lg:gap-8">
       <div className="min-w-0">
+      <TrackView kind="theatre" id={th.id} title={th.name} detail={th.city} />
       <JsonLd
         data={{
           "@context": "https://schema.org",

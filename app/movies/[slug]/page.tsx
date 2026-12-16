@@ -8,6 +8,7 @@ import CastCircles from "@/components/CastCircles";
 import NewAndComingSoon from "@/components/NewAndComingSoon";
 import HeartButton from "@/components/HeartButton";
 import ShareButton from "@/components/ShareButton";
+import TrackView from "@/components/TrackView";
 import TrailerCard from "@/components/TrailerCard";
 import { Play } from "lucide-react";
 import Poster from "@/components/Poster";
@@ -116,6 +117,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@graph": graph }} />
+      <TrackView kind="movie" id={movie.id} title={movie.title} detail={String(movie.language)} />
       <section className="relative isolate overflow-hidden border-b border-line">
         <Image src={movie.backdropUrl || movie.posterUrl} alt="" fill priority sizes="100vw" className={`-z-10 object-cover ${movie.backdropUrl ? "object-right lg:object-center" : "scale-110 opacity-40 blur-2xl"}`} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-bg via-bg/85 to-bg/10 max-sm:to-bg/60" />

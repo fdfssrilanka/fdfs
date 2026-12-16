@@ -1,6 +1,7 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import { nearestRegion, type Coords } from "@/lib/geo";
+import { trackEvent } from "@/lib/track";
 
 const KEY = "fdfs-city";
 
@@ -89,8 +90,10 @@ export default function CityProvider({ children }: { children: React.ReactNode }
         const region = nearestRegion(from);
         setCoords(from);
         setLocating(false);
-        if (region) setCity(region);
-        else setLocateError("No cinemas we track within 150 km of you.");
+        if (region) {
+          setCity(region);
+          trackEvent("select_city", { city: region, method: "locate" });
+        } else setLocateError("No cinemas we track within 150 km of you.");
       },
       (err) => {
         setLocating(false);

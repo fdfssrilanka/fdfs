@@ -4,6 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { BadgePercent, CalendarClock, ChevronDown, CirclePlay, Clapperboard, Heart, Languages, LocateFixed, MapPin, Menu, Popcorn, Search, UserRound, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { t } from "@/lib/i18n";
+import { trackEvent } from "@/lib/track";
 import Logo from "./Logo";
 import { useCity } from "./CityProvider";
 import { useFavorites } from "./FavoritesProvider";
@@ -83,10 +84,18 @@ function SearchBox({ items, autoFocus = false, onDone }: { items: SearchItem[]; 
     const s = q.trim().toLowerCase();
     return s ? items.filter((i) => i.title.toLowerCase().includes(s)).slice(0, 8) : [];
   }, [q, items]);
-  const open = (href: string) => {
+  const term = q.trim().toLowerCase().slice(0, 40);
+  const open = (href: string, picked?: SearchItem) => {
+    trackEvent("search", { search_term: term, content_type: picked?.type.toLowerCase(), content_name: picked?.title.slice(0, 100), result_count: String(results.length) });
     router.push(href);
     setQ("");
     onDone?.();
+  };
+
+  /** Enter or the search button: open the best match, or record a search that found nothing. */
+  const submit = () => {
+    if (results[0]) open(results[0].href, results[0]);
+    else if (term) trackEvent("search", { search_term: term, result_count: "0" });
   };
 
   return (
@@ -95,13 +104,13 @@ function SearchBox({ items, autoFocus = false, onDone }: { items: SearchItem[]; 
         autoFocus={autoFocus}
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        onKeyDown={(e) => e.key === "Enter" && results[0] && open(results[0].href)}
+        onKeyDown={(e) => e.key === "Enter" && submit()}
         type="search"
         placeholder={t("search.placeholder")}
         aria-label={t("search.placeholder")}
         className="h-11 w-full rounded-full border border-line bg-bg pl-5 pr-14 text-sm text-ink placeholder:text-muted focus:border-accent focus:outline-none"
       />
-      <button aria-label="Search" onClick={() => results[0] && open(results[0].href)} className="absolute right-1.5 top-1/2 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-link2 text-white">
+      <button aria-label="Search" onClick={submit} className="absolute right-1.5 top-1/2 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-link2 text-white">
         <Search className="size-4" aria-hidden />
       </button>
       {q.trim() && (
@@ -109,7 +118,7 @@ function SearchBox({ items, autoFocus = false, onDone }: { items: SearchItem[]; 
           {results.length ? (
             results.map((r) => (
               <li key={r.href}>
-                <Link href={r.href} onClick={() => open(r.href)} className="flex min-h-12 items-center justify-between gap-3 px-4 py-2 text-sm hover:bg-surface-2">
+                <Link href={r.href} onClick={() => open(r.href, r)} className="flex min-h-12 items-center justify-between gap-3 px-4 py-2 text-sm hover:bg-surface-2">
                   <span className="truncate font-semibold">{r.title}</span>
                   <span className="shrink-0 text-xs text-muted">{r.type} · {r.sub}</span>
                 </Link>
@@ -131,7 +140,7 @@ export function CitySelect({ cities, className = "" }: { cities: string[]; class
       <label className="relative inline-flex h-full min-h-11 items-center gap-1.5 rounded-full border border-line bg-surface pl-3 pr-8 text-sm font-semibold">
         <MapPin aria-hidden className="size-4 text-link" />
         <span className="sr-only">{t("city.select")}</span>
-        <select value={city} onChange={(e) => setCity(e.target.value)} className="max-w-32 cursor-pointer appearance-none bg-transparent pr-1 text-ink focus:outline-none">
+        <select value={city} onChange={(e) => { setCity(e.target.value); trackEvent("select_city", { city: e.target.value || "All cities", method: "select" }); }} className="max-w-32 cursor-pointer appearance-none bg-transparent pr-1 text-ink focus:outline-none">
           <option value="" className="bg-surface">All cities</option>
           {cities.map((c) => (
             <option key={c} value={c} className="bg-surface">{c}{detected && c === city ? " (auto)" : ""}</option>

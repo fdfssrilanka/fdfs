@@ -2,6 +2,7 @@
 import { X } from "lucide-react";
 import { useEffect } from "react";
 import { youtubeId } from "@/lib/format";
+import { trackEvent } from "@/lib/track";
 
 export default function TrailerModal({ url, title, onClose }: { url: string; title: string; onClose: () => void }) {
   const id = youtubeId(url);
@@ -11,6 +12,10 @@ export default function TrailerModal({ url, title, onClose }: { url: string; tit
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
+
+  useEffect(() => {
+    if (id) trackEvent("trailer_play", { content_name: title.replace(/^Trailer:\s*/i, "").slice(0, 100), page_path: location.pathname });
+  }, [id, title]);
 
   if (!id) return null;
   return (

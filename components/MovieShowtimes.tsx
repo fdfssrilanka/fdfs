@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import type { Showtime, Theatre } from "@/lib/types";
 import { regionOf } from "@/lib/geo";
 import { t } from "@/lib/i18n";
+import { trackEvent } from "@/lib/track";
 import DateStrip from "./DateStrip";
 import ExperienceBadge, { BadgeRow, hasBadge } from "./ExperienceBadge";
 import HeartButton from "./HeartButton";
@@ -77,7 +78,7 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
         <label className="relative inline-flex items-center gap-1.5 text-sm font-bold text-link">
           <MapPin className="size-4" aria-hidden />
           <span className="sr-only">{t("city.select")}</span>
-          <select value={city} onChange={(e) => setCityOverride(e.target.value)} className="min-h-11 cursor-pointer rounded-md bg-transparent pr-1 text-link focus:outline-none">
+          <select value={city} onChange={(e) => { setCityOverride(e.target.value); trackEvent("select_city", { city: e.target.value || "All cities", method: "film_page" }); }} className="min-h-11 cursor-pointer rounded-md bg-transparent pr-1 text-link focus:outline-none">
             <option value="" className="bg-surface text-ink">{t("movie.allCities")}</option>
             {cities.map((c) => (
               <option key={c} value={c} className="bg-surface text-ink">{c}</option>
@@ -91,9 +92,9 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
 
       {formats.length > 1 && (
         <div className="no-scrollbar mt-3 flex gap-2 overflow-x-auto" role="group" aria-label="Format">
-          <button className={chip(activeFormat === "")} onClick={() => setFormat("")}>{t("movie.allFormats")}</button>
+          <button className={chip(activeFormat === "")} onClick={() => { setFormat(""); trackEvent("select_format", { format: "All formats" }); }}>{t("movie.allFormats")}</button>
           {formats.map((f) => (
-            <button key={f} className={chip(activeFormat === f)} onClick={() => setFormat(f)}>{f}</button>
+            <button key={f} className={chip(activeFormat === f)} onClick={() => { setFormat(f); trackEvent("select_format", { format: f }); }}>{f}</button>
           ))}
         </div>
       )}

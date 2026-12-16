@@ -1,5 +1,6 @@
 "use client";
 import { dateParts } from "@/lib/format";
+import { trackEvent } from "@/lib/track";
 
 export default function DateStrip({ dates, selected, onSelect, today }: { dates: string[]; selected: string; onSelect: (d: string) => void; today: string | null }) {
   return (
@@ -13,7 +14,7 @@ export default function DateStrip({ dates, selected, onSelect, today }: { dates:
             <button
               role="tab"
               aria-selected={active}
-              onClick={() => onSelect(d)}
+              onClick={() => { onSelect(d); trackEvent("select_date", { show_date: d, page_path: location.pathname }); }}
               className={`flex min-h-16 w-16 shrink-0 flex-col items-center justify-center rounded-xl border text-xs font-semibold ${active ? "border-link2 bg-link2 text-white" : "border-line bg-surface text-ink hover:border-link2"}`}
             >
               <span className="uppercase">{d === today ? "Today" : p.day}</span>

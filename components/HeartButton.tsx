@@ -1,6 +1,7 @@
 "use client";
 import { Heart } from "lucide-react";
 import { useFavorites, type SavedKind } from "./FavoritesProvider";
+import { trackEvent } from "@/lib/track";
 
 interface Props {
   id: string;
@@ -27,6 +28,7 @@ export default function HeartButton({ id, name, kind = "theatre", label = false,
         e.preventDefault();
         e.stopPropagation();
         toggle(kind, id);
+        trackEvent(saved ? "remove_from_wishlist" : "add_to_wishlist", { content_type: kind, content_name: name.slice(0, 100), [kind === "movie" ? "movie_id" : "theatre_id"]: id, page_path: location.pathname });
       }}
       className={`inline-flex items-center justify-center gap-2 rounded-full text-sm font-semibold hover:text-accent ${overlay ? "size-9 bg-black/70 ring-1 ring-white/25" : "min-h-11 min-w-11"} ${saved ? "text-accent" : overlay ? "text-white" : "text-ink/80"} ${className}`}
     >
