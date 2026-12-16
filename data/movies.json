@@ -135,29 +135,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
   },
   {
-    "id": "scope-annamalai-1992-tamil",
-    "slug": "annamalai-1992-tamil",
-    "title": "Annamalai – 1992",
-    "language": "Tamil",
-    "genres": [
-      "Comdy",
-      "Drama"
-    ],
-    "runtimeMin": 165,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
-    "cast": [
-      "Rajinikanth"
-    ],
-    "director": "Suresh Krishna",
-    "posterUrl": "/images/posters/annamalai-1992-tamil.webp",
-    "backdropUrl": "/images/backdrops/annamalai-1992-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=9Qln87o5PvE"
-  },
-  {
     "id": "scope-zero-a-d-the-birth-of-christ",
     "slug": "zero-a-d-the-birth-of-christ",
     "title": "Zero A.D.: The Birth Of Christ",
@@ -169,7 +146,7 @@
     "certificate": "",
     "releaseDate": "2026-12-11",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world",
     "cast": [
       "Deva Cassel",
@@ -276,73 +253,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=RjEZaUBbUvU"
   },
   {
-    "id": "scope-rbo-manon",
-    "slug": "rbo-manon",
-    "title": "Manon (Rbo)",
-    "language": "English",
-    "genres": [],
-    "runtimeMin": 190,
-    "certificate": "",
-    "releaseDate": "2026-12-12",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "In the seedy underbelly of 18th-century Paris, money is king. Nothing is sacred – even love itself can be bought for the right price. A native of this hedonistic underworld, Manon is caught between twin desires when she falls in love with the student Des Grieux. Steadfast and devoted, he offers the possibility of an honourable life – but the riches promised by the world of Parisian society remain tempting.",
-    "cast": [
-      "YASMINE NAGHDI"
-    ],
-    "director": "WILLIAM BRACEWELL",
-    "posterUrl": "/images/posters/rbo-manon.webp",
-    "backdropUrl": "/images/backdrops/rbo-manon.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=r2bDFbpRFpo"
-  },
-  {
-    "id": "scope-godzilla-minus-zero",
-    "slug": "godzilla-minus-zero",
-    "title": "Godzilla Minus Zero (Japanese)",
-    "language": "English",
-    "genres": [
-      "Epic",
-      "Action"
-    ],
-    "runtimeMin": 135,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Set in 1949, the Shikishima family confronts a fresh catastrophe two years after surviving their previous ordeal with the legendary monster.",
-    "cast": [
-      "Minami Hamabe",
-      "Ryūnosuke Kamiki"
-    ],
-    "director": "Takashi Yamazaki",
-    "posterUrl": "/images/posters/godzilla-minus-zero.webp",
-    "backdropUrl": "/images/backdrops/godzilla-minus-zero.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=B-cZQN06bCM"
-  },
-  {
-    "id": "scope-train-tamil",
-    "slug": "train-tamil",
-    "title": "Train",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "runtimeMin": 125,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
-    "cast": [
-      "Vijay Sethupathi"
-    ],
-    "director": "Mysskin",
-    "posterUrl": "/images/posters/train-tamil.webp",
-    "backdropUrl": "/images/backdrops/train-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=RpjvbsqyUUQ"
-  },
-  {
     "id": "scope-ebenezer",
     "slug": "ebenezer",
     "title": "Ebenezer",
@@ -388,31 +298,6 @@
     "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
     "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
-  },
-  {
-    "id": "scope-hello-kadhal-tamil",
-    "slug": "hello-kadhal-tamil",
-    "title": "Hello Kadhal",
-    "language": "Tamil",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "runtimeMin": 125,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A gambler in Pondicherry falls for a woman who came to interview him. Their budding romance faces complications when his past relationship resurfaces, forcing him to confront his life choices.",
-    "cast": [
-      "Arya",
-      "Nikhila Vimal",
-      "Vaishnavi Chaitanya"
-    ],
-    "director": "Nikhil Muraly",
-    "posterUrl": "/images/posters/hello-kadhal-tamil.webp",
-    "backdropUrl": "/images/backdrops/hello-kadhal-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=w_xelqOAdRk"
   },
   {
     "id": "scope-maatrubhumi-hindi",
@@ -485,6 +370,29 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
+    "id": "scope-maya-bonchi-sinhala",
+    "slug": "maya-bonchi-sinhala",
+    "title": "Maya Bonchi - මායා බෝංචි",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
+    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
+  },
+  {
     "id": "scope-avengers-doomsday",
     "slug": "avengers-doomsday",
     "title": "Avengers: Doomsday",
@@ -531,53 +439,6 @@
     "posterUrl": "/images/posters/dune-part-three.webp",
     "backdropUrl": "/images/backdrops/dune-part-three.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
-  },
-  {
-    "id": "scope-maya-bonchi-sinhala",
-    "slug": "maya-bonchi-sinhala",
-    "title": "Maya Bonchi - මායා බෝංචි",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
-    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
-  },
-  {
-    "id": "scope-avengers-doomsday-tamil",
-    "slug": "avengers-doomsday-tamil",
-    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday)",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Adventure"
-    ],
-    "runtimeMin": 151,
-    "certificate": "",
-    "releaseDate": "2026-12-17",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
-    "cast": [
-      "Robert Downey Jr.",
-      "Pedro Pascal"
-    ],
-    "director": "Anthony Russo",
-    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
-    "backdropUrl": "/images/backdrops/avengers-doomsday-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
   },
   {
     "id": "scope-jumanji-open-world",
@@ -721,32 +582,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=v9Tg2zkl8co"
   },
   {
-    "id": "eap-maatrubhumi-may-war-rest-in-peace-hindi",
-    "slug": "maatrubhumi-may-war-rest-in-peace-hindi-eap",
-    "title": "Maatrubhumi: May War Rest in Peace",
-    "language": "Hindi",
-    "genres": [
-      "Action",
-      "History",
-      "War"
-    ],
-    "runtimeMin": 155,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
-    "cast": [
-      "Salman Khan",
-      "Chitrangda Singh",
-      "Mukesh Rishi"
-    ],
-    "director": "Apoorva Lakhia",
-    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
-    "backdropUrl": "/images/backdrops/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=fA8-gXDoAk8"
-  },
-  {
     "id": "eap-manithee-the-fire-bird-tamil",
     "slug": "manithee-the-fire-bird-tamil-eap",
     "title": "Manithee: The Fire Bird",
@@ -773,6 +608,57 @@
     "posterUrl": "/images/posters/manithee-the-fire-bird-tamil-eap.webp",
     "backdropUrl": "/images/backdrops/manithee-the-fire-bird-tamil-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=u5gBiaU7N8M"
+  },
+  {
+    "id": "eap-hello-kadhal-tamil",
+    "slug": "hello-kadhal-tamil-eap",
+    "title": "Hello Kadhal",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "runtimeMin": 128,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A gambler in Pondicherry falls for a woman who came to interview him. Their budding romance faces complications when his past relationship resurfaces, forcing him to confront his life choices.",
+    "cast": [
+      "Arya",
+      "Nikhila Vimal",
+      "Vaishnavi Chaitanya"
+    ],
+    "director": "Nikhil Muraly",
+    "posterUrl": "/images/posters/hello-kadhal-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/hello-kadhal-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=w_xelqOAdRk"
+  },
+  {
+    "id": "eap-train-tamil",
+    "slug": "train-tamil-eap",
+    "title": "Train",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "runtimeMin": 146,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
+    "cast": [
+      "Vijay Sethupathi",
+      "Shruti Haasan",
+      "Thrigun"
+    ],
+    "director": "Mysskin",
+    "posterUrl": "/images/posters/train-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/train-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=RpjvbsqyUUQ"
   },
   {
     "id": "eap-agini-jaya-2d-sinhala",
