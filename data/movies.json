@@ -941,5 +941,110 @@
     "posterUrl": "",
     "backdropUrl": "",
     "trailerUrl": "https://www.youtube.com/watch?v=AvM8PZUgxRI"
+  },
+  {
+    "slug": "godzilla-minus-zero-japanese",
+    "title": "Godzilla Minus Zero",
+    "language": "Japanese",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-11-20",
+    "synopsis": "Two years after surviving their first brush with the monster, the Shikishima family is dragged into a fresh disaster in 1949.",
+    "cast": [
+      "Minami Hamabe",
+      "Ryunosuke Kamiki"
+    ],
+    "director": "",
+    "id": "bms-godzilla-minus-zero-japanese",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/godzilla-minus-zero-japanese.webp"
+  },
+  {
+    "slug": "heart-of-the-beast",
+    "title": "Heart of the Beast",
+    "language": "English",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-09-25",
+    "synopsis": "After a plane crash deep in the Alaskan wilderness, a former Navy SEAL and his retired military dog have to rely on each other to survive and find their way home.",
+    "cast": [
+      "Brad Pitt",
+      "J. K. Simmons"
+    ],
+    "director": "David Ayer",
+    "id": "bms-heart-of-the-beast",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/heart-of-the-beast.webp"
+  },
+  {
+    "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
+    "title": "MaatruBhumi: May War Rest in Peace",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-01",
+    "synopsis": "A drama based on the June 2020 clash between Indian and Chinese troops in Ladakh's Galwan Valley, following the courage and sacrifice of the soldiers in a high-altitude standoff.",
+    "cast": [
+      "Salman Khan",
+      "Chitrangada Singh"
+    ],
+    "director": "Apoorva Lakhia",
+    "id": "bms-maatrubhumi-may-war-rest-in-peace-hindi",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi.webp"
+  },
+  {
+    "slug": "avengers-doomsday-tamil",
+    "title": "Avengers: Doomsday",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-17",
+    "synopsis": "Heroes from different universes are pushed onto a collision course and must face a threat unlike any they have met before. Tamil-language showings.",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Chris Evans",
+      "Anthony Mackie",
+      "Pedro Pascal",
+      "Tom Hiddleston",
+      "Vanessa Kirby"
+    ],
+    "director": "Joe Russo, Anthony Russo",
+    "id": "bms-avengers-doomsday-tamil",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp"
   }
 ]

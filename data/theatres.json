@@ -973,7 +973,7 @@
   },
   {
     "id": "nfc-cinecity-maradana",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "cinecity-maradana",
     "name": "Cinecity Maradana",
     "city": "Colombo",
@@ -990,14 +990,14 @@
     ],
     "phone": "+94115355055",
     "details": "3 screens · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "specs": [
       "3 Screens",
       "AC"
     ],
     "priceFrom": 700,
     "priceTo": 700,
-    "priceAsOf": "2026-12-16"
+    "priceAsOf": "2026-12-16",
+    "confirmed": true
   },
   {
     "id": "nfc-ruby-maligawatta",
@@ -1049,7 +1049,7 @@
   },
   {
     "id": "nfc-eros-pamankada",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "eros-pamankada",
     "name": "Eros Pamankada",
     "city": "Colombo",
@@ -1065,7 +1065,6 @@
     ],
     "phone": "+94776770129",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "source": "nfc",
     "confirmed": true,
     "specs": [
       "1 Screen",
