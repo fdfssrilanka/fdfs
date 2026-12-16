@@ -26,7 +26,7 @@ export default function AdSquare() {
         {live ? (
           <ins key={pathname} className="adsbygoogle" style={{ display: "inline-block", width: "300px", height: "250px" }} data-ad-client={CLIENT} data-ad-slot={SLOT} />
         ) : (
-          <div className="relative flex h-[250px] w-[300px] flex-col items-center justify-center gap-3 overflow-hidden rounded-sm border border-line bg-gradient-to-b from-[#3a1a00] to-[#121212] p-5 text-center">
+          <div className="relative flex h-[250px] w-[300px] flex-col items-center justify-center gap-3 overflow-hidden rounded-sm border border-line bg-gradient-to-b from-[#3a3000] to-[#121212] p-5 text-center">
             <span className="absolute right-1 top-1 rounded bg-black/60 px-1 text-[9px] font-bold uppercase tracking-wider text-muted">Sample ad</span>
             <span className="flex size-14 items-center justify-center rounded-full bg-accent text-accent-ink"><Megaphone className="size-7" aria-hidden /></span>
             <span className="font-display text-3xl uppercase leading-none text-accent">Your brand on the big screen</span>

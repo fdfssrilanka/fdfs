@@ -9,7 +9,7 @@ export default function TimePills({ showtimes, now }: { showtimes: Showtime[]; n
     <ul className="flex flex-wrap gap-2">
       {sorted.map((s) => {
         const past = now ? isPast(s.date, s.time, now) : false;
-        const cls = "flex h-[35px] w-[71px] items-center justify-center rounded text-base font-bold leading-4 text-white";
+        const cls = "flex h-[35px] w-[71px] items-center justify-center rounded text-base font-bold leading-4 text-accent-ink";
         return (
           <li key={`${s.theatreId}-${s.time}-${s.format}`}>
             {past ? (

@@ -16,7 +16,7 @@ declare global {
 /** Stand-in creative (728×90) shown until AdSense is configured, so the slot and its size are visible. */
 function DummyAd() {
   return (
-    <div className="relative flex h-[3.1rem] w-full max-w-[728px] items-center gap-3 overflow-hidden rounded-sm border border-line bg-gradient-to-r from-[#2a1200] via-[#3a1a00] to-[#121212] px-3 md:h-[5.25rem] md:px-6">
+    <div className="relative flex h-[3.1rem] w-full max-w-[728px] items-center gap-3 overflow-hidden rounded-sm border border-line bg-gradient-to-r from-[#2a2300] via-[#3a3000] to-[#121212] px-3 md:h-[5.25rem] md:px-6">
       <span className="absolute right-1 top-1 rounded bg-black/60 px-1 text-[9px] font-bold uppercase tracking-wider text-muted">Sample ad</span>
       <span className="hidden size-12 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink md:flex">
         <Megaphone className="size-6" aria-hidden />
