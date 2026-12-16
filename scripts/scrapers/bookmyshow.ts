@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import type { Cinema, Movie, Showtime, Theatre } from "../../lib/types";
 import { colomboDateTime } from "../lib/showtime-window";
+import { findMovies } from "../lib/match";
 
 /**
  * Showtimes and ticket prices from lk.bookmyshow.com, read from the snapshot in data/raw/bookmyshow.txt.
@@ -33,7 +34,10 @@ const NEW: Record<string, { name: string; city: string; town: string }> = {
   CBBT: { name: "Cinelma Theater", city: "Badulla", town: "Badulla" },
 };
 
-/** BookMyShow movie index (file order) → our movie id. Movies we have no page for are left out and not imported. */
+/**
+ * BookMyShow movie page name → our movie id. Only needed where the title match below cannot tell (a different title, a
+ * language or format edition). A listed id that no longer exists is ignored and the title match takes over.
+ */
 const MOVIE_TO_ID: Record<string, string> = {
   "jailer-2": "scope-jailer-2-tamil", "eda-ra": "scope-eda-re-sinhala", "ahasa-tharam": "scope-ahasa-tharam-sinhala",
   "man-hoyanne-premayak": "eap-2002", "teardrop-nation-episode-1": "scope-teardrop-nation-foundations-of-conflict-ep-1",
@@ -65,6 +69,26 @@ const EXTRA_MOVIES: (Omit<Movie, "id" | "status" | "featured" | "certificate" | 
   { bms: "villain", slug: "villain-sinhala", title: "Villain", language: "Sinhala", genres: ["Action"], runtimeMin: null, releaseDate: "2024-01-04", synopsis: "", cast: ["Kelum Aryan", "Dasuni Sinethma", "Sudhiksha Samadhi", "Sanju Samarasinghe", "Sheran Peiris"], director: "Lassana Jayasekara" },
   { bms: "ethalaya", slug: "ethalaya-sinhala", title: "Ethalaya", language: "Sinhala", genres: ["Action"], runtimeMin: 98, releaseDate: "2020-03-05", synopsis: "", cast: ["Kelum Kularatne", "Chamathka Lakmini", "Shehani Perera"], director: "Nalaka Vithanage" },
 ];
+
+/** Languages BookMyShow puts in a page name when a film has one page per language. */
+const LANGUAGES = ["tamil", "sinhala", "hindi", "english"];
+
+/**
+ * The film of ours that a BookMyShow page name stands for. The hand-kept table wins; otherwise the name is read as a title
+ * and matched the way the other importers do, so a new film needs no table entry. When a title has several language
+ * editions, the language in the name picks one; if nothing does, the film is left out rather than guessed.
+ */
+function resolveMovie(slug: string, movieList: Movie[]): Movie | undefined {
+  const mapped = MOVIE_TO_ID[slug];
+  const known = mapped ? movieList.find((m) => m.id === mapped) : undefined;
+  if (known) return known;
+  const words = slug.split("-");
+  const wanted = LANGUAGES.find((l) => words.includes(l));
+  let hits = findMovies(movieList, words.filter((w) => w !== wanted).join(" "), slug);
+  if (wanted) hits = hits.filter((m) => String(m.language).toLowerCase() === wanted);
+  if (hits.length > 1) hits = hits.filter((m) => !/imax/i.test(m.slug));
+  return hits.length === 1 ? hits[0] : undefined;
+}
 
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -125,6 +149,7 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
   const result: BmsResult = { ...emptyResult };
   const touched = new Set<string>();
   const unmatched = new Set<string>();
+  const resolved = new Map<string, string | undefined>();
   const skipped = new Set<string>();
   const prices = new Map<string, { from: number; to: number }>();
 
@@ -149,8 +174,9 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
         if (p > 0) { const r = prices.get(th.id); prices.set(th.id, r ? { from: Math.min(r.from, p), to: Math.max(r.to, p) } : { from: p, to: p }); }
       }
     }
-    const movieId = MOVIE_TO_ID[movie.slug];
-    if (!movieId || !movieList.some((candidate) => candidate.id === movieId)) { unmatched.add(movie.slug); continue; }
+    if (!resolved.has(movie.slug)) resolved.set(movie.slug, resolveMovie(movie.slug, movieList)?.id);
+    const movieId = resolved.get(movie.slug);
+    if (!movieId) { unmatched.add(movie.slug); continue; }
     if (!th) continue;
     if (hasOwn.has(th.id)) { skipped.add(th.id); continue; }
     const format = /3D$/.test(groups.get(gi) ?? "") ? "3D" : "2D";

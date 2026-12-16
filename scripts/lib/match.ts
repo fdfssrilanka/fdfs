@@ -11,10 +11,15 @@ export const slugBase = (slug: string) =>
 const titleKey = (t: string) =>
   t.replace(/\([^)]*\)/g, "").replace(/\s[–—-]\s*(19|20[0-2])\d\d\b/g, "").replace(/[^\x00-\x7F]/g, " ").toLowerCase().replace(/\b(i|imax|2d|3d|sinhala|tamil|hindi|english)\b/g, " ").replace(/[^a-z0-9]/g, "");
 
-/** Find the movie already known under another site's naming, preferring the plain (non-IMAX) edition. */
-export function findMovie(movies: Movie[], title: string, slug: string): Movie | undefined {
+/** Every movie already known under another site's naming (an edition per language or format can share a title). */
+export function findMovies(movies: Movie[], title: string, slug: string): Movie[] {
   const base = slugBase(slug);
   const tk = titleKey(title);
-  const hits = movies.filter((m) => (tk && titleKey(m.title) === tk) || slugBase(m.slug) === base);
+  return movies.filter((m) => (tk && titleKey(m.title) === tk) || slugBase(m.slug) === base);
+}
+
+/** Find the movie already known under another site's naming, preferring the plain (non-IMAX) edition. */
+export function findMovie(movies: Movie[], title: string, slug: string): Movie | undefined {
+  const hits = findMovies(movies, title, slug);
   return hits.find((m) => !/imax/i.test(m.slug)) ?? hits[0];
 }
