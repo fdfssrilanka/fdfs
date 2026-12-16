@@ -2082,7 +2082,7 @@
   },
   {
     "id": "nfc-seran-cinema",
-    "cinemaId": "nfc",
+    "cinemaId": "bms",
     "slug": "seran-cinema",
     "name": "Seran Cinema",
     "city": "Kilinochchi",
@@ -2098,14 +2098,14 @@
     ],
     "phone": "",
     "details": "1 screen · A/C",
-    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
     ],
     "priceFrom": 500,
     "priceTo": 1500,
-    "priceAsOf": "2026-12-16"
+    "priceAsOf": "2026-12-16",
+    "confirmed": true
   },
   {
     "id": "nfc-sas-trincomalee",
