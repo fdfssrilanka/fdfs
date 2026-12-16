@@ -23,7 +23,9 @@ Key events (conversions) in GA: `showtime_click`, `book_button_click`, `other_ci
 
 Custom dimensions registered in GA (event scope): click_text, click_area, click_section, click_target, click_element,
 movie_id, theatre_id, cinema_id, format, show_date, show_time, destination_host, content_type, content_name,
-movie_language, city, method, search_term.
+movie_language, city, method.
 
-`search_term` is the text typed in the header search (lower-cased, 40 characters at most). Nothing typed in any other
-field is ever sent. The privacy page (`app/privacy/page.tsx`) describes these events; keep it in step when adding one.
+`search_term` is the text typed in the header search (lower-cased, 40 characters at most). GA refuses to register it as
+a custom dimension ("Failed to save custom definition", tried 2026-12-16 under two different names, so the parameter
+itself is rejected). It is probably because GA already reads `search_term` into its built-in "Search term" dimension;
+check that dimension in Explore once data arrives. Nothing typed in any other field is ever sent. The privacy page (`app/privacy/page.tsx`) describes these events; keep it in step when adding one.
