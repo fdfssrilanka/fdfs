@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Set by `next upgrade --agent=security`: keeps the build reminding us if Next.js ever falls behind a security release.
   experimental: { agentUpgrade: "security" },
+  // Postgres driver for visitor accounts: its Cloudflare Workers socket files are not picked up by the file tracer, so the Worker build fails without them.
+  outputFileTracingIncludes: { "/**": ["./node_modules/pg-cloudflare/**/*"] },
   // Images are already downloaded at the sizes we use, so no image optimizer runs on Cloudflare Workers. The custom loader only picks
   // the small poster copy for narrow slots; the size lists are short so each srcset stays short (200 and 320 are the two poster files; nothing is wider than 320 except banners, which have one file).
   images: { loader: "custom", loaderFile: "./lib/image-loader.ts", imageSizes: [200, 320], deviceSizes: [640] },
