@@ -28,4 +28,7 @@ movie_language, city, method.
 `search_term` is the text typed in the header search (lower-cased, 40 characters at most). GA refuses to register it as
 a custom dimension ("Failed to save custom definition", tried 2026-12-16 under two different names, so the parameter
 itself is rejected). It is probably because GA already reads `search_term` into its built-in "Search term" dimension;
-check that dimension in Explore once data arrives. Nothing typed in any other field is ever sent. The privacy page (`app/privacy/page.tsx`) describes these events; keep it in step when adding one.
+check that dimension in Explore once data arrives. Nothing typed in any other field is ever sent. Tag Manager loads lazily (`lazyOnload`, after the page is idle), later than `view_movie` / `view_theatre`, which fire as the page
+hydrates. `trackEvent` therefore holds an event until `window.gtag` exists (checks every 0.5 s for up to 20 s) and then
+sends it; without that, those two events were silently dropped on the live site (found 2026-12-16).
+The privacy page (`app/privacy/page.tsx`) describes these events; keep it in step when adding one.

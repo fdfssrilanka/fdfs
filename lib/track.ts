@@ -23,16 +23,42 @@ export interface ClickEvent {
   time?: string;
 }
 
+type Gtag = (command: "event", name: string, params: Record<string, string>) => void;
+const getGtag = () => (window as unknown as { gtag?: Gtag }).gtag;
+
+// Events fired before Tag Manager has loaded wait here and are sent, in order, the moment it is ready.
+const waiting: [string, Record<string, string>][] = [];
+let waitTimer: ReturnType<typeof setInterval> | undefined;
+
 /**
  * Sends a Google Analytics event through the Google tag inside the Tag Manager container (see components/Analytics.tsx).
- * Does nothing when Tag Manager is not loaded. Empty values are left out.
+ * Tag Manager loads once the page is idle (lazyOnload), later than the page's own first effects such as TrackView, so an
+ * event fired before that waits (up to 20 seconds) instead of being lost. Does nothing when Tag Manager never loads.
+ * Empty values are left out.
  */
 export function trackEvent(name: string, params: Record<string, string | undefined> = {}) {
   try {
     if (isInternal()) return;
-    const gtag = (window as unknown as { gtag?: (command: "event", name: string, params: Record<string, string>) => void }).gtag;
-    if (!gtag) return;
-    gtag("event", name, Object.fromEntries(Object.entries(params).filter((e): e is [string, string] => !!e[1])));
+    const clean = Object.fromEntries(Object.entries(params).filter((e): e is [string, string] => !!e[1]));
+    const gtag = getGtag();
+    if (gtag) {
+      gtag("event", name, clean);
+      return;
+    }
+    waiting.push([name, clean]);
+    if (waitTimer) return;
+    let tries = 0;
+    waitTimer = setInterval(() => {
+      const ready = getGtag();
+      if (!ready && ++tries <= 40) return;
+      clearInterval(waitTimer);
+      waitTimer = undefined;
+      const batch = waiting.splice(0);
+      if (!ready) return;
+      for (const [n, p] of batch) {
+        try { ready("event", n, p); } catch {}
+      }
+    }, 500);
   } catch {}
 }
 
