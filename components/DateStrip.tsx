@@ -3,7 +3,7 @@ import { dateParts } from "@/lib/format";
 
 export default function DateStrip({ dates, selected, onSelect, today }: { dates: string[]; selected: string; onSelect: (d: string) => void; today: string | null }) {
   return (
-    <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg/95 px-4 backdrop-blur md:top-20">
+    <div className="sticky top-[4.5rem] z-30 -mx-4 border-b border-line bg-bg/95 px-4 backdrop-blur md:top-24">
       <div role="tablist" aria-label="Choose date" className="no-scrollbar flex gap-2 overflow-x-auto py-3">
         {dates.map((d, idx) => {
           const p = dateParts(d);

@@ -21,7 +21,7 @@ export default function AdSquare() {
 
   return (
     <aside aria-label="Advertisement" className="hidden lg:block">
-      <div className="sticky top-24">
+      <div className="sticky top-28">
         <span className="mb-1 block text-center text-[10px] uppercase tracking-widest text-muted">Advertisement</span>
         {live ? (
           <ins key={pathname} className="adsbygoogle" style={{ display: "inline-block", width: "300px", height: "250px" }} data-ad-client={CLIENT} data-ad-slot={SLOT} />

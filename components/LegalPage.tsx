@@ -31,7 +31,7 @@ export default function LegalPage({ title, current, toc, children }: { title: st
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-12">
       <aside className="mb-8 lg:mb-0">
-        <nav aria-label="Legal pages" className="lg:sticky lg:top-24">
+        <nav aria-label="Legal pages" className="lg:sticky lg:top-28">
           <p className="mb-2 text-xs font-bold uppercase tracking-wider text-muted">Legal</p>
           <ul className="flex flex-wrap gap-2 lg:block lg:space-y-1">
             {LINKS.map((l) => (
