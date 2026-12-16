@@ -43,7 +43,16 @@ npm run preview    # build with OpenNext and run locally in workerd
 npm run deploy     # build and deploy the Worker
 ```
 
-Then add the custom domain `fdfs.lk` under Workers & Pages → fdfs-lk → Settings → Domains. Config lives in `wrangler.jsonc` and `open-next.config.ts`. Images are served unoptimized (`next.config.ts`) because they're already sized.
+Then add the custom domain `fdfs.lk` under Workers & Pages → fdfs → Settings → Domains. Config lives in `wrangler.jsonc` and `open-next.config.ts`. Images are served unoptimized (`next.config.ts`) because they're already sized.
+
+### Deploy from GitHub (Cloudflare Workers Builds)
+
+Connect the repo under Workers & Pages → fdfs → Settings → Build, with:
+
+- **Build command:** `npx opennextjs-cloudflare build` (without it the deploy step stops with "Could not find compiled Open Next config")
+- **Deploy command:** `npx wrangler deploy`
+
+The `name` in `wrangler.jsonc` must equal the Worker's name in the dashboard (`fdfs`), or the build is rejected. The D1 database (`fdfs-db`) is created by Wrangler on the first deploy because `wrangler.jsonc` gives no `database_id`; enable **Analytics Engine** for the account first (Storage & databases → Analytics Engine → Enable) or the deploy fails on the `CLICKS` binding. Each push to `main`, including the daily showtimes refresh, then rebuilds and redeploys the site.
 
 ## Location
 
