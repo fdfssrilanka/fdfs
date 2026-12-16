@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { CalendarClock, ChevronDown, CirclePlay, Clapperboard, Heart, Languages, LocateFixed, MapPin, Menu, Popcorn, Search, UserRound, X } from "lucide-react";
+import { BadgePercent, CalendarClock, ChevronDown, CirclePlay, Clapperboard, Heart, Languages, LocateFixed, MapPin, Menu, Popcorn, Search, UserRound, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { t } from "@/lib/i18n";
 import Logo from "./Logo";
@@ -20,6 +20,7 @@ const NAV = [
   { label: t("nav.theatres"), href: "/theatres", icon: Popcorn },
   { label: t("nav.comingSoon"), href: "/coming-soon", icon: CalendarClock },
   { label: "Trailers", href: "/#trailers", icon: CirclePlay },
+  { label: "Special offers", href: "/offers", icon: BadgePercent },
 ];
 const LANGS = ["Tamil", "Sinhala", "English", "Hindi"];
 
@@ -145,6 +146,7 @@ export function CitySelect({ cities, className = "" }: { cities: string[]; class
   );
 }
 
+// The full menu needs about 1,100px; narrower than 1,160px the hamburger drawer (which lists the same items) takes over.
 export default function Header({ items, cities }: { items: SearchItem[]; cities: string[] }) {
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
@@ -164,16 +166,16 @@ export default function Header({ items, cities }: { items: SearchItem[]; cities:
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-nav">
       <div className="mx-auto flex h-[4.5rem] max-w-7xl items-center gap-3 px-4 md:h-24">
-        <button aria-label="Open menu" onClick={() => setMenu(true)} className="-ml-2 flex size-11 items-center justify-center md:hidden">
+        <button aria-label="Open menu" onClick={() => setMenu(true)} className="-ml-2 flex size-11 items-center justify-center min-[1160px]:hidden">
           <Menu />
         </button>
         <Logo />
         <div className="mx-4 hidden max-w-lg flex-1 md:block">
           <SearchBox items={items} />
         </div>
-        <nav aria-label="Primary" className="ml-auto hidden items-center md:flex">
+        <nav aria-label="Primary" className="ml-auto hidden items-center min-[1160px]:flex">
           {NAV.map(({ label, href, icon: Icon }) => (
-            <Link key={href} href={href} className={`flex w-20 flex-col items-center gap-1 py-1 text-[11px] font-semibold hover:text-accent ${pathname === href ? "text-accent" : "text-ink/90"}`}>
+            <Link key={href} href={href} className={`flex w-20 flex-col items-center gap-1 whitespace-nowrap py-1 text-[11px] font-semibold hover:text-accent ${pathname === href ? "text-accent" : "text-ink/90"}`}>
               <Icon className="size-6" aria-hidden strokeWidth={1.75} />
               {label}
             </Link>
@@ -193,7 +195,7 @@ export default function Header({ items, cities }: { items: SearchItem[]; cities:
         </div>
       )}
       {menu && (
-        <div className="fixed inset-0 z-50 md:hidden" role="dialog" aria-modal>
+        <div className="fixed inset-0 z-50 min-[1160px]:hidden" role="dialog" aria-modal>
           <button aria-label="Close menu" className="absolute inset-0 bg-black/70" onClick={() => setMenu(false)} />
           <div className="absolute inset-y-0 left-0 flex w-72 flex-col gap-4 overflow-y-auto bg-bg p-4">
             <div className="flex items-center justify-between">
