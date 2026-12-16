@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import LegalPage, { Contact, H2 } from "@/components/LegalPage";
+import { accountsEnabled } from "@/lib/accounts/config";
 import { GTM_ID } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | fdfs.lk",
-  description: "How fdfs.lk handles your location, saved items and booking clicks. No accounts, no tracking cookies of our own.",
+  description: "How fdfs.lk handles your location, saved items, optional account and booking clicks. No tracking cookies of our own.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -22,15 +23,20 @@ const TOC = [
 ];
 
 export default function Privacy() {
+  const accounts = accountsEnabled();
   return (
-    <LegalPage title="Privacy policy" current="/privacy" toc={TOC}>
+    <LegalPage title="Privacy policy" current="/privacy" toc={accounts ? [...TOC.slice(0, 4), { id: "account", label: "Accounts" }, ...TOC.slice(4)] : TOC}>
       <p>This policy explains what fdfs.lk (&ldquo;we&rdquo;, &ldquo;us&rdquo;) does with information when you use the website. We keep it to the minimum needed to show you cinemas and showtimes.</p>
 
       <H2 id="summary">In short</H2>
       <ul>
-        <li>There are no accounts, and we don&apos;t ask for your name, email or phone number to use the site.</li>
+        {accounts ? (
+          <li>You don&apos;t need an account to use the site. If you choose to create one, we keep your email, an optional name, a scrambled (hashed) copy of your password, and the movies and theatres you save.</li>
+        ) : (
+          <li>There are no accounts, and we don&apos;t ask for your name, email or phone number to use the site.</li>
+        )}
         <li>Your location is used in your browser to choose a city and sort cinemas. We don&apos;t store it.</li>
-        <li>Saved movies and theatres stay in your browser.</li>
+        <li>{accounts ? "Without an account, saved movies and theatres stay in your browser." : "Saved movies and theatres stay in your browser."}</li>
         <li>We count booking clicks anonymously, to see which showtimes people use. No cookies and no personal details.</li>
         {GTM_ID && <li>We use Google Analytics to see which pages and buttons people use. It sets cookies in your browser, except for visitors in the European Economic Area, the UK and Switzerland, where analytics cookies stay off.</li>}
         <li>We don&apos;t sell tickets and we don&apos;t sell your data.</li>
@@ -48,6 +54,19 @@ export default function Privacy() {
 
       <H2 id="browser">Saved in your browser</H2>
       <p>The site stores a few preferences in your browser&apos;s local storage: the city you chose, and the movies and theatres you saved with the heart button. This stays on your device. We can&apos;t see it, and clearing your browser data removes it. See the <a href="/cookies">cookie policy</a> for the exact items.</p>
+
+      {accounts && (
+        <>
+          <H2 id="account">Accounts</H2>
+          <p>Creating an account is optional. It lets you keep your saved movies and theatres on every device you sign in on.</p>
+          <ul>
+            <li><strong>What we store:</strong> your email address, the name you give (optional), a one-way hash of your password (we can&apos;t read your password), the movies and theatres you save, and the dates you joined and last signed in. We also keep a short record of recent sign-in attempts for 24 hours to block password guessing.</li>
+            <li><strong>What we use it for:</strong> signing you in and showing your saved items. We don&apos;t send marketing email and we don&apos;t share or sell this information. It is kept in a database at our hosting and database providers, who process it for us.</li>
+            <li><strong>Signing in</strong> sets two small cookies on your device (see the <a href="/cookies">cookie policy</a>).</li>
+            <li><strong>Deleting your account:</strong> open <a href="/account">Your account</a> and choose <em>Delete my account</em>. Your account and everything saved to it is removed straight away.</li>
+          </ul>
+        </>
+      )}
 
       <H2 id="clicks">Booking clicks</H2>
       <p>When you tap a showtime, a Book button, an offer, or a link that takes you to a cinema&apos;s website, we record a simple count: the type of link, the movie and theatre, the format, date and time, the destination website, the page you were on, and your country. We do not record your IP address, and we use no cookies or identifiers for this. The counts are stored with Cloudflare Workers Analytics Engine and are used only to understand which showtimes are useful.</p>

@@ -7,9 +7,11 @@ import Analytics from "@/components/Analytics";
 import ClickTracker from "@/components/ClickTracker";
 import CityProvider from "@/components/CityProvider";
 import FavoritesProvider from "@/components/FavoritesProvider";
+import SavePrompt from "@/components/SavePrompt";
 import Footer from "@/components/Footer";
 import Header, { type SearchItem } from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
+import { accountsEnabled } from "@/lib/accounts/config";
 import { getCities, getMovies, getTheatres } from "@/lib/data";
 import { SITE_URL } from "@/lib/site";
 
@@ -80,7 +82,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Script async strategy="afterInteractive" crossOrigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT}`} />
         )}
         <CityProvider>
-          <FavoritesProvider>
+          <FavoritesProvider accounts={accountsEnabled()}>
           <AdBanner />
           {/* Boxed layout: lighter page background at the sides, darker content column in the middle. */}
           <div className="mx-auto min-h-dvh w-full max-w-[1320px] bg-bg shadow-[0_0_0_1px_rgba(255,255,255,0.04)]">
@@ -88,6 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <main>{children}</main>
             <Footer />
           </div>
+          <SavePrompt />
           </FavoritesProvider>
         </CityProvider>
       </body>

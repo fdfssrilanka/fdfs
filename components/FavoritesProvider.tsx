@@ -1,17 +1,32 @@
 "use client";
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { HINT_COOKIE } from "@/lib/accounts/config";
 
 export type SavedKind = "theatre" | "movie";
 const KEYS: Record<SavedKind, string> = { theatre: "fdfs-saved-theatres", movie: "fdfs-saved-movies" };
+/** Set by the sign-in and sign-up forms: on the next page load, add this browser's saved items to the account once. */
+export const MERGE_FLAG = "fdfs-merge-saved";
+const PROMPT_SEEN = "fdfs-save-prompt"; // sessionStorage: ask at most once per visit
+const PROMPT_SNOOZE = "fdfs-save-prompt-until"; // localStorage: "Not now" stays quiet for two weeks
+const SNOOZE_MS = 14 * 24 * 60 * 60 * 1000;
+
+type Lists = Record<SavedKind, string[]>;
 
 interface Ctx {
   ids: (kind: SavedKind) => string[];
   has: (kind: SavedKind, id: string) => boolean;
   toggle: (kind: SavedKind, id: string) => void;
   total: number;
+  /** Visitor accounts are switched on for this site. */
+  accounts: boolean;
+  /** The signed-in member, once the server has confirmed it. */
+  member: { name: string } | null;
+  /** Show the "create an account to keep this" note. */
+  prompt: boolean;
+  dismissPrompt: (snooze: boolean) => void;
 }
 
-const Context = createContext<Ctx>({ ids: () => [], has: () => false, toggle: () => {}, total: 0 });
+const Context = createContext<Ctx>({ ids: () => [], has: () => false, toggle: () => {}, total: 0, accounts: false, member: null, prompt: false, dismissPrompt: () => {} });
 export const useFavorites = () => useContext(Context);
 
 const read = (key: string): string[] => {
@@ -23,32 +38,150 @@ const read = (key: string): string[] => {
   }
 };
 
-/** Saved theatres and movies live in this browser only (localStorage). */
-export default function FavoritesProvider({ children }: { children: React.ReactNode }) {
-  const [saved, setSaved] = useState<Record<SavedKind, string[]>>({ theatre: [], movie: [] });
+const write = (kind: SavedKind, list: string[]) => {
+  try {
+    localStorage.setItem(KEYS[kind], JSON.stringify(list));
+  } catch {}
+};
+
+const hasHint = () => document.cookie.split("; ").includes(`${HINT_COOKIE}=1`);
+const clearHint = () => {
+  document.cookie = `${HINT_COOKIE}=; Max-Age=0; path=/`;
+};
+
+interface Synced {
+  name: string;
+  movie: string[];
+  theatre: string[];
+}
+let inflight: Promise<Synced | null> | undefined;
+
+/**
+ * Asks the server for this member's saved lists. Right after sign-in (the merge flag) it first sends what this browser had saved.
+ * One request is shared by everything that asks at the same moment (React runs effects twice in development).
+ * Returns null when not signed in (the stale marker is cleared) or when the server can't be reached.
+ */
+function syncAccount(local: Lists): Promise<Synced | null> {
+  inflight ??= (async () => {
+    try {
+      const merge = localStorage.getItem(MERGE_FLAG) === "1";
+      const res = await fetch("/api/saved", merge ? { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify(local) } : undefined);
+      if (res.status === 401) {
+        clearHint();
+        localStorage.removeItem(MERGE_FLAG);
+        return null;
+      }
+      if (!res.ok) return null;
+      const d = (await res.json()) as { name?: string; movie?: string[]; theatre?: string[] };
+      if (merge) localStorage.removeItem(MERGE_FLAG);
+      return { name: d.name ?? "", movie: d.movie ?? [], theatre: d.theatre ?? [] };
+    } catch {
+      return null;
+    } finally {
+      inflight = undefined;
+    }
+  })();
+  return inflight;
+}
+
+/** On sign-out the saved lists belong to the account, not to this browser, so a shared computer doesn't keep them. */
+export function forgetLocalSaved() {
+  try {
+    for (const k of Object.values(KEYS)) localStorage.removeItem(k);
+    localStorage.removeItem(MERGE_FLAG);
+  } catch {}
+  clearHint();
+}
+
+/**
+ * Saved theatres and movies. Guests keep them in this browser (localStorage). Signed-in members keep them in their account,
+ * with this browser holding a copy so the hearts show instantly.
+ */
+export default function FavoritesProvider({ accounts = false, children }: { accounts?: boolean; children: React.ReactNode }) {
+  const [saved, setSaved] = useState<Lists>({ theatre: [], movie: [] });
+  const [member, setMember] = useState<{ name: string } | null>(null);
+  const [prompt, setPrompt] = useState(false);
+  const savedRef = useRef(saved);
+  const memberRef = useRef(false);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+
+  const adopt = useCallback((next: Lists) => {
+    savedRef.current = next;
+    setSaved(next);
+    write("theatre", next.theatre);
+    write("movie", next.movie);
+  }, []);
 
   useEffect(() => {
-    setSaved({ theatre: read(KEYS.theatre), movie: read(KEYS.movie) });
+    const local: Lists = { theatre: read(KEYS.theatre), movie: read(KEYS.movie) };
+    savedRef.current = local;
+    setSaved(local);
+
     const sync = (e: StorageEvent) => {
       const kind = (Object.keys(KEYS) as SavedKind[]).find((k) => KEYS[k] === e.key);
-      if (kind) setSaved((p) => ({ ...p, [kind]: read(KEYS[kind]) }));
+      if (!kind) return;
+      const next = { ...savedRef.current, [kind]: read(KEYS[kind]) };
+      savedRef.current = next;
+      setSaved(next);
     };
     window.addEventListener("storage", sync);
-    return () => window.removeEventListener("storage", sync);
+
+    let stale = false;
+    if (accounts && hasHint()) {
+      syncAccount(local).then((r) => {
+        if (stale || !r) return;
+        memberRef.current = true;
+        setMember({ name: r.name });
+        adopt({ movie: r.movie, theatre: r.theatre });
+      });
+    }
+    return () => {
+      stale = true;
+      window.removeEventListener("storage", sync);
+    };
+  }, [accounts, adopt]);
+
+  const dismissPrompt = useCallback((snooze: boolean) => {
+    clearTimeout(timer.current);
+    setPrompt(false);
+    if (snooze) {
+      try {
+        localStorage.setItem(PROMPT_SNOOZE, String(Date.now() + SNOOZE_MS));
+      } catch {}
+    }
   }, []);
 
-  const toggle = useCallback((kind: SavedKind, id: string) => {
-    setSaved((prev) => {
-      const list = prev[kind];
-      const next = list.includes(id) ? list.filter((x) => x !== id) : [...list, id];
-      try {
-        localStorage.setItem(KEYS[kind], JSON.stringify(next));
-      } catch {}
-      return { ...prev, [kind]: next };
-    });
+  const maybePrompt = useCallback(() => {
+    try {
+      if (sessionStorage.getItem(PROMPT_SEEN) || Date.now() < Number(localStorage.getItem(PROMPT_SNOOZE) ?? 0)) return;
+      sessionStorage.setItem(PROMPT_SEEN, "1");
+    } catch {}
+    setPrompt(true);
+    timer.current = setTimeout(() => setPrompt(false), 15_000);
   }, []);
+
+  const toggle = useCallback(
+    (kind: SavedKind, id: string) => {
+      const list = savedRef.current[kind];
+      const on = !list.includes(id);
+      const next = on ? [...list, id] : list.filter((x) => x !== id);
+      savedRef.current = { ...savedRef.current, [kind]: next };
+      setSaved(savedRef.current);
+      write(kind, next);
+      if (memberRef.current) {
+        fetch("/api/saved", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, id, on }), keepalive: true }).catch(() => {});
+      } else if (on && accounts) {
+        maybePrompt();
+      }
+    },
+    [accounts, maybePrompt],
+  );
 
   const ids = useCallback((kind: SavedKind) => saved[kind], [saved]);
   const has = useCallback((kind: SavedKind, id: string) => saved[kind].includes(id), [saved]);
-  return <Context.Provider value={{ ids, has, toggle, total: saved.theatre.length + saved.movie.length }}>{children}</Context.Provider>;
+  return (
+    <Context.Provider value={{ ids, has, toggle, total: saved.theatre.length + saved.movie.length, accounts, member, prompt, dismissPrompt }}>
+      {children}
+    </Context.Provider>
+  );
 }

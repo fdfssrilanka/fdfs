@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 
-const PRIVATE = ["/admin", "/owner", "/login", "/api/"];
+const PRIVATE = ["/admin", "/owner", "/login", "/account", "/api/"];
 
 // AI search and assistant crawlers, named so the intent is explicit: the site wants to be read and cited.
 // A named group replaces the "*" group for that bot, so the private paths are repeated here.

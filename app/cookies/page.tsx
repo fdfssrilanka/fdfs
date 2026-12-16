@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import LegalPage, { Contact, H2 } from "@/components/LegalPage";
+import { accountsEnabled } from "@/lib/accounts/config";
 import { GTM_ID } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -22,7 +23,13 @@ const STORAGE = [
   { name: "fdfs-saved-theatres", purpose: "Theatres you saved with the heart button.", kept: "Until you clear it" },
 ];
 
+const ACCOUNT_COOKIES = [
+  { name: "fdfs_member", purpose: "Keeps you signed in to your account. Signed, and not readable by scripts on the page.", kept: "30 days" },
+  { name: "fdfs_m", purpose: "A marker that you are signed in, so the site only asks for your saved items when it needs to.", kept: "30 days" },
+];
+
 export default function Cookies() {
+  const accounts = accountsEnabled();
   return (
     <LegalPage title="Cookie policy" current="/cookies" toc={TOC}>
       <p>This page lists the cookies and similar browser storage used on fdfs.lk, so you know what is on your device and how to remove it.</p>
@@ -44,7 +51,24 @@ export default function Cookies() {
           </tbody>
         </table>
       </div>
-      <p>These are needed for the features you ask for, and they never leave your browser. Our booking-click counts use no cookies or identifiers (see the <a href="/privacy">privacy policy</a>).</p>
+      <p>These are needed for the features you ask for, and they never leave your browser{accounts ? " unless you sign in to an account, which then keeps your saved items for you" : ""}. Our booking-click counts use no cookies or identifiers (see the <a href="/privacy">privacy policy</a>).</p>
+      {accounts && (
+        <>
+          <p>If you create an account and sign in, the site also sets two functional cookies. They are only used to keep you signed in:</p>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-line">
+            <table className="w-full min-w-[32rem] text-left text-sm">
+              <thead className="bg-surface text-xs uppercase tracking-wider text-muted">
+                <tr><th className="p-3">Name</th><th className="p-3">Purpose</th><th className="p-3">Kept</th></tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {ACCOUNT_COOKIES.map((s) => (
+                  <tr key={s.name}><td className="p-3 font-mono text-xs text-ink">{s.name}</td><td className="p-3">{s.purpose}</td><td className="p-3">{s.kept}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
 
       <H2 id="third">Third parties</H2>
       <ul>

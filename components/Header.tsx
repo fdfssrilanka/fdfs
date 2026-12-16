@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { CalendarClock, ChevronDown, CirclePlay, Clapperboard, Heart, Languages, LocateFixed, MapPin, Menu, Popcorn, Search, X } from "lucide-react";
+import { CalendarClock, ChevronDown, CirclePlay, Clapperboard, Heart, Languages, LocateFixed, MapPin, Menu, Popcorn, Search, UserRound, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { t } from "@/lib/i18n";
 import Logo from "./Logo";
@@ -30,6 +30,18 @@ function SavedLink({ pathname }: { pathname: string }) {
       <Heart className="size-6" aria-hidden strokeWidth={1.75} />
       Saved
       {total > 0 && <span className="absolute right-4 top-0 flex min-w-4 items-center justify-center rounded-full bg-accent px-1 text-[10px] font-black leading-4 text-accent-ink">{total}</span>}
+    </Link>
+  );
+}
+
+/** Only shown once visitor accounts are switched on. */
+function AccountLink({ pathname }: { pathname: string }) {
+  const { accounts, member } = useFavorites();
+  if (!accounts) return null;
+  return (
+    <Link href={member ? "/account" : "/account/sign-in"} className={`flex w-20 flex-col items-center gap-1 py-1 text-[11px] font-semibold hover:text-accent ${pathname.startsWith("/account") ? "text-accent" : "text-ink/90"}`}>
+      <UserRound className="size-6" aria-hidden strokeWidth={1.75} />
+      {member ? "Account" : "Sign in"}
     </Link>
   );
 }
@@ -136,6 +148,7 @@ export function CitySelect({ cities, className = "" }: { cities: string[]; class
 export default function Header({ items, cities }: { items: SearchItem[]; cities: string[] }) {
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
+  const { accounts, member } = useFavorites();
   const pathname = usePathname();
   const first = useRef(true);
 
@@ -167,6 +180,7 @@ export default function Header({ items, cities }: { items: SearchItem[]; cities:
           ))}
           <LanguageMenu />
           <SavedLink pathname={pathname} />
+          <AccountLink pathname={pathname} />
           <CitySelect cities={cities} className="ml-3" />
         </nav>
         <button aria-label="Search" onClick={() => setSearch((s) => !s)} className="ml-auto flex size-11 items-center justify-center md:hidden">
@@ -188,7 +202,7 @@ export default function Header({ items, cities }: { items: SearchItem[]; cities:
             </div>
             <CitySelect cities={cities} />
             <ul>
-              {[...NAV, { label: "Saved", href: "/saved", icon: Heart }, ...LANGS.map((l) => ({ label: `${l} movies`, href: `/language/${l.toLowerCase()}`, icon: Clapperboard }))].map(({ label, href, icon: Icon }) => (
+              {[...NAV, { label: "Saved", href: "/saved", icon: Heart }, ...(accounts ? [{ label: member ? "Account" : "Sign in", href: member ? "/account" : "/account/sign-in", icon: UserRound }] : []), ...LANGS.map((l) => ({ label: `${l} movies`, href: `/language/${l.toLowerCase()}`, icon: Clapperboard }))].map(({ label, href, icon: Icon }) => (
                 <li key={href}>
                   <Link href={href} className="flex min-h-12 items-center gap-3 border-b border-line text-base font-semibold"><Icon className="size-5 text-accent" aria-hidden />{label}</Link>
                 </li>
