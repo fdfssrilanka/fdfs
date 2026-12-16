@@ -25,7 +25,7 @@ export default function Footer() {
     <footer className="mt-12 border-t border-line bg-black">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-8 px-4 py-10 sm:grid-cols-3 lg:grid-cols-6">
         <div className="col-span-2 sm:col-span-3 lg:col-span-1">
-          <Logo markClassName="h-24" />
+          <Logo />
           <p className="mt-3 text-sm text-muted">{getNowShowing().length} movies now showing across Sri Lanka.</p>
         </div>
         <Col title="Movies" links={[{ label: "Show times today", href: "/showtimes/today" }, { label: "Show times tomorrow", href: "/showtimes/tomorrow" }, { label: t("row.nowShowing"), href: "/movies" }, { label: t("row.comingSoon"), href: "/coming-soon" }, { label: "New releases by month", href: "/new-releases" }, ...getGenrePages().slice(0, 4).map((g) => ({ label: `${g.name} movies`, href: `/genres/${g.slug}` }))]} />
