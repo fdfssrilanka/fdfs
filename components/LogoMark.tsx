@@ -1,12 +1,11 @@
 /**
- * The fdfs.lk mark: two torn cinema tickets, "FD" (first day, cream) over "FS" (first show, gold).
- * Drawn for a dark background: the dark line between the tickets is the same colour as the page.
- * The standalone file is public/logo/fdfs-mark.svg.
+ * The fdfs.lk mark: a yellow ticket stub that spells FDFS, with a torn edge above a cream strip.
+ * The standalone file is public/logo/fdfs-mark.svg; the two-ticket version (FD first day, FS first show) is public/logo/fdfs-tickets.svg.
  */
 export default function LogoMark({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 120 144" className={className} role="img" aria-hidden>
-      <g><g transform="rotate(-3.5 60 107)"><path fill="#FFB020" d="M10 75L15 70L20 75L25 70L30 75L35 70L40 75L45 70L50 75L55 70L60 75L65 70L70 75L75 70L80 75L85 70L90 75L95 70L100 75L105 70L110 75V131Q110 140 101 140H19Q10 140 10 131Z"/><path fill="#121212" d="M25 82H55V93H36V101H51V112H36V124H25Z"/><path fill="none" stroke="#121212" strokeWidth="11" d="M88.66 92.35A11.5 7.75 0 1 0 78 103A11.5 7.75 0 1 1 67.34 113.65"/></g><path fill="#F5F2EB" stroke="#121212" strokeWidth="3" strokeLinejoin="round" d="M10 13Q10 4 19 4H101Q110 4 110 13V66L110 66L105 71L100 66L95 71L90 66L85 71L80 66L75 71L70 66L65 71L60 66L55 71L50 66L45 71L40 66L35 71L30 66L25 71L20 66L15 71L10 66Z"/><path fill="#121212" fillRule="evenodd" d="M25 10H55V21H36V29H51V40H36V52H25ZM59 10H75C89 10 95 20 95 31C95 42 89 52 75 52H59ZM70 21V41H75C81 41 84 37 84 31C84 25 81 21 75 21Z"/></g>
+    <svg viewBox="0 0 100 100" className={className} role="img" aria-hidden>
+      <rect width="100" height="100" rx="16" fill="#FFD60A"/><path fill="#F5F2EB" d="M0 74L4.5 79.5L11 74L17.5 79.5L24 74L30.5 79.5L37 74L43.5 79.5L50 74L56.5 79.5L63 74L69.5 79.5L76 74L82.5 79.5L89 74L95.5 79.5L100 79.5V84Q100 100 84 100H16Q0 100 0 84Z"/><path fill="none" stroke="#0C0C0E" strokeWidth="3.4" strokeLinejoin="round" d="M-2 74L4.5 79.5L11 74L17.5 79.5L24 74L30.5 79.5L37 74L43.5 79.5L50 74L56.5 79.5L63 74L69.5 79.5L76 74L82.5 79.5L89 74L95.5 79.5L102 74"/><path fill="#0C0C0E" fillRule="evenodd" d="M7 14H26V20.5H13.5V33.5H23V40H13.5V62H7ZM29.33 14H38.83Q48.33 14 48.33 24V52Q48.33 62 38.83 62H29.33ZM35.83 20.5H37.83Q41.83 20.5 41.83 24.5V51.5Q41.83 55.5 37.83 55.5H35.83ZM51.66 14H70.66V20.5H58.16V33.5H67.66V40H58.16V62H51.66Z"/><path fill="none" stroke="#0C0C0E" strokeWidth="6.5" d="M89.74 24.5C89.74 19.5 86.99 17.25 83.49 17.25C79.99 17.25 77.24 19.8 77.24 25.5C77.24 36 89.74 39 89.74 50.5C89.74 56 86.99 58.75 83.49 58.75C79.99 58.75 77.24 56.5 77.24 51.5"/>
     </svg>
   );
 }
