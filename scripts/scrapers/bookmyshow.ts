@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import type { Cinema, Movie, Showtime, Theatre } from "../../lib/types";
 import { colomboDateTime } from "../lib/showtime-window";
 import { findMovies } from "../lib/match";
@@ -57,18 +57,16 @@ const MOVIE_TO_ID: Record<string, string> = {
   "avengers-doomsday-3d": "scope-avengers-doomsday", "avengers-doomsday-tamil": "scope-avengers-doomsday-tamil", "avengers-doomsday-3d-tamil": "scope-avengers-doomsday-tamil",
 };
 
-/** Movies BookMyShow lists that no other source had. Details from each movie's BookMyShow page; posters saved in public/images/posters. */
-const EXTRA_MOVIES: (Omit<Movie, "id" | "status" | "featured" | "certificate" | "backdropUrl" | "trailerUrl" | "posterUrl"> & { bms: string; status?: Movie["status"] })[] = [
-  { bms: "ayu", slug: "ayu-sinhala", title: "Ayu", language: "Sinhala", genres: ["Drama"], runtimeMin: 116, releaseDate: "2025-10-02", synopsis: "A young doctor starts married life full of hope, then a run of misfortunes upends it, and she is forced to face the person behind her suffering.", cast: ["Sandra Mack", "Malani Fonseka", "Jagath Manuwarna", "Ashan Dias", "Samanalee Fonseka"], director: "Chathra Weeraman" },
-  { bms: "dinga", slug: "dinga-sinhala", title: "Dinga", language: "Sinhala", genres: ["Drama"], runtimeMin: null, releaseDate: "2026-10-16", synopsis: "An inexperienced young man tries a drastic fix to escape his nightmares and peer pressure, setting off an unexpected chain of events in modern Colombo.", cast: [], director: "" },
-  { bms: "drishyam-the-conclusion", slug: "drishyam-the-conclusion-hindi", title: "Drishyam: The Conclusion", language: "Hindi", genres: ["Drama", "Mystery", "Thriller"], runtimeMin: null, releaseDate: "2026-10-02", synopsis: "The final chapter of the Drishyam thriller series.", cast: ["Ajay Devgn", "Tabu", "Shriya Saran", "Rajat Kapoor", "Ishita Dutta", "Jaideep Ahlawat", "Prakash Raj"], director: "Abhishek Pathak" },
-  { bms: "angel-and-the-badman", slug: "angel-and-the-badman", title: "Angel And The Badman", language: "English", genres: ["Western", "Drama"], runtimeMin: 105, releaseDate: "2026-10-23", status: "coming_soon", synopsis: "", cast: ["Zachary Levi", "Neal McDonough", "Tommy Lee Jones"], director: "Julio Quintana" },
-  { bms: "udta-teer", slug: "udta-teer-hindi", title: "Udta Teer", language: "Hindi", genres: ["Comedy", "Spy"], runtimeMin: null, releaseDate: "2026-10-23", status: "coming_soon", synopsis: "", cast: ["Ayushmann Khurrana", "Sara Ali Khan", "Rahul Bose", "Ram Kapoor"], director: "Akash A. Kaushik" },
-  { bms: "porattam", slug: "porattam-tamil", title: "Porattam", language: "Tamil", genres: ["Drama", "Sports"], runtimeMin: null, releaseDate: "2026-10-02", synopsis: "A gifted footballer from a poor coastal town fights to reach the national team while facing debt, personal loss and repeated setbacks.", cast: ["Reegan Kandiah"], director: "Raj Sivaraj" },
-  { bms: "anbil-avan", slug: "anbil-avan-tamil", title: "Anbil Avan", language: "Tamil", genres: ["Romance", "Action", "Drama"], runtimeMin: 154, releaseDate: "2026-10-02", synopsis: "", cast: ["Ashok Selvan", "Preity Mukhundhan", "Revathi"], director: "R Kaarthikeyan" },
-  { bms: "villain", slug: "villain-sinhala", title: "Villain", language: "Sinhala", genres: ["Action"], runtimeMin: null, releaseDate: "2024-01-04", synopsis: "", cast: ["Kelum Aryan", "Dasuni Sinethma", "Sudhiksha Samadhi", "Sanju Samarasinghe", "Sheran Peiris"], director: "Lassana Jayasekara" },
-  { bms: "ethalaya", slug: "ethalaya-sinhala", title: "Ethalaya", language: "Sinhala", genres: ["Action"], runtimeMin: 98, releaseDate: "2020-03-05", synopsis: "", cast: ["Kelum Kularatne", "Chamathka Lakmini", "Shehani Perera"], director: "Nalaka Vithanage" },
-];
+/** A film BookMyShow lists that no other source has a page for. Kept in data/bms-movies.json so the daily agent can add new ones. */
+interface BmsMovieEntry {
+  bms: string; slug: string; title: string; language: string; genres: string[]; runtimeMin: number | null; releaseDate: string;
+  status?: Movie["status"]; synopsis: string; cast: string[]; director: string;
+  /** Poster image on BookMyShow; downloaded and converted to WebP the first time (see update-data.ts). */
+  posterSource?: string;
+}
+const EXTRA_FILE = new URL("../../data/bms-movies.json", import.meta.url);
+const POSTERS = new URL("../../public/images/posters/", import.meta.url);
+const extraMovies = (): BmsMovieEntry[] => (existsSync(EXTRA_FILE) ? JSON.parse(readFileSync(EXTRA_FILE, "utf8")) : []);
 
 /** Languages BookMyShow puts in a page name when a film has one page per language. */
 const LANGUAGES = ["tamil", "sinhala", "hindi", "english"];
@@ -134,13 +132,17 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
 
   // Only films this snapshot lists: adding one BookMyShow has dropped would show a film with no showtimes.
   const listed = new Set([...movies.values()].map((v) => v.slug));
-  for (const m of EXTRA_MOVIES) {
+  for (const m of extraMovies()) {
     if (!listed.has(m.bms)) continue;
     const id = `bms-${m.slug}`;
+    // Another source may have added a page for this film since the entry was made: use that one, not a second page.
+    const same = movieList.find((x) => x.id !== id && String(x.language).toLowerCase() === m.language.toLowerCase() && findMovies([x], m.title, m.slug).length > 0);
+    if (same) { MOVIE_TO_ID[m.bms] = same.id; continue; }
     MOVIE_TO_ID[m.bms] = id;
-    const { bms: _bms, status, ...rest } = m;
+    const { bms: _bms, status, posterSource, ...rest } = m;
     const at = movieList.findIndex((x) => x.id === id);
-    const full: Movie = { ...rest, id, status: status ?? "now_showing", featured: false, certificate: "", backdropUrl: "", trailerUrl: "", posterUrl: `/images/posters/${m.slug}.webp`, synopsis: m.synopsis || `${m.title} is a ${m.language} film showing in Sri Lanka.` };
+    const posterUrl = existsSync(new URL(`${m.slug}.webp`, POSTERS)) ? `/images/posters/${m.slug}.webp` : (posterSource ?? "");
+    const full: Movie = { ...rest, id, status: status ?? "now_showing", featured: false, certificate: "", backdropUrl: "", trailerUrl: "", posterUrl, synopsis: m.synopsis || `${m.title} is a ${m.language} film showing in Sri Lanka.` };
     if (at >= 0) movieList[at] = full;
     else movieList.push(full);
   }

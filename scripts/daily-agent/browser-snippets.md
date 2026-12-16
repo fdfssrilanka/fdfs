@@ -116,7 +116,31 @@ const pre = document.createElement('pre'); pre.textContent = txt; document.body.
 
 5. `get_page_text` (`max_chars: 40000`), then write everything after the `---` line, unchanged, to `data/raw/bookmyshow.txt`. Output keys named like `session*` are masked by the tool, which is why the counts above are called `unique` and `bytes`; do not rename them.
 6. Check: the file's length in characters equals `bytes`, and the number of times in the LINES section (`node -e 'const t=require("fs").readFileSync("data/raw/bookmyshow.txt","utf8").split("\n");let n=0;for(const x of t.slice(t.indexOf("LINES")+1)){if(!x)continue;const [ts,ds]=x.split("=")[1].split("@");n+=ts.split(",").length*ds.split(",").length}console.log(n)'`) equals `unique`. If either differs, or `unique` is below 200, restore with `git checkout data/raw/bookmyshow.txt`.
-7. After `npm run update-data`, read its BookMyShow line. Films with no page (`no page for: ...`) or venues the importer does not know are skipped; list them in your report for the owner (they need a mapping in `scripts/scrapers/bookmyshow.ts`, which you must not edit). Ticket prices on the site come from this snapshot too.
+7. After `npm run update-data`, read its BookMyShow line. Venues the importer does not know are skipped; list them in your report for the owner (they need a mapping in `scripts/scrapers/bookmyshow.ts`, which you must not edit). Films with no page (`no page for: ...`) get a page: see the next section. Ticket prices on the site come from this snapshot too.
+
+## BookMyShow: adding a film we have no page for
+
+Every slug in the `no page for:` list is a film that has sessions on BookMyShow but no page on fdfs.lk. Add it to `data/bms-movies.json` (a JSON array; keep the existing entries and their order, append yours).
+
+1. Find the film's ET code in the MOVIES section of `data/raw/bookmyshow.txt` (`<index>=<ET code>|<slug>`). Open `https://lk.bookmyshow.com/sri-lanka/movies/<slug>/<ET code>` and run this in the page. The genres line is printed in capitals with no spaces, which the tool would mask, so it comes back with letters spaced out:
+
+```js
+await new Promise(r => setTimeout(r, 5000));
+const t = document.body.innerText.split('\n').map(s => s.trim()).filter(Boolean);
+const h1 = document.querySelector('h1')?.innerText, h = t.indexOf(h1);
+const syn = t.indexOf('SYNOPSIS'), cast = t.indexOf('CAST'), crew = t.indexOf('CREW');
+({ title: h1, language: t[h + 1], genresSpaced: (t[h + 2] || '').split('').join(' '), date: t[h + 3], synopsis: t.slice(syn + 1, cast >= 0 ? cast : syn + 3), cast: t.slice(cast + 1, crew), crew: t.slice(crew + 1, crew + 9), poster: document.querySelector('meta[property="og:image"]')?.content });
+```
+
+2. Add one object to `data/bms-movies.json`:
+   - `bms`: the BookMyShow slug exactly as in the snapshot. `title`: the film's title as the page shows it (no language in brackets).
+   - `language`: the page's language. If the page lists several (for example `ENGLISH,TAMIL`) use the one named in the BookMyShow slug (`...-tamil`); if the slug does not say and the page lists more than one, do not add the film and report it.
+   - `slug`: the title in lowercase with hyphens, plus `-` and the language in lowercase (`-tamil`, `-hindi`, `-japanese`), except for English films, which have no suffix. It must not equal any `slug` in `data/movies.json`; if it does, stop and report.
+   - `genres`: the run-together capitals split into words (`ACTIONADVENTUREDRAMA` is Action, Adventure, Drama). `releaseDate`: `yyyy-mm-dd` (the first of the month if the page gives only a month). `status`: `now_showing` if it has sessions and the release date is today or earlier, otherwise `coming_soon`.
+   - `cast`: the names tagged Actor. `director`: names tagged Director joined with ", " (empty string if none). `runtimeMin`: `null`.
+   - `synopsis`: one or two sentences in your own words, not copied.
+   - `posterSource`: the `poster` URL from the page.
+3. Run `npm run update-data` again. Confirm the log shows the film's sessions and `data/movies.json` has the film with a `posterUrl` starting `/images/posters/` and a file there.
 
 ## Finish
 
