@@ -1,10 +1,5 @@
 [
   {
-    "movieId": "eap-swapna-sundari-sinhala",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/swapna-sundari-sinhala"
-  },
-  {
     "movieId": "scope-eda-re-sinhala",
     "cinemaId": "lite",
     "bookingUrl": "https://www.litecinemas.lk/movies/eda-raa"

@@ -40,124 +40,6 @@
     "trailerUrl": ""
   },
   {
-    "id": "scope-mr-bhaarath-tamil",
-    "slug": "mr-bhaarath-tamil",
-    "title": "Mr Bhaarath",
-    "language": "Tamil",
-    "genres": [
-      "Comedy"
-    ],
-    "runtimeMin": 135,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective",
-    "cast": [
-      "Samyuktha Viswanathan"
-    ],
-    "director": "Niranjan",
-    "posterUrl": "/images/posters/mr-bhaarath-tamil.webp",
-    "backdropUrl": "/images/backdrops/mr-bhaarath-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
-  },
-  {
-    "id": "scope-kotu-sinhala",
-    "slug": "kotu-sinhala",
-    "title": "Kotu - කොටු",
-    "language": "Sinhala",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ],
-    "runtimeMin": 108,
-    "certificate": "",
-    "releaseDate": "2026-11-13",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
-    "cast": [
-      "Isuranga Jayakumara"
-    ],
-    "director": "Asanka Sayakkara",
-    "posterUrl": "/images/posters/kotu-sinhala.webp",
-    "backdropUrl": "/images/backdrops/kotu-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
-  },
-  {
-    "id": "scope-ramayana-rise-of-a-legend-hindi",
-    "slug": "ramayana-rise-of-a-legend-hindi",
-    "title": "Ramayana: Rise Of A Legend",
-    "language": "Hindi",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-06",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "cast": [
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-hindi.webp",
-    "backdropUrl": "/images/backdrops/ramayana-rise-of-a-legend-hindi.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
-  },
-  {
-    "id": "scope-ramayana-rise-of-a-legend-tamil",
-    "slug": "ramayana-rise-of-a-legend-tamil",
-    "title": "Ramayana: Rise Of A Legend",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-06",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "cast": [
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
-    "backdropUrl": "/images/backdrops/ramayana-rise-of-a-legend-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
-  },
-  {
-    "id": "scope-zero-a-d-the-birth-of-christ",
-    "slug": "zero-a-d-the-birth-of-christ",
-    "title": "Zero A.D.: The Birth Of Christ",
-    "language": "English",
-    "genres": [
-      "Thriller"
-    ],
-    "runtimeMin": 115,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world",
-    "cast": [
-      "Deva Cassel",
-      "Sam Worthington"
-    ],
-    "director": "Alejandro Monteverde",
-    "posterUrl": "/images/posters/zero-a-d-the-birth-of-christ.webp",
-    "backdropUrl": "/images/backdrops/zero-a-d-the-birth-of-christ.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=lRF1Etsd4wo"
-  },
-  {
     "id": "scope-eda-re-sinhala",
     "slug": "eda-re-sinhala",
     "title": "Eda Re - එදා රෑ",
@@ -169,7 +51,7 @@
     "certificate": "",
     "releaseDate": "2026-09-18",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "Eda Raa (One Voice, Million Hearts) is a highly anticipated 2026 Sri Lankan Sinhala biographical drama film that chronicles the life, true-to-life struggles, and enduring musical legacy of the legendary vocalist Milton Mallawarachchi.",
     "cast": [
       "Roshan Ravindra",
@@ -181,30 +63,6 @@
     "posterUrl": "/images/posters/eda-re-sinhala.webp",
     "backdropUrl": "/images/backdrops/eda-re-sinhala.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=u-GLAoXCnp4"
-  },
-  {
-    "id": "scope-om-chapter-1-udhiram-the-blood-wood-tamil",
-    "slug": "om-chapter-1-udhiram-the-blood-wood-tamil",
-    "title": "Om Chapter 1: Udhiram - The Blood Wood",
-    "language": "Tamil",
-    "genres": [
-      "Crime",
-      "Thriller",
-      "Action"
-    ],
-    "runtimeMin": 176,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Follows a man who saves 20 Tamil woodcutters arrested by police in a forest in Tiruvannamalai.",
-    "cast": [
-      "Dhanush"
-    ],
-    "director": "Rajkumar Periasamy",
-    "posterUrl": "/images/posters/om-chapter-1-udhiram-the-blood-wood-tamil.webp",
-    "backdropUrl": "/images/backdrops/om-chapter-1-udhiram-the-blood-wood-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=aGSOpb_6kv8"
   },
   {
     "id": "scope-the-hunger-games-sunrise-on-the-reaping-1",
@@ -219,7 +77,7 @@
     "certificate": "",
     "releaseDate": "2026-11-20",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "cast": [
       "Mckenna Grace",
@@ -229,28 +87,6 @@
     "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping-1.webp",
     "backdropUrl": "/images/backdrops/the-hunger-games-sunrise-on-the-reaping-1.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=lYXtL5TreOE"
-  },
-  {
-    "id": "scope-the-further-mis-adventures-of-cliff-booth",
-    "slug": "the-further-mis-adventures-of-cliff-booth",
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "language": "English",
-    "genres": [
-      "Dark Comedy"
-    ],
-    "runtimeMin": 140,
-    "certificate": "",
-    "releaseDate": "2026-11-25",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
-    "cast": [
-      "Brad Pitt"
-    ],
-    "director": "David Fincher",
-    "posterUrl": "/images/posters/the-further-mis-adventures-of-cliff-booth.webp",
-    "backdropUrl": "/images/backdrops/the-further-mis-adventures-of-cliff-booth.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=RjEZaUBbUvU"
   },
   {
     "id": "scope-dune-part-three",
@@ -265,7 +101,7 @@
     "certificate": "",
     "releaseDate": "2026-12-17",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
     "cast": [
       "Florence Pugh"
@@ -289,7 +125,7 @@
     "certificate": "",
     "releaseDate": "2026-12-17",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
     "cast": [
       "Robert Downey Jr.",
@@ -301,97 +137,25 @@
     "trailerUrl": "https://www.youtube.com/watch?v=irVNGjRFZGk"
   },
   {
-    "id": "scope-ebenezer",
-    "slug": "ebenezer",
-    "title": "Ebenezer",
-    "language": "English",
-    "genres": [
-      "Drama",
-      "Comedy",
-      "Thriller"
-    ],
-    "runtimeMin": 0,
-    "certificate": "",
-    "releaseDate": "2026-11-13",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-    "cast": [
-      "Johnny Depp"
-    ],
-    "director": "Ti West",
-    "posterUrl": "/images/posters/ebenezer.webp",
-    "backdropUrl": "/images/backdrops/ebenezer.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=l_Ozo1xUgbU"
-  },
-  {
-    "id": "scope-makkal-kaavalan-tamil",
-    "slug": "makkal-kaavalan-tamil",
-    "title": "Makkal Kaavalan",
+    "id": "scope-avengers-doomsday-tamil",
+    "slug": "avengers-doomsday-tamil",
+    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday)",
     "language": "Tamil",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "runtimeMin": 168,
+    "genres": [],
+    "runtimeMin": null,
     "certificate": "",
-    "releaseDate": "2026-12-11",
+    "releaseDate": "2026-12-17",
     "status": "now_showing",
-    "featured": false,
-    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
+    "featured": true,
+    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
     "cast": [
-      "Manikandan K."
+      "Robert Downey Jr.",
+      "Pedro Pascal"
     ],
-    "director": "Santhosh Kumar",
-    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
-    "backdropUrl": "/images/backdrops/makkal-kaavalan-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=_kmYit57O_4"
-  },
-  {
-    "id": "scope-maatrubhumi-hindi",
-    "slug": "maatrubhumi-hindi",
-    "title": "Maatrubhumi",
-    "language": "Hindi",
-    "genres": [
-      "History",
-      "Action"
-    ],
-    "runtimeMin": 155,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers.",
-    "cast": [
-      "Salman Khan"
-    ],
-    "director": "Apoorva Lakhia",
-    "posterUrl": "/images/posters/maatrubhumi-hindi.webp",
-    "backdropUrl": "/images/backdrops/maatrubhumi-hindi.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=fA8-gXDoAk8"
-  },
-  {
-    "id": "scope-focker-in-law",
-    "slug": "focker-in-law",
-    "title": "Focker-In-Law",
-    "language": "English",
-    "genres": [
-      "Comedy"
-    ],
-    "runtimeMin": 100,
-    "certificate": "",
-    "releaseDate": "2026-11-27",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "cast": [
-      "Skyler Gisondo",
-      "Robert De Niro"
-    ],
-    "director": "John Hamburg",
-    "posterUrl": "/images/posters/focker-in-law.webp",
-    "backdropUrl": "/images/backdrops/focker-in-law.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=vyISuWUWcFs"
+    "director": "Anthony Russo",
+    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
+    "backdropUrl": "/images/backdrops/avengers-doomsday-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
   },
   {
     "id": "scope-ekageyi-sokari-sinhala",
@@ -416,29 +180,6 @@
     "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
     "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
-  },
-  {
-    "id": "scope-maya-bonchi-sinhala",
-    "slug": "maya-bonchi-sinhala",
-    "title": "Maya Bonchi - මායා බෝංචි",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
-    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
     "id": "scope-jumanji-open-world",
@@ -511,6 +252,57 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
+    "id": "eap-maya-bonchi-sinhala",
+    "slug": "maya-bonchi-sinhala-eap",
+    "title": "Maya Bonchi",
+    "language": "Sinhala",
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
+  },
+  {
+    "id": "eap-kotu-sinhala",
+    "slug": "kotu-sinhala-eap",
+    "title": "Kotu",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Family"
+    ],
+    "runtimeMin": 108,
+    "certificate": "",
+    "releaseDate": "2026-11-13",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
+    "cast": [
+      "Isuranga Jayakumara",
+      "Anil Thushanjana",
+      "Jagath Chamila",
+      "Jayani Senanayake"
+    ],
+    "director": "Asanka Sayakkara",
+    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
+  },
+  {
     "id": "eap-annamalai",
     "slug": "annamalai-eap",
     "title": "Annamalai",
@@ -537,6 +329,29 @@
     "trailerUrl": "https://www.youtube.com/watch?v=YjLixwQlA1w"
   },
   {
+    "id": "eap-mr-bhaarath",
+    "slug": "mr-bhaarath-eap",
+    "title": "Mr Bhaarath",
+    "language": "Tamil",
+    "genres": [
+      "Comedy"
+    ],
+    "runtimeMin": 131,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
+    "cast": [
+      "Samyuktha Viswanathan",
+      "Bhaarath Balraj"
+    ],
+    "director": "Niranjan",
+    "posterUrl": "/images/posters/mr-bhaarath-eap.webp",
+    "backdropUrl": "/images/backdrops/mr-bhaarath-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
+  },
+  {
     "id": "eap-arivu",
     "slug": "arivu-eap",
     "title": "Arivu",
@@ -559,32 +374,6 @@
     "posterUrl": "/images/posters/arivu-eap.webp",
     "backdropUrl": "/images/backdrops/arivu-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=v9Tg2zkl8co"
-  },
-  {
-    "id": "eap-swapna-sundari-sinhala",
-    "slug": "swapna-sundari-sinhala-eap",
-    "title": "Swapna Sundari",
-    "language": "Sinhala",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Romance"
-    ],
-    "runtimeMin": 150,
-    "certificate": "",
-    "releaseDate": "2026-12-16",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Set against urban Sri Lankan streets and scenic coastlines amidst acute economic turmoil, this dark comedy thriller blends romance and action as a chain of chaotic mishaps spirals completely out of control.",
-    "cast": [
-      "Niranjani Shanmugaraja",
-      "Kajanan Kailainathan",
-      "Varun Thushyanthan"
-    ],
-    "director": "Mathavan Maheswaran",
-    "posterUrl": "/images/posters/swapna-sundari-sinhala-eap.webp",
-    "backdropUrl": "/images/backdrops/swapna-sundari-sinhala-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=qqor8W5zRbQ"
   },
   {
     "slug": "naza-arabic",
