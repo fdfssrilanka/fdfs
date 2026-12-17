@@ -261,5 +261,63 @@
     ],
     "director": "Joe Russo, Anthony Russo",
     "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/avengers-doomsday-et00006244-21-11-2026-08-10-37.jpg"
+  },
+  {
+    "bms": "naza",
+    "slug": "naza-arabic",
+    "title": "Naza",
+    "language": "Arabic",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-18",
+    "status": "coming_soon",
+    "synopsis": "An Arabic-language drama with screenings in Sri Lanka from 18 December 2026. No plot details have been published yet.",
+    "cast": [],
+    "director": "",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/naza-et00006272-16-12-2026-10-24-11.jpg"
+  },
+  {
+    "bms": "love-bite",
+    "slug": "love-bite-tamil",
+    "title": "Love Bite",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-18",
+    "status": "coming_soon",
+    "synopsis": "An ancient virus sets off a zombie outbreak in the village of Kadiyur, and two villagers join forces to protect their neighbours in this Tamil horror comedy.",
+    "cast": [
+      "Santhanam",
+      "Aparna Das",
+      "Mottai Rajendran"
+    ],
+    "director": "Selvin Raj Xavier",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/love-bite-et00006263-03-12-2026-06-59-41.jpg"
+  },
+  {
+    "bms": "sanda-dadayama",
+    "slug": "sanda-dadayama-sinhala",
+    "title": "Sanda Dadayama",
+    "language": "Sinhala",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-11-27",
+    "status": "now_showing",
+    "synopsis": "In the political upheaval of late 1980s Sri Lanka, bodies of young men turn up on moonlit roadsides, and the moon becomes a silent witness to a story of mystery and historical trauma.",
+    "cast": [
+      "Kaushalya Fernando",
+      "Mahendra Perera"
+    ],
+    "director": "Asoka Handagama",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/sanda-dadayama-et00006255-25-11-2026-08-49-47.jpg"
   }
 ]
