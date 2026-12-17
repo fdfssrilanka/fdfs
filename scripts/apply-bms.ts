@@ -20,6 +20,7 @@ const currentShowtimes = showtimes.filter((showtime: Showtime) =>
   isUpcomingShowtime(showtime) && movieIds.has(showtime.movieId) && theatreIds.has(showtime.theatreId),
 );
 write("movies.json", movies);
+write("meta.json", { showtimesUpdatedAt: new Date().toISOString() });
 write("showtimes.json", currentShowtimes);
 write("theatres.json", deriveSpecs(theatres));
 const cinemas = read("cinemas.json").filter((c: { id: string }) => c.id !== cinema.id);

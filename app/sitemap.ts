@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { LANGUAGES, getAreas, getCities, getGenrePages, getMovies, getTheatres } from "@/lib/data";
+import { LANGUAGES, getAreas, getCities, getDataUpdatedAt, getGenrePages, getMovies, getTheatres } from "@/lib/data";
 import { cityIndexable, languageIndexable, listIndexable, movieIndexable, theatreIndexable, townIndexable } from "@/lib/indexing";
 import { getChains } from "@/lib/chains";
 import { getNearTowns } from "@/lib/nearby";
@@ -7,10 +7,11 @@ import { EXPERIENCE_PAGES } from "@/lib/experience-pages";
 import { SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Pages built from showtimes change with every data refresh, so they carry the build date.
-  // Pages that don't (legal pages) carry no date, so the dates we do send stay believable.
+  // Pages built from showtimes change with every data refresh, so they carry the time of the last refresh (data/meta.json),
+  // not the build time: a build for a code change alone does not change what the pages say, and a date that moves for no reason stops being believed.
+  // Pages that don't depend on showtimes (legal pages) carry no date, so the dates we do send stay believable.
   // Pages with nothing of ours on them (no showtimes) are left out entirely, see lib/indexing.ts: they are noindex, so listing them would only invite a crawl that ends in a decline.
-  const lastModified = new Date();
+  const lastModified = new Date(getDataUpdatedAt());
   const u = (path: string, priority: number, fresh = true) => ({ url: `${SITE_URL}${path}`, priority, ...(fresh ? { lastModified } : {}) });
   return [
     u("/", 1),

@@ -1,4 +1,5 @@
-import { LANGUAGES, getCities, getComingSoon, getNowShowing, getTheatresByCity, hasShowtimes } from "@/lib/data";
+import { LANGUAGES, getCities, getComingSoon, getDataUpdatedAt, getNowShowing, getTheatresByCity, hasShowtimes } from "@/lib/data";
+import { formatUpdated } from "@/lib/format";
 import { movieIndexable } from "@/lib/indexing";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -21,6 +22,8 @@ export function GET() {
     `> ${SITE_NAME} lists movie showtimes at cinemas across Sri Lanka (Colombo, Kandy, Jaffna and other towns) in Sinhala, Tamil, English and Hindi. Each session links to the cinema's own booking page; ${SITE_NAME} does not sell tickets.`,
     "",
     "Showtimes are collected from each cinema's public website and refreshed daily where the cinema's site allows it. Always confirm the time on the cinema's booking page before travelling. Times are in Sri Lanka time (Asia/Colombo, UTC+05:30).",
+    `Showtimes last refreshed: ${getDataUpdatedAt()} (${formatUpdated(getDataUpdatedAt())}, Sri Lanka time).`,
+    "Each film page opens with a plain-language summary (cinemas, cities, dates, listed ticket prices). A film that has left the cinemas keeps a page that says so.",
     "",
     "## Main pages",
     link("Show times today", "/showtimes/today", "every session today, by city and cinema"),

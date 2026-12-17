@@ -1,6 +1,8 @@
 import { regionOf } from "./geo";
-import type { Cinema, Listing, Movie, Showtime, Theatre } from "./types";
+import type { Cinema, Listing, Movie, RetiredMovie, Showtime, Theatre } from "./types";
 import movies from "@/data/movies.json";
+import retired from "@/data/retired-movies.json";
+import meta from "@/data/meta.json";
 import cinemas from "@/data/cinemas.json";
 import theatres from "@/data/theatres.json";
 import showtimes from "@/data/showtimes.json";
@@ -18,6 +20,11 @@ export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-"
 
 export const getMovies = () => M;
 export const getMovie = (slug: string) => M.find((m) => m.slug === slug);
+/** Films that left the listings keep a page saying so (see RetiredMovie in lib/types.ts). */
+export const getRetiredMovies = () => retired as RetiredMovie[];
+export const getRetiredMovie = (slug: string) => getRetiredMovies().find((m) => m.slug === slug);
+/** When the showtime data was last refreshed (ISO). Written by the data scripts, so it moves only when the data does, not on every build. */
+export const getDataUpdatedAt = () => meta.showtimesUpdatedAt;
 export const getMovieById = (id: string) => M.find((m) => m.id === id);
 /** Now showing first, newest release first within each group, so films that just opened lead the rows. Films with no release date go last. */
 export const newestFirst = (list: Movie[]) =>

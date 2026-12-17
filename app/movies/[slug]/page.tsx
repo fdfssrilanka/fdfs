@@ -15,17 +15,20 @@ import Poster from "@/components/Poster";
 import TrailerButton from "@/components/TrailerButton";
 import { BadgeRow } from "@/components/ExperienceBadge";
 import OffersSection from "@/components/OffersSection";
-import { getCinema, getListings, getMovie, getOffers, getOffersForCinemas, getMovies, getShowtimesForMovie, getTheatreById } from "@/lib/data";
-import { formatReleaseDate, formatRuntime, youtubeId } from "@/lib/format";
+import DataUpdated from "@/components/DataUpdated";
+import RetiredMoviePage from "@/components/RetiredMovie";
+import { getCinema, getDataUpdatedAt, getListings, getMovie, getOffers, getOffersForCinemas, getMovies, getRetiredMovie, getRetiredMovies, getShowtimesForMovie, getTheatreById } from "@/lib/data";
+import { formatReleaseDate, formatRuntime, formatUpdated, youtubeId } from "@/lib/format";
 import { regionOf } from "@/lib/geo";
 import { movieIndexable, robotsFor } from "@/lib/indexing";
 import { joinList, theatreNames } from "@/lib/seo";
-import { host, SITE_URL } from "@/lib/site";
+import { host, SITE_NAME, SITE_URL } from "@/lib/site";
 import { t } from "@/lib/i18n";
 import type { Theatre } from "@/lib/types";
 
 export const dynamicParams = false;
-export const generateStaticParams = () => getMovies().map((m) => ({ slug: m.slug }));
+// Films that left the listings stay as pages saying so: search and AI answers keep linking to them for weeks.
+export const generateStaticParams = () => [...getMovies(), ...getRetiredMovies()].map((m) => ({ slug: m.slug }));
 
 function context(slug: string) {
   const movie = getMovie(slug)!;
@@ -37,6 +40,13 @@ function context(slug: string) {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const gone = getRetiredMovie(slug);
+  if (!getMovie(slug) && gone) {
+    const title = `${gone.title} – No Longer Showing in Sri Lanka | ${SITE_NAME}`;
+    const description = `${gone.title} isn't showing at the cinemas ${SITE_NAME} lists (last listed ${formatReleaseDate(gone.lastListed)}). See the movies now showing in Sri Lanka, with showtimes and booking links.`;
+    // noindex: the page is for people who arrive from an old link; it should not compete with the pages that have showtimes.
+    return { title, description, robots: { index: false, follow: true }, alternates: { canonical: `/movies/${gone.slug}` } };
+  }
   if (!getMovie(slug)) return {};
   const { movie, theatres } = context(slug);
   const names = joinList(theatres.slice(0, 3).map((x) => theatreNames(x).short)) + (theatres.length > 3 ? " and more" : "");
@@ -50,7 +60,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function MoviePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (!getMovie(slug)) notFound();
+  if (!getMovie(slug)) {
+    const gone = getRetiredMovie(slug);
+    if (gone) return <RetiredMoviePage movie={gone} />;
+    notFound();
+  }
   const { movie, showtimes, theatres, cities } = context(slug);
 
   const others: OtherListing[] = getListings(movie.id).map((l) => {
@@ -61,7 +75,18 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   const vid = youtubeId(movie.trailerUrl);
 
   // One @graph instead of a script per session: the soonest sessions say the same thing to a crawler, at a fraction of the page weight.
+  const updatedAt = getDataUpdatedAt();
   const graph: object[] = [
+    {
+      // dateModified is when the showtime data was last refreshed (data/meta.json), not when the site was built.
+      "@type": "WebPage",
+      url: `${SITE_URL}/movies/${movie.slug}`,
+      name: `${movie.title} showtimes and tickets in Sri Lanka`,
+      dateModified: updatedAt,
+      inLanguage: "en",
+      isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+      about: { "@type": "Movie", name: movie.title },
+    },
     {
       "@type": "Movie",
       name: movie.title,
@@ -84,16 +109,40 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
         videoFormat: s.format,
         workPresented: { "@type": "Movie", name: movie.title },
         location: { "@type": "MovieTheater", name: th.name, address: { "@type": "PostalAddress", streetAddress: th.address, addressLocality: th.city, addressCountry: "LK" } },
-        offers: { "@type": "Offer", url: s.bookingUrl },
+        offers: { "@type": "Offer", url: s.bookingUrl, ...(s.price ? { price: s.price, priceCurrency: "LKR" } : {}) },
       };
     }),
   ];
 
   const opens = movie.releaseDate ? `${movie.status === "coming_soon" ? "Opens" : "Released"} ${formatReleaseDate(movie.releaseDate)}` : "";
   const where = joinList(theatres.map((x) => theatreNames(x).short));
+
+  // The answer a reader or an AI assistant wants first: where it is on, until when, and what it costs. Built from the same data as the showtimes below.
+  const dates = showtimes.map((s) => s.date).sort();
+  const sessionsAt = new Map<string, number>();
+  for (const s of showtimes) sessionsAt.set(s.theatreId, (sessionsAt.get(s.theatreId) ?? 0) + 1);
+  const busiest = joinList([...theatres].sort((a, b) => (sessionsAt.get(b.id) ?? 0) - (sessionsAt.get(a.id) ?? 0)).slice(0, 4).map((x) => theatreNames(x).short));
+  const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+  const lkr = (n: number) => `LKR ${n.toLocaleString("en-US")}`;
+  // Only some cinemas publish a price, so say which one the lowest price is at and how many publish any.
+  const lowestByFormat = new Map<string, { price: number; theatreId: string }>();
+  for (const s of showtimes) if (s.price && s.price < (lowestByFormat.get(s.format)?.price ?? Infinity)) lowestByFormat.set(s.format, { price: s.price, theatreId: s.theatreId });
+  const pricedCinemas = new Set(showtimes.filter((s) => s.price).map((s) => s.theatreId)).size;
+  const prices = [...lowestByFormat].sort((a, b) => a[1].price - b[1].price).slice(0, 4).map(([format, { price, theatreId }]) => `${lkr(price)} for ${format} at ${theatreNames(getTheatreById(theatreId)!).short}`);
+  const priceLine = prices.length ? `Listed ticket prices (published by ${pricedCinemas} of the ${theatres.length} cinemas) start from ${joinList(prices)}. Cinemas set their own prices by format and seat, and the booking page shows the final price.` : "";
+  const detail = [movie.language, movie.runtimeMin ? formatRuntime(movie.runtimeMin) : ""].filter(Boolean).join(", ");
+  const summary = showtimes.length
+    ? `${movie.title}${detail ? ` (${detail})` : ""} has showtimes at ${plural(theatres.length, "cinema", "cinemas")} in ${plural(cities.length, "city", "cities")} across Sri Lanka, from ${formatReleaseDate(dates[0])} to ${formatReleaseDate(dates[dates.length - 1])}. The most sessions are at ${busiest}.`
+    : others.length
+      ? `${movie.title} is on at ${joinList(others.map((o) => o.cinemaName))}. fdfs.lk can't read their showtimes, so the links below open each cinema's own booking page.`
+      : movie.status === "coming_soon"
+        ? `${movie.title}${detail ? ` (${detail})` : ""} ${movie.releaseDate ? `opens in Sri Lankan cinemas on ${formatReleaseDate(movie.releaseDate)}` : "is coming to Sri Lankan cinemas"}. Showtimes aren't published yet; they appear on this page when the cinemas release them.`
+        : "";
+
   const faq: { q: string; a: string }[] = [
-    ...(where ? [{ q: `Where can I watch ${movie.title} in Sri Lanka?`, a: `${movie.title} is showing at ${where}. Pick a date above for showtimes.` }] : []),
-    { q: `How much are ${movie.title} tickets?`, a: "Ticket prices are set by each cinema and depend on the format and seat, so they aren't listed here. You'll see the price on the cinema's booking page." },
+    ...(where ? [{ q: `Where can I watch ${movie.title} in Sri Lanka?`, a: `${movie.title} is showing at ${plural(theatres.length, "cinema", "cinemas")} in ${plural(cities.length, "city", "cities")}: ${where}. Pick a date above for showtimes.` }] : []),
+    ...(showtimes.length ? [{ q: `When is ${movie.title} showing?`, a: `fdfs.lk lists ${movie.title} showtimes from ${formatReleaseDate(dates[0])} to ${formatReleaseDate(dates[dates.length - 1])}. Showtimes were last refreshed on ${formatUpdated(updatedAt)} (Sri Lanka time); confirm on the cinema's booking page.` }] : []),
+    { q: `How much are ${movie.title} tickets?`, a: priceLine || "Ticket prices are set by each cinema and depend on the format and seat, so they aren't listed here. You'll see the price on the cinema's booking page." },
     { q: `How do I book ${movie.title} tickets?`, a: `Choose a showtime for ${movie.title} on this page. You'll go to the cinema's own site to pick seats and pay.` },
     ...(movie.runtimeMin ? [{ q: `How long is ${movie.title}?`, a: `${movie.title} is ${formatRuntime(movie.runtimeMin)} long.` }] : []),
     ...(movie.director ? [{ q: `Who directed ${movie.title}?`, a: movie.director }] : []),
@@ -145,6 +194,16 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
           </div>
         </div>
       </section>
+
+      {summary && (
+        <div className="mx-auto max-w-7xl px-4 pt-6">
+          <section aria-label={`${movie.title} at a glance`} className="rounded-xl border border-line p-4 sm:px-5">
+            <p className="leading-relaxed text-ink/90">{summary}</p>
+            {priceLine && <p className="mt-2 leading-relaxed text-ink/90">{priceLine}</p>}
+            {showtimes.length > 0 && <DataUpdated className="mt-2 text-xs text-muted" />}
+          </section>
+        </div>
+      )}
 
       <div className="mx-auto max-w-7xl px-4 pt-6">
         <OffersSection offers={getOffersForCinemas([...new Set([...theatres.map((x) => x.cinemaId), ...getListings(movie.id).map((l) => l.cinemaId)])])} />

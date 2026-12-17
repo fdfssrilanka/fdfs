@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import DataUpdated from "@/components/DataUpdated";
 import FaqList from "@/components/Faq";
 import PageIntro from "@/components/PageIntro";
 import TrackedLink from "@/components/TrackedLink";
@@ -79,6 +80,7 @@ export default async function ShowtimesDayPage({ params }: { params: Promise<{ d
         <Link href="/ticket-prices" className="text-link underline underline-offset-2">Cinema ticket prices</Link>
         <Link href="/theatres" className="text-link underline underline-offset-2">All cinemas</Link>
       </p>
+      {d.sessions.length > 0 && <DataUpdated className="-mt-5 mb-8 text-xs text-muted" />}
 
       {d.cities.map(([city, theatres]) => (
         <section key={city} className="mb-10" aria-labelledby={`city-${city}`}>

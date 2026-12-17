@@ -50,4 +50,9 @@ export function formatReleaseDate(date: string) {
   return new Date(`${date}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 }
 
+/** "17 Dec 2026, 11:49 am", in Sri Lanka time. */
+export function formatUpdated(iso: string) {
+  return new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true, timeZone: TZ });
+}
+
 export const youtubeId = (url: string) => url.match(/(?:v=|embed\/|youtu\.be\/)([\w-]{11})/)?.[1] ?? "";

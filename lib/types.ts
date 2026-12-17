@@ -20,6 +20,29 @@ export interface Movie {
   trailerUrl: string;
 }
 
+/**
+ * A film that left our listings. Its page stays up with a note instead of turning into a 404, because search engines and AI
+ * assistants keep sending people to the address for weeks. Kept by scripts/lib/retire.ts, stored in data/retired-movies.json.
+ */
+export interface RetiredMovie {
+  slug: string;
+  title: string;
+  language: string;
+  genres: string[];
+  runtimeMin: number | null;
+  certificate: string;
+  releaseDate: string;
+  synopsis: string;
+  cast: string[];
+  director: string;
+  /** Local poster path, or "" when the file is gone. */
+  posterUrl: string;
+  /** Last day (YYYY-MM-DD, Sri Lanka) the film was in the listings. */
+  lastListed: string;
+  /** Slug of the film now listed under another page name (a cinema renamed it); the old address redirects there. */
+  successor?: string;
+}
+
 export interface Cinema {
   id: string;
   name: string;

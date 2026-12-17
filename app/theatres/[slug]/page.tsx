@@ -5,6 +5,7 @@ import { ExternalLink, MapPin, Phone } from "lucide-react";
 import AdSquare from "@/components/AdSquare";
 import { BadgeRow } from "@/components/ExperienceBadge";
 import SpecBadge from "@/components/SpecBadge";
+import DataUpdated from "@/components/DataUpdated";
 import FaqList from "@/components/Faq";
 import OfferTag from "@/components/OfferTag";
 import OffersSection from "@/components/OffersSection";
@@ -144,6 +145,7 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
         <section aria-labelledby="timetable" className="mt-8 rounded-2xl border border-line bg-surface p-4 sm:p-5">
           <h2 id="timetable" className="text-xl font-extrabold">{short} show times {tt.date === tt.today ? "today" : shortDate(tt.date!)}</h2>
           <p className="mt-1 text-xs text-muted">Time table for {shortDate(tt.date!)}. Pick another date below.</p>
+          <DataUpdated className="mt-1 text-xs text-muted" />
           <ul className="mt-3 space-y-2 text-sm">
             {tt.films.map((f) => (
               <li key={f.title}><span className="font-bold">{f.title}</span>: <span className="text-ink/80">{f.times.join(" · ")}</span></li>

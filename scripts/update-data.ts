@@ -19,7 +19,9 @@ import { findMovie } from "./lib/match";
 import { isUpcomingShowtime } from "./lib/showtime-window";
 import { createShowtimesCsv } from "./lib/showtimes-csv";
 import { cleanTitle } from "./lib/titles";
-import type { Movie, Showtime } from "../lib/types";
+import { retireDropped } from "./lib/retire";
+import { todayInColombo } from "../lib/format";
+import type { Movie, RetiredMovie, Showtime } from "../lib/types";
 
 const DATA = path.join(process.cwd(), "data");
 const IMG = path.join(process.cwd(), "public", "images");
@@ -176,7 +178,17 @@ async function main() {
     "offers.json": offers,
   };
   await mkdir(DATA, { recursive: true });
-  for (const [f, v] of Object.entries(out)) await writeFile(path.join(DATA, f), JSON.stringify(v, null, 2) + "\n");
+  // Films that dropped out of the list keep a page that says so (see scripts/lib/retire.ts); read the old files before they are overwritten.
+  const readJson = <T>(file: string, fallback: T) => readFile(path.join(DATA, file), "utf8").then((t) => JSON.parse(t) as T, () => fallback);
+  const previousMovies = await readJson<Movie[]>("movies.json", []);
+  const previousRetired = await readJson<RetiredMovie[]>("retired-movies.json", []);
+  const previousMeta = await readJson<{ showtimesUpdatedAt?: string }>("meta.json", {});
+  const now = new Date();
+  const lastSeen = previousMeta.showtimesUpdatedAt ? todayInColombo(new Date(previousMeta.showtimesUpdatedAt)) : todayInColombo(now);
+  const retired = retireDropped(previousMovies, movies, previousRetired, lastSeen, todayInColombo(now));
+  console.log(`retired films: ${retired.length} kept (${retired.filter((r) => r.successor).length} redirect to a renamed page)`);
+  const files: Record<string, unknown> = { ...out, "retired-movies.json": retired, "meta.json": { showtimesUpdatedAt: now.toISOString() } };
+  for (const [f, v] of Object.entries(files)) await writeFile(path.join(DATA, f), JSON.stringify(v, null, 2) + "\n");
   await writeFile(path.join(process.cwd(), "public", "showtimes.csv"), createShowtimesCsv(currentShowtimes, movies, allTheatres));
   console.log(`${movies.length} movies, ${out["theatres.json"].length} theatres, ${currentShowtimes.length} upcoming showtimes, ${listings.length} listings, ${offers.length} offers`);
 }

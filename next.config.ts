@@ -1,4 +1,16 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import type { NextConfig } from "next";
+
+/** Films a cinema renamed: the old page name redirects to the page that stayed. Kept in data/retired-movies.json by scripts/lib/retire.ts on every data refresh. */
+const renamedFilms = () => {
+  try {
+    const retired: { slug: string; successor?: string }[] = JSON.parse(readFileSync(path.join(process.cwd(), "data", "retired-movies.json"), "utf8"));
+    return retired.filter((r) => r.successor).map((r) => ({ source: `/movies/${r.slug}`, destination: `/movies/${r.successor}`, permanent: false }));
+  } catch {
+    return [];
+  }
+};
 
 const nextConfig: NextConfig = {
   // Set by `next upgrade --agent=security`: keeps the build reminding us if Next.js ever falls behind a security release.
@@ -9,8 +21,8 @@ const nextConfig: NextConfig = {
   // the small poster copy for narrow slots; the size lists are short so each srcset stays short (200 and 320 are the two poster files; nothing is wider than 320 except banners, which have one file).
   images: { loader: "custom", loaderFile: "./lib/image-loader.ts", imageSizes: [200, 320], deviceSizes: [640] },
   // Cinemas that were once listed twice under two spellings: the old address goes to the page that stayed.
-  redirects: async () =>
-    [
+  redirects: async () => {
+    const fixed = [
       ["ruoo-cinema-katunayake", "roo-katunayake"],
       ["ck-cinema-kirindiwela", "c-k-kirindiwela"],
       ["sk-cinema-matara", "s-k-matara"],
@@ -46,7 +58,10 @@ const nextConfig: NextConfig = {
         { source: "/movies/the-hunger-games-sunrise-on-the-reaping", destination: "/movies/the-hunger-games-sunrise-on-the-reaping-1", permanent: false },
         { source: "/movies/jailer-2-tamil", destination: "/movies/jailer-2", permanent: false },
         { source: "/movies/agnijaya-sinhala", destination: "/movies/agini-jaya-2d-sinhala-eap", permanent: false },
-      ]),
+      ]);
+    const have = new Set(fixed.map((r) => r.source));
+    return [...fixed, ...renamedFilms().filter((r) => !have.has(r.source))];
+  },
   // Lets a phone on the same Wi-Fi load the dev server (dev only).
   allowedDevOrigins: ["192.168.4.36", "*.local"],
 };
