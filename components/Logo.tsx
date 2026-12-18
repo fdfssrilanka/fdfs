@@ -2,8 +2,7 @@ import Link from "next/link";
 import LogoMark from "./LogoMark";
 
 /**
- * fdfs.lk logo: the torn film strip (FDFS | .LK), on its own with no extra wordmark beside it, since the logo already spells the name.
- * Header and footer use the compact version without the FIRST DAY / FIRST SHOW caption (see LogoMark).
+ * fdfs.lk logo: FDFS.LK in blue inside a cream frame (see LogoMark), on its own with no extra wordmark beside it, since the logo already spells the name.
  */
 export default function Logo({ className = "", markClassName = "h-11 md:h-14" }: { className?: string; markClassName?: string }) {
   return (
