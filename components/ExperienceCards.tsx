@@ -29,7 +29,7 @@ export default function ExperienceCards() {
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {where.map((x) => (
                     <li key={x.id}>
-                      <Link href={`/theatres/${x.slug}`} className="inline-flex min-h-8 items-center rounded-full border border-line px-3 text-[11px] font-bold uppercase tracking-wide text-link hover:border-link">
+                      <Link href={`/theatres/${x.slug}`} className="inline-flex min-h-8 items-center rounded-full border border-line px-3 py-1.5 text-center text-[11px] font-bold uppercase leading-snug tracking-wide text-link hover:border-link">
                         {x.name.replace(/^Scope Cinemas (Multiplex - )?/, "Scope ")}
                       </Link>
                     </li>

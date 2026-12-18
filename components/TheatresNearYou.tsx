@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { LocateFixed, MapPin } from "lucide-react";
+import { LocateFixed } from "lucide-react";
 import type { Theatre } from "@/lib/types";
 import { distanceToCity, regionOf } from "@/lib/geo";
 import { t } from "@/lib/i18n";
@@ -25,9 +25,6 @@ export default function TheatresNearYou({ theatres, chains, cities }: { theatres
     <section className="mx-auto w-full max-w-7xl px-4 py-6">
       <h2 className="text-base font-extrabold uppercase tracking-wide sm:text-lg">{t("row.theatresNear")}</h2>
       <div className="mb-3 mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-muted">
-          <MapPin className="size-4 text-link" aria-hidden /> {city || "All cities"}
-        </span>
         <CitySelect cities={cities} className="h-9" />
         <button onClick={locate} disabled={locating} className="inline-flex min-h-9 items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-link hover:underline disabled:opacity-60">
           <LocateFixed className="size-4" aria-hidden /> {locating ? "Locating…" : "Use my location"}
