@@ -175,7 +175,7 @@ export default function Header({ items, cities }: { items: SearchItem[]; cities:
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-nav">
       <div className="mx-auto flex h-[4.5rem] max-w-7xl items-center gap-3 px-4 md:h-24">
-        <button aria-label="Open menu" onClick={() => setMenu(true)} className="-ml-2 flex size-11 items-center justify-center min-[1160px]:hidden">
+        <button aria-label="Open menu" onClick={() => setMenu(true)} className="-ml-2 flex size-11 items-center justify-center text-link min-[1160px]:hidden">
           <Menu />
         </button>
         <Logo />
