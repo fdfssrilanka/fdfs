@@ -1,4 +1,4 @@
-import { regionOf } from "./geo";
+import { distanceKm, regionOf, theatreCoords } from "./geo";
 import type { Cinema, Listing, Movie, RetiredMovie, Showtime, Theatre } from "./types";
 import movies from "@/data/movies.json";
 import retired from "@/data/retired-movies.json";
@@ -47,6 +47,21 @@ export const regionSlug = (name: string) => slugify(regionLabel(name));
 export const getCities = () => [...new Set(T.map((t) => regionOf(t.city)))].sort().map((name) => ({ name, label: regionLabel(name), slug: regionSlug(name) }));
 export const getCity = (slug: string) => getCities().find((c) => c.slug === slug);
 export const getTheatresByCity = (city: string) => T.filter((t) => regionOf(t.city) === city);
+
+/**
+ * The other theatres with showtimes that sit closest to this one, nearest first. Positions are town-level (see theatreCoords), so this ranks
+ * them rather than measuring. `close` is false when even the nearest is far (Polonnaruwa's is about 75 km), so the page can say "Closest" not "Nearby".
+ */
+export function getNearbyTheatres(t: Theatre, limit = 6): { theatres: Theatre[]; close: boolean } {
+  const from = theatreCoords(t);
+  const ranked = T.filter((x) => x.id !== t.id && hasShowtimes(x.id))
+    .map((x) => {
+      const at = theatreCoords(x);
+      return { x, km: from && at ? distanceKm(from, at) : Infinity, sameRegion: regionOf(x.city) === regionOf(t.city) };
+    })
+    .sort((a, b) => a.km - b.km || Number(b.sameRegion) - Number(a.sameRegion) || a.x.name.localeCompare(b.x.name));
+  return { theatres: ranked.slice(0, limit).map((r) => r.x), close: !!ranked.length && ranked[0].km <= 40 };
+}
 
 export const getShowtimes = () => S;
 export const getShowtimesForMovie = (movieId: string) => S.filter((s) => s.movieId === movieId);

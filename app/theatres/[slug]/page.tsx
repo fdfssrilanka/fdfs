@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import TrackedLink from "@/components/TrackedLink";
-import { ExternalLink, MapPin, Phone } from "lucide-react";
+import { ExternalLink, Phone } from "lucide-react";
 import AdSquare from "@/components/AdSquare";
-import { BadgeRow } from "@/components/ExperienceBadge";
-import SpecBadge from "@/components/SpecBadge";
 import DataUpdated from "@/components/DataUpdated";
 import FaqList from "@/components/Faq";
-import OfferTag from "@/components/OfferTag";
 import OffersSection from "@/components/OffersSection";
-import HeartButton from "@/components/HeartButton";
 import JsonLd from "@/components/JsonLd";
 import TrackView from "@/components/TrackView";
+import NearbyTheatres from "@/components/NearbyTheatres";
+import NewAndComingSoon from "@/components/NewAndComingSoon";
+import TheatreBanner from "@/components/TheatreBanner";
 import TheatreMovies from "@/components/TheatreMovies";
 import Link from "next/link";
-import { getCinema, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
+import { getCinema, getNearbyTheatres, getTown, slugify, getMoviesAtTheatre, getOffersForCinemas, getShowtimesForTheatre, getTheatre, getTheatres } from "@/lib/data";
 import { formatLkr, shortDate } from "@/lib/format";
+import { regionOf } from "@/lib/geo";
 import { timetable } from "@/lib/timetable";
 import { robotsFor } from "@/lib/indexing";
 import { ALSO_KNOWN_AS, joinList, theatreNames } from "@/lib/seo";
@@ -71,6 +71,14 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
   const dirOnly = th.source === "nfc" && showtimes.length === 0;
   const place = th.address.toLowerCase().includes(th.city.toLowerCase()) ? th.address : [th.address, th.city].filter(Boolean).join(", ");
 
+  const ticketing = showtimes.length
+    ? `Tickets: book online at ${site}. fdfs.lk doesn't sell tickets.`
+    : dirOnly && !th.bookingUrl
+      ? th.phone ? `Showtimes aren't published online. Call ${th.phone} to ask what's on.` : "Showtimes aren't published online. Ask the cinema directly."
+      : fbOnly
+        ? "This cinema posts its schedule on its Facebook page."
+        : `Book tickets online at ${site}.`;
+
   const tt = timetable(th.id);
   const price = priceSentence(th, short);
   const faq = [
@@ -87,9 +95,11 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
     ...(place ? [{ q: `Where is ${short}?`, a: `${th.name} is at ${place}.` }] : []),
   ];
 
+  const nearby = getNearbyTheatres(th);
+
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 lg:grid lg:grid-cols-[minmax(0,56rem)_300px] lg:justify-between lg:gap-8">
-      <div className="min-w-0">
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
       <TrackView kind="theatre" id={th.id} title={th.name} detail={th.city} />
       <JsonLd
         data={{
@@ -104,82 +114,74 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
           priceRange: th.priceFrom ? `${formatLkr(th.priceFrom)}${th.priceTo && th.priceTo > th.priceFrom ? ` - ${formatLkr(th.priceTo)}` : ""}` : undefined,
         }}
       />
-      <div className="flex flex-wrap items-center gap-3">
-        <p className="text-xs font-bold uppercase tracking-wider text-accent">{cinema.name}</p>
-        {getOffersForCinemas([th.cinemaId]).length > 0 && <OfferTag />}
-      </div>
-      <h1 className="mt-1 font-display text-4xl uppercase leading-none sm:text-5xl">{th.name}</h1>
-      <p className="mt-2 flex items-start gap-2 text-muted"><MapPin aria-hidden className="mt-1 size-4 shrink-0" /> {place}</p>
-      <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink/80">
-        {showtimes.length
-          ? `Movies at ${short} today and this week: see what's showing at ${th.name}, compare showtimes by date and format, then book tickets online on ${site}.`
-          : dirOnly && !th.bookingUrl
-            ? `${th.name} is a cinema in ${th.address || th.city}. Showtimes aren't published online, so contact the cinema to find out what's on.`
-            : fbOnly
-              ? `${th.name} is a cinema in ${th.city}. Showtimes aren't published in a form we can list, so check its Facebook page or call to see what's on.`
-              : `${th.name} is a cinema in ${th.city}. Showtimes aren't published in a form we can list yet, so use ${site} to see what's on and to book tickets online.`}
-      </p>
-      {th.details && !specs.length && <p className="mt-2 text-sm font-semibold text-ink/80">{th.details}</p>}
-      {(ALSO_KNOWN_AS[th.id] ?? []).length > 0 && <p className="mt-2 text-sm text-muted">Also searched as: {(ALSO_KNOWN_AS[th.id] ?? []).join(" · ")}</p>}
-      {getTown(th) && <p className="mt-2 text-sm"><Link href={`/film-halls/${slugify(getTown(th)!)}`} className="text-link underline underline-offset-2">All film halls and cinemas in {getTown(th)}</Link></p>}
-      {getChainForTheatre(th) && <p className="mt-2 text-sm"><Link href={`/cinemas/${getChainForTheatre(th)!.slug}`} className="text-link underline underline-offset-2">All {getChainForTheatre(th)!.name} locations</Link></p>}
-      <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold">
-        <HeartButton id={th.id} name={th.name} label className="border border-line px-4" />
-        <a href={th.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1.5 text-link hover:underline"><MapPin className="size-4" aria-hidden /> {t("movie.viewMap")}</a>
-        {th.phone && <a href={`tel:${th.phone}`} className="inline-flex min-h-11 items-center gap-1.5 hover:text-accent"><Phone className="size-4" aria-hidden /> {th.phone}</a>}
-      </div>
-      {specs.length > 0 && (
-        <div className="mt-4 flex flex-wrap items-center gap-2">
-          {specs.map((x) => <SpecBadge key={x} spec={x} />)}
-        </div>
-      )}
-      {exps.length > 0 && (
-        <div className="mt-3">
-          <BadgeRow names={exps} />
-        </div>
-      )}
+      <TheatreBanner th={th} cinemaName={cinema.name} place={place} hasOffers={getOffersForCinemas([th.cinemaId]).length > 0} ticketing={ticketing} exps={exps} />
 
-      <OffersSection offers={getOffersForCinemas([th.cinemaId])} className="mt-8" />
+      <div className="mt-6 lg:grid lg:grid-cols-[minmax(0,56rem)_300px] lg:justify-between lg:gap-8">
+        <div className="min-w-0">
+          <OffersSection offers={getOffersForCinemas([th.cinemaId])} className="mb-8" />
 
-      {tt.films.length > 0 && (
-        <section aria-labelledby="timetable" className="mt-8 rounded-2xl border border-line bg-surface p-4 sm:p-5">
-          <h2 id="timetable" className="text-xl font-extrabold">{short} show times {tt.date === tt.today ? "today" : shortDate(tt.date!)}</h2>
-          <p className="mt-1 text-xs text-muted">Time table for {shortDate(tt.date!)}. Pick another date below.</p>
-          <DataUpdated className="mt-1 text-xs text-muted" />
-          <ul className="mt-3 space-y-2 text-sm">
-            {tt.films.map((f) => (
-              <li key={f.title}><span className="font-bold">{f.title}</span>: <span className="text-ink/80">{f.times.join(" · ")}</span></li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {price && (
-        <section aria-labelledby="prices" className="mt-4 rounded-2xl border border-line p-4 sm:p-5">
-          <h2 id="prices" className="text-base font-extrabold">{short} ticket prices</h2>
-          <p className="mt-1 text-sm text-ink/80">{price} <Link href="/ticket-prices" className="text-link underline underline-offset-2">Compare cinema ticket prices</Link></p>
-        </section>
-      )}
-      <h2 className="mb-1 mt-10 text-xl font-extrabold">Movies at {short} today</h2>
-      {showtimes.length > 0 ? (
-        <TheatreMovies movies={movies} showtimes={showtimes} />
-      ) : (
-        <div className="mt-3 rounded-2xl border border-dashed border-line p-6">
-          <p className="text-sm text-muted">{dirOnly && !th.bookingUrl ? "Showtimes for this cinema aren't published online. Call to ask what's on." : t("theatre.noShowtimes")}</p>
-          {th.bookingUrl || !dirOnly ? (
-            <TrackedLink href={th.bookingUrl ?? cinema.bookingSite} track={{ kind: "theatre_site", theatreId: th.id, cinemaId: cinema.id }} className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 text-sm font-bold text-accent-ink">
-              {t("theatre.visitSite", { site })} <ExternalLink className="size-4" aria-hidden />
-            </TrackedLink>
-          ) : th.phone ? (
-            <a href={`tel:${th.phone}`} className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 text-sm font-bold text-accent-ink">
-              <Phone className="size-4" aria-hidden /> Call {th.phone}
-            </a>
-          ) : null}
-          {th.source === "nfc" && <p className="mt-4 text-xs text-muted">{th.confirmed ? "Listed in the National Film Corporation's cinema directory and a second directory, with a matching phone number or name and town. Confirm opening before you go." : "Listed in the National Film Corporation's cinema directory only. Confirm opening before you go."}</p>}
+          <h2 className="mb-3 text-xl font-extrabold">Movies at {short} today</h2>
+          {showtimes.length > 0 ? (
+            <TheatreMovies movies={movies} showtimes={showtimes} />
+          ) : (
+            <div className="rounded-2xl border border-dashed border-line p-6">
+              <p className="text-sm text-muted">{dirOnly && !th.bookingUrl ? "Showtimes for this cinema aren't published online. Call to ask what's on." : t("theatre.noShowtimes")}</p>
+              {th.bookingUrl || !dirOnly ? (
+                <TrackedLink href={th.bookingUrl ?? cinema.bookingSite} track={{ kind: "theatre_site", theatreId: th.id, cinemaId: cinema.id }} className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 text-sm font-bold text-accent-ink">
+                  {t("theatre.visitSite", { site })} <ExternalLink className="size-4" aria-hidden />
+                </TrackedLink>
+              ) : th.phone ? (
+                <a href={`tel:${th.phone}`} className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 text-sm font-bold text-accent-ink">
+                  <Phone className="size-4" aria-hidden /> Call {th.phone}
+                </a>
+              ) : null}
+              {th.source === "nfc" && <p className="mt-4 text-xs text-muted">{th.confirmed ? "Listed in the National Film Corporation's cinema directory and a second directory, with a matching phone number or name and town. Confirm opening before you go." : "Listed in the National Film Corporation's cinema directory only. Confirm opening before you go."}</p>}
+            </div>
+          )}
+
+          <NearbyTheatres theatres={nearby.theatres} close={nearby.close} region={regionOf(th.city)} />
+
+          <section id="info" aria-labelledby="about" className="mt-10 rounded-2xl border border-line bg-surface p-5 sm:p-6">
+            <h2 id="about" className="text-xl font-extrabold">About {th.name}</h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink/80">
+              {showtimes.length
+                ? `Movies at ${short} today and this week: see what's showing at ${th.name}, compare showtimes by date and format, then book tickets online on ${site}.`
+                : dirOnly && !th.bookingUrl
+                  ? `${th.name} is a cinema in ${th.address || th.city}. Showtimes aren't published online, so contact the cinema to find out what's on.`
+                  : fbOnly
+                    ? `${th.name} is a cinema in ${th.city}. Showtimes aren't published in a form we can list, so check its Facebook page or call to see what's on.`
+                    : `${th.name} is a cinema in ${th.city}. Showtimes aren't published in a form we can list yet, so use ${site} to see what's on and to book tickets online.`}
+            </p>
+            {th.details && !specs.length && <p className="mt-2 text-sm font-semibold text-ink/80">{th.details}</p>}
+            {(ALSO_KNOWN_AS[th.id] ?? []).length > 0 && <p className="mt-2 text-sm text-muted">Also searched as: {(ALSO_KNOWN_AS[th.id] ?? []).join(" · ")}</p>}
+            {getTown(th) && <p className="mt-2 text-sm"><Link href={`/film-halls/${slugify(getTown(th)!)}`} className="text-link underline underline-offset-2">All film halls and cinemas in {getTown(th)}</Link></p>}
+            {getChainForTheatre(th) && <p className="mt-2 text-sm"><Link href={`/cinemas/${getChainForTheatre(th)!.slug}`} className="text-link underline underline-offset-2">All {getChainForTheatre(th)!.name} locations</Link></p>}
+          </section>
+
+          {tt.films.length > 0 && (
+            <section aria-labelledby="timetable" className="mt-4 rounded-2xl border border-line bg-surface p-4 sm:p-5">
+              <h2 id="timetable" className="text-xl font-extrabold">{short} show times {tt.date === tt.today ? "today" : shortDate(tt.date!)}</h2>
+              <p className="mt-1 text-xs text-muted">Time table for {shortDate(tt.date!)}. Pick another date above.</p>
+              <DataUpdated className="mt-1 text-xs text-muted" />
+              <ul className="mt-3 space-y-2 text-sm">
+                {tt.films.map((f) => (
+                  <li key={f.title}><span className="font-bold">{f.title}</span>: <span className="text-ink/80">{f.times.join(" · ")}</span></li>
+                ))}
+              </ul>
+            </section>
+          )}
+          {price && (
+            <section aria-labelledby="prices" className="mt-4 rounded-2xl border border-line p-4 sm:p-5">
+              <h2 id="prices" className="text-base font-extrabold">{short} ticket prices</h2>
+              <p className="mt-1 text-sm text-ink/80">{price} <Link href="/ticket-prices" className="text-link underline underline-offset-2">Compare cinema ticket prices</Link></p>
+            </section>
+          )}
+          <div className="mt-10 max-w-3xl"><FaqList faq={faq} /></div>
         </div>
-      )}
-      <div className="mt-10 max-w-3xl"><FaqList faq={faq} /></div>
+        <AdSquare />
       </div>
-      <AdSquare />
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }
