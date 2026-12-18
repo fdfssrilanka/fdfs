@@ -20,7 +20,32 @@
     "director": "Selvin Raj Xavier",
     "posterUrl": "/images/posters/love-bite-tamil.webp",
     "lastListed": "2026-12-18",
-    "successor": "love-bite-tamil-eap"
+    "successor": "love-bite"
+  },
+  {
+    "slug": "love-bite-tamil-eap",
+    "title": "Love Bite",
+    "language": "Tamil",
+    "genres": [
+      "Zombie Horror",
+      "Comedy",
+      "Horror",
+      "Mystery"
+    ],
+    "runtimeMin": 143,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "synopsis": "Everyday people get swept into bizarre supernatural chaos as eerie events and undead threats escalate, blending humor and horror in a wild fight for survival.",
+    "cast": [
+      "Motta Rajendran",
+      "Aparna Das",
+      "Santhanam",
+      "Bjorn Surrao"
+    ],
+    "director": "Selvin Raj Xavier",
+    "posterUrl": "/images/posters/love-bite-tamil-eap.webp",
+    "lastListed": "2026-12-18",
+    "successor": "love-bite"
   },
   {
     "slug": "ebenezer",

@@ -3,14 +3,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-ccc",
     "date": "2026-12-18",
-    "time": "09:30",
-    "format": "Dolby Atmos",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2026-12-18",
     "time": "12:40",
     "format": "Dolby Atmos",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -43,14 +35,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-ccc",
     "date": "2026-12-18",
-    "time": "09:15",
-    "format": "Gold Class",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2026-12-18",
     "time": "12:30",
     "format": "Gold Class",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -69,22 +53,6 @@
     "date": "2026-12-18",
     "time": "22:00",
     "format": "Gold Class",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2026-12-18",
-    "time": "09:15",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2026-12-18",
-    "time": "09:25",
-    "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
   },
   {
@@ -131,14 +99,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-ccc",
     "date": "2026-12-18",
-    "time": "09:40",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2026-12-18",
     "time": "13:00",
     "format": "2D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -174,14 +134,6 @@
     "time": "22:45",
     "format": "2D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "scope-ccc",
-    "date": "2026-12-18",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -1451,14 +1403,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-hcm",
     "date": "2026-12-18",
-    "time": "09:20",
-    "format": "Dolby Atmos",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
     "time": "12:25",
     "format": "Dolby Atmos",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -1485,30 +1429,6 @@
     "date": "2026-12-18",
     "time": "21:50",
     "format": "Dolby Atmos",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
-    "time": "07:30",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
-    "time": "09:25",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
-    "time": "10:45",
-    "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
   },
   {
@@ -1587,14 +1507,6 @@
     "movieId": "scope-dune-part-three",
     "theatreId": "scope-hcm",
     "date": "2026-12-18",
-    "time": "09:00",
-    "format": "IMAX",
-    "bookingUrl": "https://www.scopecinemas.com/movies/dune-part-three/showtimes"
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
     "time": "12:00",
     "format": "IMAX",
     "bookingUrl": "https://www.scopecinemas.com/movies/dune-part-three/showtimes"
@@ -1627,25 +1539,9 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-hcm",
     "date": "2026-12-18",
-    "time": "09:25",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
     "time": "15:40",
     "format": "2D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-the-hunger-games-sunrise-on-the-reaping-1",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/the-hunger-games-sunrise-on-the-reaping-1/showtimes"
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -2947,22 +2843,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-colpetty",
     "date": "2026-12-18",
-    "time": "09:00",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-colpetty",
-    "date": "2026-12-18",
-    "time": "09:15",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-colpetty",
-    "date": "2026-12-18",
     "time": "12:00",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -3395,14 +3275,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-kiribathgoda",
     "date": "2026-12-18",
-    "time": "09:30",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-kiribathgoda",
-    "date": "2026-12-18",
     "time": "12:30",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -3670,22 +3542,6 @@
     "time": "21:30",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "jp-kandy",
-    "date": "2026-12-18",
-    "time": "09:00",
-    "format": "Platinum",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/33893"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "jp-kandy",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "Silver",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/35576"
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -3694,14 +3550,6 @@
     "time": "12:00",
     "format": "Platinum",
     "bookingUrl": "https://jpcineplex.com/orders/tickets/33894"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "jp-kandy",
-    "date": "2026-12-18",
-    "time": "13:00",
-    "format": "Silver",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/35577"
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -3763,14 +3611,6 @@
     "movieId": "scope-dune-part-three",
     "theatreId": "jp-kandy",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "Gold",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/34425"
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "jp-kandy",
-    "date": "2026-12-18",
     "time": "16:00",
     "format": "Gold",
     "bookingUrl": "https://jpcineplex.com/orders/tickets/34428"
@@ -3800,10 +3640,146 @@
     "bookingUrl": "https://jpcineplex.com/orders/tickets/35511"
   },
   {
+    "movieId": "str-love-bite",
+    "theatreId": "str-rajah-2",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-18",
+    "time": "21:45",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-rajah-2",
+    "date": "2026-12-19",
+    "time": "10:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-rajah-2",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-19",
+    "time": "10:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-19",
+    "time": "21:45",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-rajah-2",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-rajah-2",
+    "date": "2026-12-20",
+    "time": "19:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-20",
+    "time": "19:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "str-love-bite",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-20",
+    "time": "21:45",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-1eba22ceac1"
+  },
+  {
+    "movieId": "scope-avengers-doomsday",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-18",
+    "time": "13:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
+  },
+  {
+    "movieId": "scope-avengers-doomsday",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-18",
+    "time": "16:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
+  },
+  {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "str-suganthi",
     "date": "2026-12-18",
     "time": "14:30",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
+  },
+  {
+    "movieId": "scope-avengers-doomsday",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-19",
+    "time": "13:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
+  },
+  {
+    "movieId": "scope-avengers-doomsday",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-19",
+    "time": "16:00",
     "format": "2D",
     "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
   },
@@ -3817,11 +3793,19 @@
   },
   {
     "movieId": "scope-avengers-doomsday",
-    "theatreId": "str-rajah-1",
-    "date": "2026-12-18",
-    "time": "10:00",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-20",
+    "time": "13:00",
     "format": "2D",
-    "bookingUrl": "https://ticketmaster.lk/show/movie-b8a1ff46fca"
+    "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
+  },
+  {
+    "movieId": "scope-avengers-doomsday",
+    "theatreId": "str-vasanthy",
+    "date": "2026-12-20",
+    "time": "16:00",
+    "format": "2D",
+    "bookingUrl": "https://ticketmaster.lk/show/movie-95feda89b4e"
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -3859,14 +3843,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "str-amutha",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://ticketmaster.lk/show/movie-b8a1ff46fca"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "str-amutha",
-    "date": "2026-12-18",
     "time": "13:00",
     "format": "2D",
     "bookingUrl": "https://ticketmaster.lk/show/movie-b8a1ff46fca"
@@ -4250,14 +4226,6 @@
   {
     "movieId": "eap-maya-bonchi-sinhala",
     "theatreId": "eap-jothi",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=maya-bonchi-sinhala"
-  },
-  {
-    "movieId": "eap-maya-bonchi-sinhala",
-    "theatreId": "eap-jothi",
     "date": "2026-12-19",
     "time": "10:30",
     "format": "2D",
@@ -4435,14 +4403,6 @@
     "movieId": "jp-ekagei-solaris",
     "theatreId": "eap-savoy-metro-gampaha",
     "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-savoy-metro-gampaha",
-    "date": "2026-12-18",
     "time": "19:00",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
@@ -4548,14 +4508,6 @@
     "theatreId": "eap-savoy-premier-rajagiriya",
     "date": "2026-12-22",
     "time": "13:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-regal",
-    "date": "2026-12-18",
-    "time": "10:30",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
   },
@@ -4739,14 +4691,6 @@
     "movieId": "jp-ekagei-solaris",
     "theatreId": "eap-willmax",
     "date": "2026-12-18",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-willmax",
-    "date": "2026-12-18",
     "time": "16:00",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
@@ -4858,14 +4802,6 @@
   {
     "movieId": "jp-ekagei-solaris",
     "theatreId": "eap-savoy-3d-dolby-atmos",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "Dolby Atmos",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-savoy-3d-dolby-atmos",
     "date": "2026-12-19",
     "time": "10:30",
     "format": "Dolby Atmos",
@@ -4894,14 +4830,6 @@
     "time": "10:30",
     "format": "Dolby Atmos",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "eap-savoy-metro-maharagama",
-    "date": "2026-12-18",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -5012,14 +4940,6 @@
     "theatreId": "eap-savoy-metro-gampaha",
     "date": "2026-12-22",
     "time": "16:00",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "eap-savoy-premier-rajagiriya",
-    "date": "2026-12-18",
-    "time": "10:30",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
   },
@@ -5219,14 +5139,6 @@
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "eap-cinemax-3d",
     "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "eap-cinemax-3d",
-    "date": "2026-12-18",
     "time": "19:00",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
@@ -5418,14 +5330,6 @@
   {
     "movieId": "eap-kotu-sinhala",
     "theatreId": "eap-sinexpo-3d",
-    "date": "2026-12-18",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=kotu-sinhala"
-  },
-  {
-    "movieId": "eap-kotu-sinhala",
-    "theatreId": "eap-sinexpo-3d",
     "date": "2026-12-19",
     "time": "10:15",
     "format": "2D",
@@ -5496,7 +5400,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=the-mannar-local-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-18",
     "time": "13:30",
@@ -5504,7 +5408,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-18",
     "time": "19:30",
@@ -5512,7 +5416,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-18",
     "time": "22:15",
@@ -5520,7 +5424,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-19",
     "time": "13:30",
@@ -5528,7 +5432,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-19",
     "time": "19:30",
@@ -5536,7 +5440,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-19",
     "time": "22:15",
@@ -5544,7 +5448,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-20",
     "time": "13:30",
@@ -5552,7 +5456,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-20",
     "time": "19:30",
@@ -5560,7 +5464,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-20",
     "time": "22:15",
@@ -5568,7 +5472,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-21",
     "time": "13:30",
@@ -5576,7 +5480,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-21",
     "time": "19:30",
@@ -5584,7 +5488,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-21",
     "time": "22:15",
@@ -5592,7 +5496,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-22",
     "time": "13:30",
@@ -5600,7 +5504,7 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-22",
     "time": "19:30",
@@ -5608,20 +5512,12 @@
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "eap-concord",
     "date": "2026-12-22",
     "time": "22:15",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=love-bite-tamil"
-  },
-  {
-    "movieId": "eap-arivu",
-    "theatreId": "eap-concord",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=arivu"
   },
   {
     "movieId": "eap-arivu",
@@ -5814,42 +5710,6 @@
     "time": "22:00",
     "format": "3D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=avengers-doomsday-tamil-3d"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "09:20",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 1900
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "09:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 1900
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "09:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 3900
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "10:15",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 1900
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -6557,15 +6417,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-amity-lite",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 450
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-amity-lite",
-    "date": "2026-12-18",
     "time": "21:30",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -6611,15 +6462,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "lite-aqua-negombo",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 500
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "lite-aqua-negombo",
-    "date": "2026-12-18",
     "time": "13:00",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -6719,15 +6561,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-city-cinema",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 550
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-city-cinema",
-    "date": "2026-12-18",
     "time": "13:00",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -6795,15 +6628,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261220",
     "price": 550
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-max-lite",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 500
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -6885,15 +6709,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261219",
     "price": 500
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-cinesha-cinema-misty-lite",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 400
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -6939,15 +6754,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261220",
     "price": 400
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-regal-gampaha",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 1100
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -7088,15 +6894,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-regal-katubedda",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 1500
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-regal-katubedda",
-    "date": "2026-12-18",
     "time": "13:00",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -7385,15 +7182,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 950
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
-    "date": "2026-12-18",
     "time": "16:15",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -7515,15 +7303,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261224",
     "price": 950
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-sky-lite",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 450
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -7610,15 +7389,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-wijya-cinema",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 500
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-wijya-cinema",
-    "date": "2026-12-18",
     "time": "18:45",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -7700,15 +7470,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-vox-lite",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 450
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-vox-lite",
-    "date": "2026-12-18",
     "time": "16:00",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
@@ -7749,15 +7510,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261220",
     "price": 450
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-majestic-city",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 1800
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -8037,15 +7789,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261222",
     "price": 2300
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "lite-neela-dankotuwa",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261218",
-    "price": 400
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -8910,24 +8653,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20261224",
     "price": 1100
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "09:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/dune-part-three-sri-lanka/movie-snlk-ET00006246-MT/20261218",
-    "price": 1700
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "09:25",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/dune-part-three-sri-lanka/movie-snlk-ET00006246-MT/20261218",
-    "price": 3900
   },
   {
     "movieId": "scope-dune-part-three",
@@ -9527,15 +9252,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-lekha-homagama",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-lekha-homagama",
-    "date": "2026-12-18",
     "time": "20:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
@@ -9575,15 +9291,6 @@
     "time": "20:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261220",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-nikado-kadawatha",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
     "price": 300
   },
   {
@@ -9635,15 +9342,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "lite-priska-kalutara",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "lite-priska-kalutara",
-    "date": "2026-12-18",
     "time": "16:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
@@ -9683,15 +9381,6 @@
     "time": "16:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261220",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-vijayanthi-kaduwela",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
     "price": 300
   },
   {
@@ -9738,15 +9427,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261220",
     "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-roo-katunayake",
-    "date": "2026-12-18",
-    "time": "10:10",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 400
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -9900,15 +9580,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261224",
     "price": 400
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-tarzan-kegalle",
-    "date": "2026-12-18",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 250
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10012,15 +9683,6 @@
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-c-k-kirindiwela",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 350
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-c-k-kirindiwela",
     "date": "2026-12-19",
     "time": "10:30",
     "format": "2D",
@@ -10053,15 +9715,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261220",
     "price": 350
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "bms-imperial-3d-cinema-kurunegala",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 450
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10107,15 +9760,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261224",
     "price": 450
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-sarasavi-alawwa",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20261218",
-    "price": 200
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -12011,15 +11655,6 @@
     "movieId": "eap-maya-bonchi-sinhala",
     "theatreId": "nfc-s-k-matara",
     "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20261218",
-    "price": 300
-  },
-  {
-    "movieId": "eap-maya-bonchi-sinhala",
-    "theatreId": "nfc-s-k-matara",
-    "date": "2026-12-18",
     "time": "19:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20261218",
@@ -12069,15 +11704,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20261221",
     "price": 300
-  },
-  {
-    "movieId": "eap-maya-bonchi-sinhala",
-    "theatreId": "nfc-samanala-melsiripura",
-    "date": "2026-12-18",
-    "time": "10:05",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20261218",
-    "price": 250
   },
   {
     "movieId": "eap-maya-bonchi-sinhala",
@@ -12676,15 +12302,6 @@
   {
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "pvr-ogf",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261218",
-    "price": 900
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "pvr-ogf",
     "date": "2026-12-19",
     "time": "10:00",
     "format": "2D",
@@ -12721,15 +12338,6 @@
   {
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261218",
-    "price": 650
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
     "date": "2026-12-19",
     "time": "10:00",
     "format": "2D",
@@ -12771,15 +12379,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261224",
     "price": 650
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-regal-gampaha",
-    "date": "2026-12-18",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261218",
-    "price": 800
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -12883,15 +12482,6 @@
   {
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "nfc-ritz-borella",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261218",
-    "price": 600
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-ritz-borella",
     "date": "2026-12-19",
     "time": "10:30",
     "format": "2D",
@@ -12906,15 +12496,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261220",
     "price": 600
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-regal-katubedda",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261218",
-    "price": 800
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -12960,15 +12541,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261224",
     "price": 800
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-rex-badulla",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20261218",
-    "price": 250
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -13565,16 +13137,7 @@
     "price": 400
   },
   {
-    "movieId": "eap-love-bite-tamil",
-    "theatreId": "nfc-regal-dematagoda",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/love-bite-sri-lanka/movie-snlk-ET00006263-MT/20261218",
-    "price": 800
-  },
-  {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-18",
     "time": "16:15",
@@ -13583,7 +13146,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-18",
     "time": "19:15",
@@ -13592,7 +13155,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-18",
     "time": "22:15",
@@ -13601,7 +13164,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-19",
     "time": "10:00",
@@ -13610,7 +13173,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-19",
     "time": "16:15",
@@ -13619,7 +13182,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-19",
     "time": "19:15",
@@ -13628,7 +13191,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-20",
     "time": "10:00",
@@ -13637,7 +13200,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-20",
     "time": "16:15",
@@ -13646,7 +13209,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-20",
     "time": "19:15",
@@ -13655,7 +13218,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-21",
     "time": "10:00",
@@ -13664,7 +13227,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-21",
     "time": "19:15",
@@ -13673,7 +13236,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-24",
     "time": "10:00",
@@ -13682,7 +13245,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-24",
     "time": "19:15",
@@ -13691,7 +13254,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-22",
     "time": "10:00",
@@ -13700,7 +13263,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-22",
     "time": "19:15",
@@ -13709,7 +13272,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2026-12-22",
     "time": "22:15",
@@ -13718,16 +13281,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
-    "theatreId": "nfc-eros-pamankada",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/love-bite-sri-lanka/movie-snlk-ET00006263-MT/20261218",
-    "price": 300
-  },
-  {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-eros-pamankada",
     "date": "2026-12-18",
     "time": "14:30",
@@ -13736,7 +13290,7 @@
     "price": 300
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-eros-pamankada",
     "date": "2026-12-19",
     "time": "10:30",
@@ -13745,7 +13299,7 @@
     "price": 300
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-eros-pamankada",
     "date": "2026-12-19",
     "time": "14:30",
@@ -13754,7 +13308,7 @@
     "price": 300
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-eros-pamankada",
     "date": "2026-12-20",
     "time": "10:30",
@@ -13763,7 +13317,7 @@
     "price": 300
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-eros-pamankada",
     "date": "2026-12-20",
     "time": "14:30",
@@ -13772,16 +13326,7 @@
     "price": 300
   },
   {
-    "movieId": "eap-love-bite-tamil",
-    "theatreId": "nfc-regal-bandarawela",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/love-bite-sri-lanka/movie-snlk-ET00006263-MT/20261218",
-    "price": 650
-  },
-  {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-bandarawela",
     "date": "2026-12-19",
     "time": "10:30",
@@ -13790,7 +13335,7 @@
     "price": 650
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-bandarawela",
     "date": "2026-12-20",
     "time": "10:30",
@@ -13799,7 +13344,7 @@
     "price": 650
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-bandarawela",
     "date": "2026-12-21",
     "time": "10:30",
@@ -13808,7 +13353,7 @@
     "price": 650
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-bandarawela",
     "date": "2026-12-22",
     "time": "10:30",
@@ -13817,16 +13362,7 @@
     "price": 650
   },
   {
-    "movieId": "eap-love-bite-tamil",
-    "theatreId": "nfc-sas-trincomalee",
-    "date": "2026-12-18",
-    "time": "10:45",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/love-bite-sri-lanka/movie-snlk-ET00006263-MT/20261218",
-    "price": 600
-  },
-  {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-18",
     "time": "14:45",
@@ -13835,7 +13371,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-18",
     "time": "18:45",
@@ -13844,7 +13380,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-18",
     "time": "22:00",
@@ -13853,7 +13389,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-19",
     "time": "10:45",
@@ -13862,7 +13398,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-19",
     "time": "14:45",
@@ -13871,7 +13407,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-19",
     "time": "18:45",
@@ -13880,7 +13416,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-sas-trincomalee",
     "date": "2026-12-19",
     "time": "22:00",
@@ -13889,7 +13425,7 @@
     "price": 600
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-18",
     "time": "13:45",
@@ -13898,7 +13434,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-18",
     "time": "17:30",
@@ -13907,7 +13443,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-18",
     "time": "20:30",
@@ -13916,7 +13452,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-19",
     "time": "13:45",
@@ -13925,7 +13461,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-19",
     "time": "17:30",
@@ -13934,7 +13470,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-19",
     "time": "20:30",
@@ -13943,7 +13479,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-20",
     "time": "10:00",
@@ -13952,7 +13488,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-20",
     "time": "13:30",
@@ -13961,7 +13497,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-20",
     "time": "17:30",
@@ -13970,7 +13506,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-20",
     "time": "20:30",
@@ -13979,7 +13515,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-21",
     "time": "10:00",
@@ -13988,7 +13524,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-21",
     "time": "17:00",
@@ -13997,7 +13533,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-21",
     "time": "20:30",
@@ -14006,7 +13542,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-22",
     "time": "10:00",
@@ -14015,7 +13551,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-22",
     "time": "17:00",
@@ -14024,7 +13560,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-22",
     "time": "20:00",
@@ -14033,7 +13569,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-22",
     "time": "22:45",
@@ -14042,7 +13578,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-24",
     "time": "10:00",
@@ -14051,7 +13587,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-24",
     "time": "16:45",
@@ -14060,7 +13596,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2026-12-24",
     "time": "20:00",
@@ -14069,7 +13605,7 @@
     "price": 800
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-18",
     "time": "16:00",
@@ -14078,7 +13614,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-18",
     "time": "19:10",
@@ -14087,7 +13623,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-18",
     "time": "22:20",
@@ -14096,7 +13632,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-19",
     "time": "13:15",
@@ -14105,7 +13641,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-19",
     "time": "19:10",
@@ -14114,7 +13650,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-19",
     "time": "22:20",
@@ -14123,7 +13659,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-20",
     "time": "13:15",
@@ -14132,7 +13668,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-20",
     "time": "19:10",
@@ -14141,7 +13677,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-20",
     "time": "22:20",
@@ -14150,7 +13686,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-21",
     "time": "13:15",
@@ -14159,7 +13695,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-21",
     "time": "19:30",
@@ -14168,7 +13704,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-21",
     "time": "22:35",
@@ -14177,7 +13713,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-22",
     "time": "13:15",
@@ -14186,7 +13722,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-22",
     "time": "19:30",
@@ -14195,7 +13731,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "pvr-ogf",
     "date": "2026-12-22",
     "time": "22:35",
@@ -14204,7 +13740,7 @@
     "price": 1500
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-18",
     "time": "19:15",
@@ -14213,7 +13749,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-18",
     "time": "22:15",
@@ -14222,7 +13758,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-19",
     "time": "19:15",
@@ -14231,7 +13767,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-19",
     "time": "22:00",
@@ -14240,7 +13776,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-22",
     "time": "19:15",
@@ -14249,7 +13785,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-22",
     "time": "22:00",
@@ -14258,7 +13794,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-20",
     "time": "19:15",
@@ -14267,7 +13803,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-21",
     "time": "19:15",
@@ -14276,7 +13812,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2026-12-24",
     "time": "19:15",
@@ -14285,7 +13821,7 @@
     "price": 450
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-majestic-city",
     "date": "2026-12-18",
     "time": "22:00",
@@ -14294,7 +13830,7 @@
     "price": 1000
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-majestic-city",
     "date": "2026-12-19",
     "time": "22:00",
@@ -14303,7 +13839,7 @@
     "price": 1000
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-majestic-city",
     "date": "2026-12-20",
     "time": "19:15",
@@ -14312,7 +13848,7 @@
     "price": 1000
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-majestic-city",
     "date": "2026-12-22",
     "time": "19:15",
@@ -14321,7 +13857,7 @@
     "price": 1000
   },
   {
-    "movieId": "eap-love-bite-tamil",
+    "movieId": "str-love-bite",
     "theatreId": "nfc-majestic-city",
     "date": "2026-12-22",
     "time": "22:30",
@@ -14575,15 +14111,6 @@
   {
     "movieId": "bms-sanda-dadayama-sinhala",
     "theatreId": "nfc-new-janaki",
-    "date": "2026-12-18",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/sanda-dadayama-sri-lanka/movie-snlk-ET00006255-MT/20261218",
-    "price": 200
-  },
-  {
-    "movieId": "bms-sanda-dadayama-sinhala",
-    "theatreId": "nfc-new-janaki",
     "date": "2026-12-19",
     "time": "10:30",
     "format": "2D",
@@ -14634,15 +14161,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/sanda-dadayama-sri-lanka/movie-snlk-ET00006255-MT/20261224",
     "price": 200
-  },
-  {
-    "movieId": "eap-kotu-sinhala",
-    "theatreId": "nfc-shamrock-wennappuwa",
-    "date": "2026-12-18",
-    "time": "11:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/kotu-sri-lanka/movie-snlk-ET00006234-MT/20261218",
-    "price": 250
   },
   {
     "movieId": "eap-kotu-sinhala",
@@ -14931,15 +14449,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/kotu-sri-lanka/movie-snlk-ET00006234-MT/20261222",
     "price": 400
-  },
-  {
-    "movieId": "bms-zero-ad-the-birth-of-christ",
-    "theatreId": "nfc-regal-nuwara-eliya",
-    "date": "2026-12-18",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/zero-ad-the-birth-of-christ-sri-lanka/movie-snlk-ET00006267-MT/20261218",
-    "price": 450
   },
   {
     "movieId": "bms-zero-ad-the-birth-of-christ",
