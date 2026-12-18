@@ -2,6 +2,9 @@ import Link from "next/link";
 import { getTheatresWithExperience } from "@/lib/data";
 import ExperienceBadge from "./ExperienceBadge";
 
+/** Cinemas shown on a card before "+N more"; the card's own page lists them all. */
+const MAX_SHOWN = 6;
+
 const CARDS = [
   { name: "IMAX", title: "IMAX with Laser", text: "Find IMAX cinemas and published IMAX movie showtimes.", href: "/imax" },
   { name: "Gold Class", title: "Gold Class", text: "See which cinema lists Gold Class and check its published sessions.", href: "/experiences/gold-class" },
@@ -25,17 +28,22 @@ export default function ExperienceCards() {
               </div>
               <div className="flex min-w-0 flex-1 flex-col p-3 sm:p-4">
                 <h3 className="font-bold leading-snug"><Link href={c.href} className="hover:text-link">{c.title}</Link></h3>
-                <p className="mt-1 text-sm leading-snug text-muted sm:flex-1">{c.text}</p>
+                <p className="mt-1 text-sm leading-snug text-muted">{c.text}</p>
                 <ul className="mt-3 flex flex-wrap gap-2">
-                  {where.map((x) => (
+                  {where.slice(0, MAX_SHOWN).map((x) => (
                     <li key={x.id}>
                       <Link href={`/theatres/${x.slug}`} className="inline-flex min-h-8 items-center rounded-full border border-line px-3 py-1.5 text-center text-[11px] font-bold uppercase leading-snug tracking-wide text-link hover:border-link">
                         {x.name.replace(/^Scope Cinemas (Multiplex - )?/, "Scope ")}
                       </Link>
                     </li>
                   ))}
+                  {where.length > MAX_SHOWN && (
+                    <li>
+                      <Link href={c.href} className="inline-flex min-h-8 items-center px-1 text-[11px] font-bold uppercase tracking-wide text-muted hover:text-link">+{where.length - MAX_SHOWN} more</Link>
+                    </li>
+                  )}
                 </ul>
-                <Link href={c.href} className="mt-3 text-xs font-bold text-link underline underline-offset-2">See cinemas and showtimes</Link>
+                <Link href={c.href} className="mt-auto pt-3 text-xs font-bold text-link underline underline-offset-2">See cinemas and showtimes</Link>
               </div>
             </article>
           );
