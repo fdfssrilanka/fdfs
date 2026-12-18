@@ -66,12 +66,12 @@ export const hasShowtimes = (theatreId: string) => S.some((s) => s.theatreId ===
 const DAY = 86_400_000;
 const daysFrom = (date: string) => (new Date(`${date}T12:00:00Z`).getTime() - Date.now()) / DAY;
 
-/** Orange poster corner label: NEW for fresh releases, SOON for imminent ones. */
+/** Yellow poster corner label: NEW for fresh releases, COMING SOON for imminent ones. */
 export function getTag(m: Movie): string | undefined {
   if (!m.releaseDate) return undefined;
   const d = daysFrom(m.releaseDate);
   if (m.status === "now_showing" && d > -10) return "New";
-  if (m.status === "coming_soon" && d <= 30) return "Soon";
+  if (m.status === "coming_soon" && d <= 30) return "Coming soon";
   return undefined;
 }
 
