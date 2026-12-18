@@ -141,8 +141,11 @@
     "slug": "avengers-doomsday-tamil",
     "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday)",
     "language": "Tamil",
-    "genres": [],
-    "runtimeMin": null,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "runtimeMin": 151,
     "certificate": "",
     "releaseDate": "2026-12-17",
     "status": "now_showing",
@@ -303,53 +306,58 @@
     "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
   },
   {
-    "id": "eap-annamalai",
-    "slug": "annamalai-eap",
-    "title": "Annamalai",
+    "id": "eap-the-mannar-local-tamil",
+    "slug": "the-mannar-local-tamil-eap",
+    "title": "The Mannar",
     "language": "Tamil",
     "genres": [
-      "Comedy",
+      "Thriller",
       "Drama",
-      "Musical"
+      "romantic"
     ],
-    "runtimeMin": 164,
+    "runtimeMin": 110,
     "certificate": "",
-    "releaseDate": "2026-12-11",
+    "releaseDate": "2026-12-18",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
+    "synopsis": "The craving within a dead memory.....",
     "cast": [
-      "Rajinikanth",
-      "Sarath Babu",
-      "Khusbhu Sundar"
+      "Sanjaya Muramudali",
+      "Purvika Rasasinghem",
+      "Sugath Janaka"
     ],
-    "director": "Suresh Krishna",
-    "posterUrl": "/images/posters/annamalai-eap.webp",
-    "backdropUrl": "/images/backdrops/annamalai-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=YjLixwQlA1w"
+    "director": "N. S. Thanapalasundaram",
+    "posterUrl": "/images/posters/the-mannar-local-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/the-mannar-local-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=gOtdh13G7IU"
   },
   {
-    "id": "eap-mr-bhaarath",
-    "slug": "mr-bhaarath-eap",
-    "title": "Mr Bhaarath",
+    "id": "eap-love-bite-tamil",
+    "slug": "love-bite-tamil-eap",
+    "title": "Love Bite",
     "language": "Tamil",
     "genres": [
-      "Comedy"
+      "Zombie Horror",
+      "Comedy",
+      "Horror",
+      "Mystery"
     ],
-    "runtimeMin": 131,
+    "runtimeMin": 143,
     "certificate": "",
-    "releaseDate": "2026-12-11",
+    "releaseDate": "2026-12-18",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
+    "synopsis": "Everyday people get swept into bizarre supernatural chaos as eerie events and undead threats escalate, blending humor and horror in a wild fight for survival.",
     "cast": [
-      "Samyuktha Viswanathan",
-      "Bhaarath Balraj"
+      "Motta Rajendran",
+      "Aparna Das",
+      "Santhanam",
+      "Bjorn Surrao"
     ],
-    "director": "Niranjan",
-    "posterUrl": "/images/posters/mr-bhaarath-eap.webp",
-    "backdropUrl": "/images/backdrops/mr-bhaarath-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
+    "director": "Selvin Raj Xavier",
+    "posterUrl": "/images/posters/love-bite-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/love-bite-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=k1tnE89PaxA"
   },
   {
     "id": "eap-arivu",
@@ -376,6 +384,80 @@
     "trailerUrl": "https://www.youtube.com/watch?v=v9Tg2zkl8co"
   },
   {
+    "id": "eap-mr-bhaarath",
+    "slug": "mr-bhaarath-eap",
+    "title": "Mr Bhaarath",
+    "language": "Tamil",
+    "genres": [
+      "Comedy"
+    ],
+    "runtimeMin": 131,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
+    "cast": [
+      "Samyuktha Viswanathan",
+      "Bhaarath Balraj"
+    ],
+    "director": "Niranjan",
+    "posterUrl": "/images/posters/mr-bhaarath-eap.webp",
+    "backdropUrl": "/images/backdrops/mr-bhaarath-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
+  },
+  {
+    "id": "eap-annamalai",
+    "slug": "annamalai-eap",
+    "title": "Annamalai",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Musical"
+    ],
+    "runtimeMin": 164,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A class-divided friendship goes through highs and lows through several decades.",
+    "cast": [
+      "Rajinikanth",
+      "Sarath Babu",
+      "Khusbhu Sundar"
+    ],
+    "director": "Suresh Krishna",
+    "posterUrl": "/images/posters/annamalai-eap.webp",
+    "backdropUrl": "/images/backdrops/annamalai-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=YjLixwQlA1w"
+  },
+  {
+    "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
+    "title": "MaatruBhumi: May War Rest in Peace",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-01",
+    "synopsis": "A drama based on the June 2020 clash between Indian and Chinese troops in Ladakh's Galwan Valley, following the courage and sacrifice of the soldiers in a high-altitude standoff.",
+    "cast": [
+      "Salman Khan",
+      "Chitrangada Singh"
+    ],
+    "director": "Apoorva Lakhia",
+    "id": "bms-maatrubhumi-may-war-rest-in-peace-hindi",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi.webp"
+  },
+  {
     "slug": "naza-arabic",
     "title": "Naza",
     "language": "Arabic",
@@ -394,32 +476,6 @@
     "backdropUrl": "",
     "trailerUrl": "",
     "posterUrl": "/images/posters/naza-arabic.webp"
-  },
-  {
-    "slug": "love-bite-tamil",
-    "title": "Love Bite",
-    "language": "Tamil",
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Horror"
-    ],
-    "runtimeMin": null,
-    "releaseDate": "2026-12-18",
-    "synopsis": "An ancient virus sets off a zombie outbreak in the village of Kadiyur, and two villagers join forces to protect their neighbours in this Tamil horror comedy.",
-    "cast": [
-      "Santhanam",
-      "Aparna Das",
-      "Mottai Rajendran"
-    ],
-    "director": "Selvin Raj Xavier",
-    "id": "bms-love-bite-tamil",
-    "status": "coming_soon",
-    "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/love-bite-tamil.webp"
   },
   {
     "slug": "sanda-dadayama-sinhala",
@@ -444,5 +500,75 @@
     "backdropUrl": "",
     "trailerUrl": "",
     "posterUrl": "/images/posters/sanda-dadayama-sinhala.webp"
+  },
+  {
+    "slug": "makkal-kaavalan-tamil",
+    "title": "Makkal Kaavalan",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-04",
+    "synopsis": "A man born into a life he never chose, boxed in by the limits society sets for him, tries to rise above it. When the pressure reaches breaking point he has to decide whether to give in or fight back.",
+    "cast": [
+      "Manikandan K."
+    ],
+    "director": "Santhosh Kumar",
+    "id": "bms-makkal-kaavalan-tamil",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp"
+  },
+  {
+    "slug": "swapna-sundari-sinhala",
+    "title": "Swapna Sundari",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-10-30",
+    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
+    "cast": [
+      "Niranjani Shanmugaraja",
+      "Kajanan Kailainathan"
+    ],
+    "director": "Mathavan Maheswaran",
+    "id": "bms-swapna-sundari-sinhala",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp"
+  },
+  {
+    "slug": "zero-ad-the-birth-of-christ",
+    "title": "Zero A.D: The Birth Of Christ",
+    "language": "English",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-11",
+    "synopsis": "A thriller-style retelling of the Nativity in which Mary and Joseph try to shield their newborn son from King Herod's decree in Bethlehem, while a demonic presence stalks them.",
+    "cast": [
+      "Deva Cassel",
+      "Jamie Ward"
+    ],
+    "director": "Alejandro Monteverde",
+    "id": "bms-zero-ad-the-birth-of-christ",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/zero-ad-the-birth-of-christ.webp"
   }
 ]

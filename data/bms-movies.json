@@ -319,5 +319,63 @@
     ],
     "director": "Asoka Handagama",
     "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/sanda-dadayama-et00006255-25-11-2026-08-49-47.jpg"
+  },
+  {
+    "bms": "makkal-kaavalan",
+    "slug": "makkal-kaavalan-tamil",
+    "title": "Makkal Kaavalan",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "synopsis": "A man born into a life he never chose, boxed in by the limits society sets for him, tries to rise above it. When the pressure reaches breaking point he has to decide whether to give in or fight back.",
+    "cast": [
+      "Manikandan K."
+    ],
+    "director": "Santhosh Kumar",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/makkal-kaavalan-et00006257-29-11-2026-11-20-27.jpg"
+  },
+  {
+    "bms": "swapna-sundari",
+    "slug": "swapna-sundari-sinhala",
+    "title": "Swapna Sundari",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-10-30",
+    "status": "now_showing",
+    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
+    "cast": [
+      "Niranjani Shanmugaraja",
+      "Kajanan Kailainathan"
+    ],
+    "director": "Mathavan Maheswaran",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/swapna-sundari-et00006219-28-10-2026-09-22-03.jpg"
+  },
+  {
+    "bms": "zero-ad-the-birth-of-christ",
+    "slug": "zero-ad-the-birth-of-christ",
+    "title": "Zero A.D: The Birth Of Christ",
+    "language": "English",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-11",
+    "status": "now_showing",
+    "synopsis": "A thriller-style retelling of the Nativity in which Mary and Joseph try to shield their newborn son from King Herod's decree in Bethlehem, while a demonic presence stalks them.",
+    "cast": [
+      "Deva Cassel",
+      "Jamie Ward"
+    ],
+    "director": "Alejandro Monteverde",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/zero-ad-the-birth-of-christ-et00006267-08-12-2026-06-16-42.jpg"
   }
 ]

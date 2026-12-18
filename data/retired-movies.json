@@ -1,5 +1,28 @@
 [
   {
+    "slug": "love-bite-tamil",
+    "title": "Love Bite",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "synopsis": "An ancient virus sets off a zombie outbreak in the village of Kadiyur, and two villagers join forces to protect their neighbours in this Tamil horror comedy.",
+    "cast": [
+      "Santhanam",
+      "Aparna Das",
+      "Mottai Rajendran"
+    ],
+    "director": "Selvin Raj Xavier",
+    "posterUrl": "/images/posters/love-bite-tamil.webp",
+    "lastListed": "2026-12-18",
+    "successor": "love-bite-tamil-eap"
+  },
+  {
     "slug": "ebenezer",
     "title": "Ebenezer",
     "language": "English",
@@ -75,25 +98,6 @@
     ],
     "director": "Apoorva Lakhia",
     "posterUrl": "/images/posters/maatrubhumi-hindi.webp",
-    "lastListed": "2026-12-17"
-  },
-  {
-    "slug": "makkal-kaavalan-tamil",
-    "title": "Makkal Kaavalan",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "runtimeMin": 168,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
-    "cast": [
-      "Manikandan K."
-    ],
-    "director": "Santhosh Kumar",
-    "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp",
     "lastListed": "2026-12-17"
   },
   {
@@ -217,7 +221,8 @@
     ],
     "director": "Mathavan Maheswaran",
     "posterUrl": "/images/posters/swapna-sundari-sinhala-eap.webp",
-    "lastListed": "2026-12-17"
+    "lastListed": "2026-12-17",
+    "successor": "swapna-sundari-sinhala"
   },
   {
     "slug": "the-further-mis-adventures-of-cliff-booth",
@@ -254,7 +259,8 @@
     ],
     "director": "Alejandro Monteverde",
     "posterUrl": "/images/posters/zero-a-d-the-birth-of-christ.webp",
-    "lastListed": "2026-12-17"
+    "lastListed": "2026-12-17",
+    "successor": "zero-ad-the-birth-of-christ"
   },
   {
     "slug": "adaraneeya-tharuwak-sinhala-m00000014-eap",
@@ -526,27 +532,6 @@
     "lastListed": "2026-12-16"
   },
   {
-    "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
-    "title": "MaatruBhumi: May War Rest in Peace",
-    "language": "Hindi",
-    "genres": [
-      "Action",
-      "Drama",
-      "War"
-    ],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-12-01",
-    "synopsis": "A drama based on the June 2020 clash between Indian and Chinese troops in Ladakh's Galwan Valley, following the courage and sacrifice of the soldiers in a high-altitude standoff.",
-    "cast": [
-      "Salman Khan",
-      "Chitrangada Singh"
-    ],
-    "director": "Apoorva Lakhia",
-    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi.webp",
-    "lastListed": "2026-12-16"
-  },
-  {
     "slug": "maatrubhumi-may-war-rest-in-peace-hindi-eap",
     "title": "Maatrubhumi: May War Rest in Peace",
     "language": "Hindi",
@@ -566,7 +551,8 @@
     ],
     "director": "Apoorva Lakhia",
     "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
-    "lastListed": "2026-12-16"
+    "lastListed": "2026-12-16",
+    "successor": "maatrubhumi-may-war-rest-in-peace-hindi"
   },
   {
     "slug": "mandaadi-tamil-m00000012-eap",
@@ -1350,22 +1336,6 @@
     ],
     "director": "Kitao Sakurai",
     "posterUrl": "/images/posters/street-fighter.webp",
-    "lastListed": "2026-11-05"
-  },
-  {
-    "slug": "swapna-sundari-sinhala",
-    "title": "Swapna Sundari - ස්වප්න සුන්දරී",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 130,
-    "certificate": "",
-    "releaseDate": "2026-10-30",
-    "synopsis": "The film is structured as a suspenseful dark comedy thriller mixed with elements of romance and action. Set against the backdrops of urban Sri Lankan cityscapes and coastal environments, the narrative explores the chaotic events triggered during a period of economic strain.",
-    "cast": [],
-    "director": "Tharindu Deshappriya",
-    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp",
     "lastListed": "2026-11-05"
   },
   {

@@ -1,5 +1,15 @@
 [
   {
+    "movieId": "eap-mr-bhaarath",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/mr-bhaarath"
+  },
+  {
+    "movieId": "eap-annamalai",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/annamalai"
+  },
+  {
     "movieId": "scope-eda-re-sinhala",
     "cinemaId": "lite",
     "bookingUrl": "https://www.litecinemas.lk/movies/eda-raa"
