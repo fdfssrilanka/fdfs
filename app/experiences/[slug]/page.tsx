@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FaqList from "@/components/Faq";
+import NewAndComingSoon from "@/components/NewAndComingSoon";
 import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
 import TheatreCard from "@/components/TheatreCard";
@@ -80,7 +81,8 @@ export default async function ExperiencePage({ params }: { params: Promise<{ slu
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
       <PageIntro h1={page.h1}>{page.intro}</PageIntro>
       <h2 className="mb-3 text-xl font-extrabold">Cinemas listing {page.experience}</h2>
       <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -100,5 +102,7 @@ export default async function ExperiencePage({ params }: { params: Promise<{ slu
       )}
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }

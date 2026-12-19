@@ -1,5 +1,5 @@
 "use client";
-import { Armchair, ExternalLink, Info, MapPin } from "lucide-react";
+import { ExternalLink, MapPin } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Showtime, Theatre } from "@/lib/types";
@@ -7,10 +7,10 @@ import { regionOf } from "@/lib/geo";
 import { t } from "@/lib/i18n";
 import { trackEvent } from "@/lib/track";
 import DateStrip from "./DateStrip";
-import ExperienceBadge, { BadgeRow, hasBadge } from "./ExperienceBadge";
+import { BadgeRow } from "./ExperienceBadge";
+import FormatGroup, { byRank } from "./FormatGroup";
 import HeartButton from "./HeartButton";
 import OfferTag from "./OfferTag";
-import TimePills from "./TimePills";
 import TrackedLink from "./TrackedLink";
 import { useCity } from "./CityProvider";
 import { useFavorites } from "./FavoritesProvider";
@@ -23,15 +23,6 @@ export interface OtherListing {
   site: string;
   bookingUrl: string;
 }
-
-const host = (u: string) => new URL(u).hostname.replace(/^www\./, "");
-const INFO: Record<string, string> = {
-  IMAX: "IMAX with Laser screen",
-  "Gold Class": "Gold Class: reclining seats and food served at your seat",
-  "Dolby Atmos": "Dolby Atmos surround sound",
-  "3D": "Digital 3D, glasses required",
-  "2D": "Standard digital screen",
-};
 
 export default function MovieShowtimes({ showtimes, theatres, cities, others, offerCinemaIds = [] }: { showtimes: Showtime[]; theatres: Theatre[]; cities: string[]; others: OtherListing[]; offerCinemaIds?: string[] }) {
   const now = useNow();
@@ -53,7 +44,7 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
   const all = useMemo(() => [...new Set(inScope.map((s) => s.date))].sort(), [inScope]);
   const dates = useDates(all, now);
   const date = picked && dates.includes(picked) ? picked : (dates[0] ?? "");
-  const formats = useMemo(() => [...new Set(inScope.map((s) => s.format))], [inScope]);
+  const formats = useMemo(() => [...new Set(inScope.map((s) => s.format))].sort(byRank), [inScope]);
   const activeFormat = formats.includes(format) ? format : "";
 
   const byTheatre = useMemo(() => {
@@ -63,7 +54,7 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
       if (!list.length) continue;
       const byFormat = new Map<string, Showtime[]>();
       for (const s of list) byFormat.set(s.format, [...(byFormat.get(s.format) ?? []), s]);
-      out.push({ theatre: th, byFormat });
+      out.push({ theatre: th, byFormat: new Map([...byFormat].sort(([a], [b]) => byRank(a, b))) });
     }
     // Saved theatres first.
     return out.sort((a, b) => Number(isSaved("theatre", b.theatre.id)) - Number(isSaved("theatre", a.theatre.id)));
@@ -121,22 +112,8 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
                 <HeartButton id={theatre.id} name={theatre.name} />
               </div>
             </div>
-            <div className="divide-y divide-line px-4 sm:px-5">
-              {[...byFormat].map(([f, list]) => (
-                <div key={f} className="py-5 text-warm">
-                  <h4 className="mb-3 text-sm font-bold">
-                    {f !== "2D" && hasBadge(f) ? <ExperienceBadge name={f} size="sm" /> : f === "2D" ? "Standard (2D)" : f}
-                  </h4>
-                  <div className="mb-4 flex items-center justify-between gap-3 border-l-4 border-soft bg-surface px-4 py-3 text-xs text-muted">
-                    <span>{INFO[f] ?? `${f} screen`}</span>
-                    <Info className="size-4 shrink-0" aria-hidden />
-                  </div>
-                  <TimePills showtimes={list} now={now} />
-                  <TrackedLink href={list[0].bookingUrl} track={{ kind: "book_button", movieId: list[0].movieId, theatreId: theatre.id, format: f, date: list[0].date }} className="mt-4 inline-flex h-9 items-center gap-2 rounded-full bg-link2 px-5 text-sm font-bold text-white hover:brightness-110" aria-label={`Book on ${host(list[0].bookingUrl)}`}>
-                    <Armchair className="size-4" aria-hidden /> Book on {host(list[0].bookingUrl)}
-                  </TrackedLink>
-                </div>
-              ))}
+            <div className="divide-y divide-line px-4 py-5 sm:px-5">
+              {[...byFormat].map(([f, list]) => <FormatGroup key={f} format={f} list={list} now={now} />)}
             </div>
           </article>
         ))}

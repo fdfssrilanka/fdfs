@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import FaqList from "@/components/Faq";
+import NewAndComingSoon from "@/components/NewAndComingSoon";
 import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
 import TheatreCard from "@/components/TheatreCard";
@@ -24,7 +25,8 @@ export default function ImaxPage() {
     { q: "How do I book IMAX tickets?", a: "Pick an IMAX movie, choose an IMAX showtime and book on the cinema's own site. IMAX seats and prices are set by the cinema." },
   ];
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
       <PageIntro h1="IMAX cinema in Sri Lanka">Find an IMAX movie theater near you, see which movies are playing in IMAX, and jump to the cinema to book tickets.</PageIntro>
       <h2 className="mb-3 text-xl font-extrabold">IMAX theatres</h2>
       <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -41,5 +43,7 @@ export default function ImaxPage() {
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
       <p className="mt-6 text-sm text-muted">Looking for something else? See <Link href="/theatres" className="text-link underline underline-offset-2">all cinemas</Link>.</p>
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }

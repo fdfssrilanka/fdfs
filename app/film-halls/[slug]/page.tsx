@@ -3,10 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import FaqList from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
+import NewAndComingSoon from "@/components/NewAndComingSoon";
 import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
-import TheatreCard from "@/components/TheatreCard";
-import { getAreas, getArea, getCinema, getCities, getCity, getMoviesAtTheatre, getMoviesInCity as moviesInCity, getPremiumFormats, newestFirst, getTag, getTheatresByCity, regionLabel, regionSlug } from "@/lib/data";
+import TheatreList from "@/components/TheatreList";
+import { getAreas, getArea, getCities, getCity, getMoviesAtTheatre, getMoviesInCity as moviesInCity, getPremiumFormats, newestFirst, getTag, getTheatresByCity, regionLabel, regionSlug } from "@/lib/data";
 import { shortDate } from "@/lib/format";
 import { regionOf } from "@/lib/geo";
 import { cityIndexable, robotsFor, townIndexable } from "@/lib/indexing";
@@ -101,9 +102,9 @@ function MovieGrid({ movies, where }: { movies: Movie[]; where: string }) {
   );
 }
 
-const hallList = (theatres: Theatre[]) => (
-  <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-    {theatres.map((t) => <TheatreCard key={t.id} theatre={t} chain={getCinema(t.cinemaId)?.name} />)}
+const hallList = (theatres: Theatre[], km?: Map<string, number>) => (
+  <div className="mb-10">
+    <TheatreList theatres={theatres} detailed km={km} />
   </div>
 );
 
@@ -137,7 +138,8 @@ function RegionPage({ name, label }: { name: string; label: string }) {
     { q: `How do I book tickets for a film hall in ${label}?`, a: "Open a cinema, pick a show time and you'll go to the cinema's own booking page to choose seats and pay. fdfs.lk doesn't sell tickets. Smaller halls take bookings by phone." },
   ];
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
       <JsonLd data={itemList(`Film halls and cinemas in ${label}`, theatres)} />
       <PageIntro h1={`Film halls and cinemas in ${label}`}>
         {`${theatres.length} cinema${theatres.length === 1 ? "" : "s"} in ${label}`}{movies.length ? ` with ${movies.length} movie${movies.length === 1 ? "" : "s"} showing` : ""}: time table today, addresses, ticket booking links and contact numbers.{" "}
@@ -157,6 +159,8 @@ function RegionPage({ name, label }: { name: string; label: string }) {
       <MovieGrid movies={movies} where={label} />
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }
 
@@ -170,7 +174,8 @@ function TownPage({ name, theatres }: { name: string; theatres: Theatre[] }) {
     { q: `How do I book tickets for a film hall in ${name}?`, a: "Open a cinema to see its show times and booking link, or call the cinema if it doesn't publish show times online. fdfs.lk doesn't sell tickets." },
   ];
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
       <JsonLd data={itemList(`Film halls and cinemas in ${name}`, theatres)} />
       <PageIntro h1={`Film halls and cinemas in ${name}`}>
         {`${theatres.length} cinema${theatres.length === 1 ? "" : "s"} in ${name}`}{movies.length ? ", with movies showing today and the time table" : ""}. Find the nearest film hall, its address and how to book.{" "}
@@ -182,6 +187,8 @@ function TownPage({ name, theatres }: { name: string; theatres: Theatre[] }) {
       <MovieGrid movies={movies} where={name} />
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }
 
@@ -197,18 +204,19 @@ function NearPage({ name, at }: { name: string; at: { lat: number; lng: number }
     ...(withTimes.length ? [{ q: `Which cinemas near ${name} have show times online?`, a: `${joinList(withTimes.map((h) => h.theatre.name))}. Open one to see what's on and book on the cinema's own site.` }] : []),
   ];
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
       <PageIntro h1={`Film halls near ${name}`}>
         {`There's no cinema listed in ${name} itself, so these are the ${halls.length} nearest film halls, closest first`}{movies.length ? ", with the movies they're showing" : ""}. Distances are approximate and in a straight line.{" "}
         <Link href="/film-halls" className="text-link underline underline-offset-2">All film halls by city and town</Link>.
       </PageIntro>
       <TimeTables theatres={halls.map((h) => h.theatre)} where={`halls near ${name}`} />
       <h2 className="mb-3 text-xl font-extrabold">Nearest cinemas to {name}</h2>
-      <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {halls.map((h) => <TheatreCard key={h.theatre.id} theatre={h.theatre} chain={getCinema(h.theatre.cinemaId)?.name} distanceKm={h.km} />)}
-      </div>
+      {hallList(halls.map((h) => h.theatre), new Map(halls.map((h) => [h.theatre.id, h.km])))}
       <MovieGrid movies={movies} where={`halls near ${name}`} />
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }

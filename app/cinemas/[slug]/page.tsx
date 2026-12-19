@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ChainBanner from "@/components/ChainBanner";
 import FaqList from "@/components/Faq";
+import NewAndComingSoon from "@/components/NewAndComingSoon";
 import OffersSection from "@/components/OffersSection";
-import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
-import TheatreCard from "@/components/TheatreCard";
+import TheatreList from "@/components/TheatreList";
 import { getChain, getChainMovies, getChains, getChainTheatres } from "@/lib/chains";
 import { getOffersForCinemas, getPremiumFormats, getTag, hasShowtimes, regionSlug, slugify } from "@/lib/data";
 import { regionOf } from "@/lib/geo";
@@ -35,12 +36,12 @@ export default async function ChainPage({ params }: { params: Promise<{ slug: st
     ...(formats.length ? [{ q: `Which formats do ${c.name} offer?`, a: `Across its locations: ${joinList(formats)}. Each cinema's page lists what that hall has.` }] : []),
   ];
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
-      <PageIntro h1={c.h1}>{c.intro}</PageIntro>
-      <p className="-mt-3 mb-6 text-sm text-muted">Also searched as: {c.aka.join(" · ")}</p>
-      <h2 className="mb-3 text-xl font-extrabold">{theatres.length} locations</h2>
-      <div className="mb-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {theatres.map((t) => <TheatreCard key={t.id} theatre={t} />)}
+    <>
+    <div className="mx-auto max-w-7xl px-4 pt-8">
+      <ChainBanner h1={c.h1} intro={c.intro} aka={c.aka} count={theatres.length} regions={regions} formats={formats} hasMovies={movies.length > 0} />
+      <h2 id="locations" className="mb-3 mt-8 scroll-mt-32 text-xl font-extrabold">{theatres.length} locations</h2>
+      <div className="mb-4">
+        <TheatreList theatres={theatres} detailed />
       </div>
       <p className="mb-10 text-sm">
         By city:{" "}
@@ -50,7 +51,7 @@ export default async function ChainPage({ params }: { params: Promise<{ slug: st
       </p>
       {movies.length > 0 && (
         <>
-          <h2 className="mb-3 text-xl font-extrabold">Movies showing at {c.name}</h2>
+          <h2 id="movies" className="mb-3 scroll-mt-32 text-xl font-extrabold">Movies showing at {c.name}</h2>
           <div className="mb-10 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
             {movies.map((m) => <PosterCard key={m.id} movie={m} tag={getTag(m)} formats={getPremiumFormats(m.id)} />)}
           </div>
@@ -59,5 +60,7 @@ export default async function ChainPage({ params }: { params: Promise<{ slug: st
       <OffersSection offers={getOffersForCinemas([...new Set(theatres.map((t) => t.cinemaId))])} className="mb-10" />
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
     </div>
+    <NewAndComingSoon />
+    </>
   );
 }
