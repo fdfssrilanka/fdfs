@@ -255,6 +255,31 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
+    "id": "jp-maya-bonchi",
+    "slug": "maya-bonchi",
+    "title": "මායා බෝංචි | Maya Bonchi",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "Family",
+      "Adventure"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-11-23",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi.webp",
+    "backdropUrl": "/images/backdrops/maya-bonchi.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
+  },
+  {
     "id": "str-love-bite",
     "slug": "love-bite",
     "title": "Love Bite",
@@ -281,30 +306,6 @@
     "posterUrl": "/images/posters/love-bite.webp",
     "backdropUrl": "/images/backdrops/love-bite.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=k1tnE89PaxA"
-  },
-  {
-    "id": "eap-maya-bonchi-sinhala",
-    "slug": "maya-bonchi-sinhala-eap",
-    "title": "Maya Bonchi",
-    "language": "Sinhala",
-    "genres": [
-      "Family",
-      "Drama"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi-sinhala-eap.webp",
-    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
     "id": "eap-kotu-sinhala",

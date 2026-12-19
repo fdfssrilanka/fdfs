@@ -48,6 +48,27 @@
     "successor": "love-bite"
   },
   {
+    "slug": "maya-bonchi-sinhala-eap",
+    "title": "Maya Bonchi",
+    "language": "Sinhala",
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi-sinhala-eap.webp",
+    "lastListed": "2026-12-18",
+    "successor": "maya-bonchi"
+  },
+  {
     "slug": "ebenezer",
     "title": "Ebenezer",
     "language": "English",
@@ -143,7 +164,7 @@
     "director": "Palitha Perera",
     "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
     "lastListed": "2026-12-17",
-    "successor": "maya-bonchi-sinhala-eap"
+    "successor": "maya-bonchi"
   },
   {
     "slug": "mr-bhaarath-tamil",
