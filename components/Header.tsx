@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { BadgePercent, CalendarClock, ChevronDown, CirclePlay, Clapperboard, Heart, Languages, LocateFixed, MapPin, Menu, Popcorn, Search, UserRound, X } from "lucide-react";
+import { BadgePercent, CalendarClock, CirclePlay, Clapperboard, Heart, Languages, Menu, Popcorn, Search, UserRound, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { t } from "@/lib/i18n";
 import { trackEvent } from "@/lib/track";
 import Logo from "./Logo";
+import CityPill from "./CityPill";
 import { useCity } from "./CityProvider";
 import { useFavorites } from "./FavoritesProvider";
 
@@ -136,22 +137,14 @@ function SearchBox({ items, autoFocus = false, onDone }: { items: SearchItem[]; 
 export function CitySelect({ cities, className = "" }: { cities: string[]; className?: string }) {
   const { city, setCity, locate, locating, detected } = useCity();
   return (
-    <div className={`inline-flex items-center gap-1 ${className}`}>
-      <label className="relative inline-flex h-full min-h-11 items-center gap-1.5 rounded-full border border-line bg-surface pl-3 pr-8 text-sm font-semibold">
-        <MapPin aria-hidden className="size-4 text-link" />
-        <span className="sr-only">{t("city.select")}</span>
-        <select value={city} onChange={(e) => { setCity(e.target.value); trackEvent("select_city", { city: e.target.value || "All cities", method: "select" }); }} className="max-w-32 cursor-pointer appearance-none bg-transparent pr-1 text-ink focus:outline-none">
-          <option value="" className="bg-surface">All cities</option>
-          {cities.map((c) => (
-            <option key={c} value={c} className="bg-surface">{c}{detected && c === city ? " (auto)" : ""}</option>
-          ))}
-        </select>
-        <ChevronDown aria-hidden className="pointer-events-none absolute right-2.5 size-4 text-muted" />
-      </label>
-      <button onClick={locate} disabled={locating} aria-label="Use my location" title="Use my location" className="flex size-9 shrink-0 items-center justify-center rounded-full text-link hover:bg-surface disabled:opacity-60">
-        <LocateFixed className={`size-5 ${locating ? "animate-pulse" : ""}`} aria-hidden />
-      </button>
-    </div>
+    <CityPill
+      className={className}
+      value={city}
+      onChange={(v) => { setCity(v); trackEvent("select_city", { city: v || "All cities", method: "select" }); }}
+      options={cities.map((c) => ({ value: c, label: `${c}${detected && c === city ? " (auto)" : ""}` }))}
+      onLocate={locate}
+      locating={locating}
+    />
   );
 }
 

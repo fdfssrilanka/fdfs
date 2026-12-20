@@ -5,6 +5,7 @@ import FaqList from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import NewAndComingSoon from "@/components/NewAndComingSoon";
 import PageIntro from "@/components/PageIntro";
+import Poster from "@/components/Poster";
 import PosterCard from "@/components/PosterCard";
 import TheatreList from "@/components/TheatreList";
 import { getAreas, getArea, getCities, getCity, getMoviesAtTheatre, getMoviesInCity as moviesInCity, getPremiumFormats, newestFirst, getTag, getTheatresByCity, regionLabel, regionSlug } from "@/lib/data";
@@ -77,9 +78,17 @@ function TimeTables({ theatres, where }: { theatres: Theatre[]; where: string })
         {rows.map(({ th, tt }) => (
           <div key={th.id} className="rounded-2xl border border-line bg-surface p-4">
             <h3 className="font-bold"><Link href={`/theatres/${th.slug}`} className="hover:text-accent">{theatreNames(th).short}</Link> <span className="text-sm font-normal text-muted">{tt.date === tt.today ? "today" : shortDate(tt.date!)}</span></h3>
-            <ul className="mt-2 space-y-1.5 text-sm">
+            <ul className="mt-3 space-y-3">
               {tt.films.slice(0, 6).map((f) => (
-                <li key={f.title}><span className="font-semibold">{f.title}</span> <span className="text-muted">{f.times.slice(0, 6).join(" · ")}</span></li>
+                <li key={f.title} className="flex gap-3">
+                  <Link href={`/movies/${f.movie.slug}`} className="w-14 shrink-0 self-start overflow-hidden rounded-md border border-line hover:border-accent">
+                    <Poster src={f.movie.posterUrl} title={f.title} sizes="56px" />
+                  </Link>
+                  <div className="min-w-0 text-sm">
+                    <Link href={`/movies/${f.movie.slug}`} className="font-semibold hover:text-accent">{f.title}</Link>
+                    <p className="mt-0.5 leading-relaxed text-muted">{f.times.slice(0, 6).join(" · ")}</p>
+                  </div>
+                </li>
               ))}
             </ul>
             {tt.films.length > 6 && <p className="mt-2 text-xs"><Link href={`/theatres/${th.slug}`} className="text-link underline underline-offset-2">and {tt.films.length - 6} more films at {theatreNames(th).short}</Link></p>}

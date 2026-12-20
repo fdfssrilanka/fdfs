@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
-import TheatreCard from "@/components/TheatreCard";
+import TheatreList from "@/components/TheatreList";
 import TheatresNearYou from "@/components/TheatresNearYou";
 import { getCinema, getCities, getTheatres, getTheatresByCity } from "@/lib/data";
 import { getChains } from "@/lib/chains";
@@ -23,15 +23,11 @@ export default function TheatresPage() {
         ))}
         or look up <Link href="/cinema-contact-numbers" className="text-link underline underline-offset-2">cinema contact numbers</Link>.
       </p>
-      <TheatresNearYou theatres={getTheatres()} chains={Object.fromEntries(getTheatres().map((x) => [x.cinemaId, getCinema(x.cinemaId)?.name ?? ""]))} cities={getCities().map((c) => c.name)} />
+      <TheatresNearYou nested theatres={getTheatres()} chains={Object.fromEntries(getTheatres().map((x) => [x.cinemaId, getCinema(x.cinemaId)?.name ?? ""]))} cities={getCities().map((c) => c.name)} />
       {getCities().map((c) => (
         <section key={c.slug} className="mb-8">
           <h2 className="mb-3 text-xl font-extrabold"><Link href={`/film-halls/${c.slug}`} className="hover:text-accent">{c.label}</Link></h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {getTheatresByCity(c.name).map((x) => (
-              <TheatreCard key={x.id} theatre={x} chain={getCinema(x.cinemaId)?.name} />
-            ))}
-          </div>
+          <TheatreList theatres={getTheatresByCity(c.name)} detailed />
         </section>
       ))}
     </div>

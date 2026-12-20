@@ -7,6 +7,7 @@ import { regionOf } from "@/lib/geo";
 import { t } from "@/lib/i18n";
 import { trackEvent } from "@/lib/track";
 import DateStrip from "./DateStrip";
+import CityPill from "./CityPill";
 import { BadgeRow } from "./ExperienceBadge";
 import FormatGroup, { byRank } from "./FormatGroup";
 import HeartButton from "./HeartButton";
@@ -26,7 +27,7 @@ export interface OtherListing {
 
 export default function MovieShowtimes({ showtimes, theatres, cities, others, offerCinemaIds = [] }: { showtimes: Showtime[]; theatres: Theatre[]; cities: string[]; others: OtherListing[]; offerCinemaIds?: string[] }) {
   const now = useNow();
-  const { city: globalCity } = useCity();
+  const { city: globalCity, locate, locating } = useCity();
   const { has: isSaved } = useFavorites();
   const [picked, setPicked] = useState<string | null>(null);
   const [cityOverride, setCityOverride] = useState<string | null>(null);
@@ -66,16 +67,14 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
     <div id="showtimes" className="scroll-mt-32">
       <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
         <h2 className="text-base font-extrabold uppercase tracking-wide sm:text-lg">Theatres near</h2>
-        <label className="relative inline-flex items-center gap-1.5 text-sm font-bold text-link">
-          <MapPin className="size-4" aria-hidden />
-          <span className="sr-only">{t("city.select")}</span>
-          <select value={city} onChange={(e) => { setCityOverride(e.target.value); trackEvent("select_city", { city: e.target.value || "All cities", method: "film_page" }); }} className="min-h-11 cursor-pointer rounded-md bg-transparent pr-1 text-link focus:outline-none">
-            <option value="" className="bg-surface text-ink">{t("movie.allCities")}</option>
-            {cities.map((c) => (
-              <option key={c} value={c} className="bg-surface text-ink">{c}</option>
-            ))}
-          </select>
-        </label>
+        <CityPill
+          value={city}
+          onChange={(v) => { setCityOverride(v); trackEvent("select_city", { city: v || "All cities", method: "film_page" }); }}
+          options={cities.map((c) => ({ value: c, label: c }))}
+          allLabel={t("movie.allCities")}
+          onLocate={() => { setCityOverride(null); locate(); }}
+          locating={locating}
+        />
       </div>
       {fellBack && <p className="mb-3 rounded-lg bg-surface px-3 py-2 text-sm text-muted">Not showing in {wanted}. Showing every city where it plays.</p>}
 

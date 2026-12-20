@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import CityFilter from "@/components/CityFilter";
 import FaqList from "@/components/Faq";
 import NewAndComingSoon from "@/components/NewAndComingSoon";
 import PageIntro from "@/components/PageIntro";
 import PosterCard from "@/components/PosterCard";
-import TheatreCard from "@/components/TheatreCard";
-import { getCinema, getMovieById, getMoviesAtTheatre, getShowtimes, getTheatres } from "@/lib/data";
+import { TheatreItem } from "@/components/TheatreList";
+import { getMovieById, getMoviesAtTheatre, getShowtimes, getTheatres, regionLabel } from "@/lib/data";
 import { getExperiencePage, EXPERIENCE_PAGES } from "@/lib/experience-pages";
+import { regionOf } from "@/lib/geo";
 import { joinList, theatreNames } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -54,6 +56,15 @@ export default async function ExperiencePage({ params }: { params: Promise<{ slu
     const movie = getMovieById(id);
     return movie ? [movie] : [];
   });
+  // Which cities each movie plays in (for the city picker): by the format's own showtimes, or by what its cinemas are showing.
+  const regionById = new Map(theatres.map((theatre) => [theatre.id, regionOf(theatre.city)]));
+  const movieRegions = new Map<string, Set<string>>();
+  const addRegion = (movieId: string, theatreId: string) => {
+    const r = regionById.get(theatreId);
+    if (r) movieRegions.set(movieId, (movieRegions.get(movieId) ?? new Set()).add(r));
+  };
+  if (page.showtimeFormat) for (const showtime of showtimes) addRegion(showtime.movieId, showtime.theatreId);
+  else for (const theatre of theatres) for (const movie of getMoviesAtTheatre(theatre.id)) addRegion(movie.id, theatre.id);
   const names = joinList(theatres.map((theatre) => theatreNames(theatre).short));
   const faq = [
     {
@@ -84,22 +95,21 @@ export default async function ExperiencePage({ params }: { params: Promise<{ slu
     <>
     <div className="mx-auto max-w-7xl px-4 pt-8">
       <PageIntro h1={page.h1}>{page.intro}</PageIntro>
-      <h2 className="mb-3 text-xl font-extrabold">Cinemas listing {page.experience}</h2>
-      <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {theatres.map((theatre) => (
-          <TheatreCard key={theatre.id} theatre={theatre} chain={getCinema(theatre.cinemaId)?.name} />
-        ))}
-      </div>
-      {movies.length > 0 && (
-        <>
-          <h2 className="mb-3 text-xl font-extrabold">
-            {page.showtimeFormat ? `${page.experience} movies with published showtimes` : `Current movies at cinemas listing ${page.experience}`}
-          </h2>
-          <div className="mb-10 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {movies.map((movie) => <PosterCard key={movie.id} movie={movie} formats={page.showtimeFormat ? [page.showtimeFormat] : undefined} />)}
-          </div>
-        </>
-      )}
+      <CityFilter
+        labels={Object.fromEntries(theatres.map((x) => [regionOf(x.city), regionLabel(regionOf(x.city))]))}
+        cinemaHeading={`Cinemas listing ${page.experience}`}
+        movieHeading={page.showtimeFormat ? `${page.experience} movies with published showtimes` : `Current movies at cinemas listing ${page.experience}`}
+        cinemas={theatres.map((theatre) => ({
+          id: theatre.id,
+          regions: [regionOf(theatre.city)],
+          node: <TheatreItem theatre={theatre} detailed />,
+        }))}
+        movies={movies.map((movie) => ({
+          id: movie.id,
+          regions: [...(movieRegions.get(movie.id) ?? [])],
+          node: <PosterCard movie={movie} formats={page.showtimeFormat ? [page.showtimeFormat] : undefined} />,
+        }))}
+      />
       <div className="max-w-3xl"><FaqList faq={faq} /></div>
     </div>
     <NewAndComingSoon />
