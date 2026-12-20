@@ -134,7 +134,7 @@ function SearchBox({ items, autoFocus = false, onDone }: { items: SearchItem[]; 
   );
 }
 
-export function CitySelect({ cities, className = "" }: { cities: string[]; className?: string }) {
+export function CitySelect({ cities, className = "", showLocate = true }: { cities: string[]; className?: string; showLocate?: boolean }) {
   const { city, setCity, locate, locating, detected } = useCity();
   return (
     <CityPill
@@ -144,6 +144,7 @@ export function CitySelect({ cities, className = "" }: { cities: string[]; class
       options={cities.map((c) => ({ value: c, label: `${c}${detected && c === city ? " (auto)" : ""}` }))}
       onLocate={locate}
       locating={locating}
+      showLocate={showLocate}
     />
   );
 }

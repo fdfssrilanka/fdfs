@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import DataUpdated from "@/components/DataUpdated";
+import DayShowtimes, { type DayCity, type DayFilm } from "@/components/DayShowtimes";
 import FaqList from "@/components/Faq";
 import PageIntro from "@/components/PageIntro";
-import TrackedLink from "@/components/TrackedLink";
-import { getCinema, getMovieById, getShowtimes, getTheatreById } from "@/lib/data";
+import { getCinema, getMovieById, getShowtimes, getTheatreById, regionLabel } from "@/lib/data";
 import { regionOf } from "@/lib/geo";
-import { addDays, formatTime, shortDate, todayInColombo } from "@/lib/format";
+import { addDays, shortDate, todayInColombo } from "@/lib/format";
 import { joinList } from "@/lib/seo";
 import type { Showtime } from "@/lib/types";
 
@@ -67,6 +67,28 @@ export default async function ShowtimesDayPage({ params }: { params: Promise<{ d
       ]
     : [];
 
+  // Plain data for the client component: city > theatre > film > format > sessions.
+  const cards: DayCity[] = d.cities.map(([region, theatres]) => ({
+    region,
+    label: regionLabel(region),
+    theatres: [...theatres]
+      .sort((a, b) => b[1].length - a[1].length)
+      .flatMap(([theatreId, sessions]) => {
+        const th = getTheatreById(theatreId);
+        if (!th) return [];
+        const films = new Map<string, DayFilm>();
+        for (const s of sessions) {
+          const m = getMovieById(s.movieId);
+          if (!m) continue;
+          const film = films.get(m.id) ?? { id: m.id, slug: m.slug, title: m.title, posterUrl: m.posterUrl, language: String(m.language ?? ""), certificate: m.certificate, formats: [] };
+          const group = film.formats.find((g) => g.format === s.format) ?? film.formats[film.formats.push({ format: s.format, showtimes: [] }) - 1];
+          group.showtimes.push(s);
+          films.set(m.id, film);
+        }
+        return [{ id: th.id, slug: th.slug, name: th.name, address: th.address, chain: getCinema(th.cinemaId)?.name ?? "", films: [...films.values()] }];
+      }),
+  }));
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">
       <PageIntro h1={`Movie show times ${word} in Sri Lanka`}>
@@ -82,42 +104,7 @@ export default async function ShowtimesDayPage({ params }: { params: Promise<{ d
       </p>
       {d.sessions.length > 0 && <DataUpdated className="-mt-5 mb-8 text-xs text-muted" />}
 
-      {d.cities.map(([city, theatres]) => (
-        <section key={city} className="mb-10" aria-labelledby={`city-${city}`}>
-          <h2 id={`city-${city}`} className="mb-4 text-xl font-extrabold">Cinemas in {city}: show times {word}</h2>
-          <div className="grid gap-4 lg:grid-cols-2">
-            {[...theatres].sort((a, b) => b[1].length - a[1].length).map(([theatreId, sessions]) => {
-              const th = getTheatreById(theatreId)!;
-              const films = new Map<string, Showtime[]>();
-              for (const s of sessions) films.set(`${s.movieId}|${s.format}`, [...(films.get(`${s.movieId}|${s.format}`) ?? []), s]);
-              return (
-                <article key={theatreId} className="rounded-2xl border border-line bg-surface p-4">
-                  <h3 className="text-base font-extrabold"><Link href={`/theatres/${th.slug}`} className="hover:text-accent">{th.name}</Link></h3>
-                  <ul className="mt-3 space-y-3 text-sm">
-                    {[...films].map(([key, list]) => {
-                      const m = getMovieById(key.split("|")[0]);
-                      if (!m) return null;
-                      return (
-                        <li key={key}>
-                          <p><Link href={`/movies/${m.slug}`} className="font-bold hover:text-accent">{m.title}</Link> <span className="text-xs text-muted">{[m.language, list[0].format !== "2D" ? list[0].format : ""].filter(Boolean).join(" · ")}</span></p>
-                          <p className="mt-1.5 flex flex-wrap gap-2">
-                            {list.sort((a, b) => a.time.localeCompare(b.time)).map((s) => (
-                              <TrackedLink key={s.time + s.bookingUrl} href={s.bookingUrl} track={{ kind: "showtime", movieId: s.movieId, theatreId: s.theatreId, cinemaId: th.cinemaId, format: s.format, date: s.date, time: s.time }} className="inline-flex min-h-9 items-center rounded-lg border border-line px-3 text-xs font-bold hover:border-accent">
-                                {formatTime(s.time)}
-                              </TrackedLink>
-                            ))}
-                          </p>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                  <p className="mt-3 text-xs text-muted">Booking on {getCinema(th.cinemaId)?.name ?? "the cinema's site"}</p>
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      ))}
+      <DayShowtimes cities={cards} word={word} />
 
       {faq.length > 0 && <div className="mt-10 max-w-3xl"><FaqList faq={faq} /></div>}
     </div>

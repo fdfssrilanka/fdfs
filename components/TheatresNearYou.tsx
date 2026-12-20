@@ -1,12 +1,12 @@
 "use client";
 import Link from "next/link";
-import { LocateFixed } from "lucide-react";
 import type { Theatre } from "@/lib/types";
 import { distanceToCity, regionOf } from "@/lib/geo";
 import { t } from "@/lib/i18n";
 import { useCity } from "./CityProvider";
 import { useFavorites } from "./FavoritesProvider";
 import { CitySelect } from "./Header";
+import LocateLink from "./LocateLink";
 import TheatreCard from "./TheatreCard";
 
 /** `nested` when the page already has its own centred, padded container (as on /theatres), so the row lines up with the rest of the page. */
@@ -24,12 +24,10 @@ export default function TheatresNearYou({ theatres, chains, cities, nested = fal
 
   const controls = (
     <>
-      <div className="mb-5 mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <CitySelect cities={cities} className="h-9" />
-        <button onClick={locate} disabled={locating} className="inline-flex min-h-9 items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-link hover:underline disabled:opacity-60">
-          <LocateFixed className="size-4" aria-hidden /> {locating ? "Locating…" : "Use my location"}
-        </button>
-        <Link href={city ? `/film-halls/${city.toLowerCase().replace(/[^a-z0-9]+/g, "-")}` : "/theatres"} className="text-xs font-bold uppercase tracking-wide text-link hover:underline">
+      <div className="mb-5 mt-3 flex flex-wrap items-center gap-x-5 gap-y-1">
+        <CitySelect cities={cities} className="h-9" showLocate={false} />
+        <LocateLink onClick={locate} locating={locating} />
+        <Link href={city ? `/film-halls/${city.toLowerCase().replace(/[^a-z0-9]+/g, "-")}` : "/theatres"} className="inline-flex min-h-11 items-center text-xs font-bold uppercase tracking-wide text-link hover:underline">
           See more theatres
         </Link>
       </div>
