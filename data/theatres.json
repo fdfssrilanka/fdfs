@@ -26,7 +26,7 @@
       "6 Screens",
       "AC"
     ],
-    "priceFrom": 1300,
+    "priceFrom": 1200,
     "priceTo": 3300,
     "priceAsOf": "2026-12-21"
   },
@@ -112,7 +112,7 @@
       "AC"
     ],
     "priceFrom": 600,
-    "priceTo": 600,
+    "priceTo": 650,
     "priceAsOf": "2026-12-21"
   },
   {
@@ -875,7 +875,7 @@
     ],
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "priceFrom": 300,
-    "priceTo": 500,
+    "priceTo": 300,
     "priceAsOf": "2026-12-21"
   },
   {
@@ -2085,7 +2085,7 @@
       "AC"
     ],
     "priceFrom": 500,
-    "priceTo": 800,
+    "priceTo": 500,
     "priceAsOf": "2026-12-21",
     "confirmed": true
   },
