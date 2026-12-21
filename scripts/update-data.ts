@@ -160,7 +160,7 @@ async function main() {
 
   const allTheatres = deriveSpecs(lite.applyLite([...theatres, ...n.theatres]));
   const b = bms.applyBms(allTheatres, showtimes, movies);
-  console.log(`BookMyShow snapshot: ${b.added} showtimes at ${b.theatresWith} theatres (${b.skippedHasOwnTimes} already have their own times); no page for: ${b.unmatchedMovies.join(", ")}`);
+  console.log(`BookMyShow snapshot: ${b.added} showtimes at ${b.theatresWith} theatres (${b.skippedHasOwnTimes} already have their own times, ${b.extended} sessions added after their last date); no page for: ${b.unmatchedMovies.join(", ")}`);
   // Films only BookMyShow lists arrive with a poster URL on BookMyShow; keep a resized WebP copy like every other poster.
   for (const m of movies) if (/^https?:/.test(m.posterUrl)) m.posterUrl = await localImage(m.posterUrl, "posters", m.slug);
 

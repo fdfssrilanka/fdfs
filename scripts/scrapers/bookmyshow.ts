@@ -27,6 +27,9 @@ const VENUE_TO_THEATRE: Record<string, string> = {
   RCNM: "nfc-roo-katunayake", CKCK: "nfc-c-k-kirindiwela", SKCM: "nfc-s-k-matara", TCCK: "nfc-tarzan-kegalle",
 };
 
+/** BookMyShow lists Scope's premium screens as their own venues; on fdfs.lk they are formats of one theatre, named as Scope's own site names them. */
+const VENUE_FORMAT: Record<string, string> = { SCGS: "Gold Class", SCDA: "Dolby Atmos", SCDL: "Dolby Atmos", SCIM: "IMAX" };
+
 /** Venues we did not have: name shown on fdfs.lk and the district they sit in. */
 const NEW: Record<string, { name: string; city: string; town: string }> = {
   IMDK: { name: "Imperial 3D Cinema", city: "Kurunegala", town: "Kurunegala" },
@@ -93,7 +96,7 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").repla
 /** How many days past its date a snapshot is still imported. */
 const MAX_SNAPSHOT_AGE_DAYS = 2;
 
-export interface BmsResult { added: number; theatresWith: number; skippedHasOwnTimes: number; unmatchedMovies: string[] }
+export interface BmsResult { added: number; theatresWith: number; skippedHasOwnTimes: number; /** Sessions added on dates after a theatre's own site stops (included in `added`). */ extended: number; unmatchedMovies: string[] }
 
 /** Adds BookMyShow showtimes (with prices) for theatres that have none yet, creating the few theatres we were missing. Mutates both arrays. */
 export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: Movie[], file = new URL("../../data/raw/bookmyshow.txt", import.meta.url)): BmsResult {
@@ -101,7 +104,7 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
   const text = readFileSync(file, "utf8").split("\n");
   const snapshotDate = text[0]?.match(/^SNAPSHOT (\d{4}-\d{2}-\d{2})/)?.[1];
   const today = colomboDateTime().date;
-  const emptyResult: BmsResult = { added: 0, theatresWith: 0, skippedHasOwnTimes: 0, unmatchedMovies: [] };
+  const emptyResult: BmsResult = { added: 0, theatresWith: 0, skippedHasOwnTimes: 0, extended: 0, unmatchedMovies: [] };
   const section = (name: string) => {
     const i = text.indexOf(name);
     const out: string[] = [];
@@ -147,7 +150,16 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
     else movieList.push(full);
   }
 
-  const hasOwn = new Set(showtimes.map((s) => s.theatreId));
+  // Theatres whose own site supplies times, and the last date each one covers.
+  const ownLast = new Map<string, string>();
+  for (const s of showtimes) if (s.date > (ownLast.get(s.theatreId) ?? "")) ownLast.set(s.theatreId, s.date);
+  const hasOwn = new Set(ownLast.keys());
+  // The snapshot spans about ten days, so a day number below the snapshot's own day belongs to the next month.
+  const [snapYear, snapMonth, snapDay] = (snapshotDate ?? "1970-01-01").split("-").map(Number);
+  const dateOf = (d: string) => {
+    const month = Number(d) < snapDay ? snapMonth + 1 : snapMonth;
+    return `${month > 12 ? snapYear + 1 : snapYear}-${String(month > 12 ? 1 : month).padStart(2, "0")}-${d.padStart(2, "0")}`;
+  };
   const result: BmsResult = { ...emptyResult };
   const touched = new Set<string>();
   const unmatched = new Set<string>();
@@ -180,11 +192,15 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
     const movieId = resolved.get(movie.slug);
     if (!movieId) { unmatched.add(movie.slug); continue; }
     if (!th) continue;
-    if (hasOwn.has(th.id)) { skipped.add(th.id); continue; }
-    const format = /3D$/.test(groups.get(gi) ?? "") ? "3D" : "2D";
+    // A theatre with its own site keeps those times; BookMyShow only adds the dates after the last one (the own site often publishes fewer days).
+    const own = hasOwn.has(th.id);
+    if (own) skipped.add(th.id);
+    const ownUntil = own ? ownLast.get(th.id)! : "";
+    const format = VENUE_FORMAT[venue.code] ?? (/3D$/.test(groups.get(gi) ?? "") ? "3D" : "2D");
     for (const d of days.split(",")) {
       if (d === "25" && snapshotDate === "2026-10-21") continue; // no tab for the 25th on the site; the page just repeats today
-      const date = `${snapshotDate!.slice(0, 7)}-${d.padStart(2, "0")}`;
+      const date = dateOf(d);
+      if (own && date <= ownUntil) continue;
       for (const t of times.split(",")) {
         const [hhmm, price] = t.split(":");
         const lowest = price ? Number(price.split("-")[0]) : undefined;
@@ -194,9 +210,10 @@ export function applyBms(theatres: Theatre[], showtimes: Showtime[], movieList: 
           ...(lowest ? { price: lowest } : {}),
         });
         result.added++;
+        if (own) result.extended++;
       }
     }
-    touched.add(th.id);
+    if (!own) touched.add(th.id);
   }
   for (const [id, r] of prices) {
     const t = byId.get(id);
