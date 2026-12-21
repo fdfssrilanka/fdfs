@@ -1,5 +1,24 @@
 [
   {
+    "slug": "swapna-sundari-sinhala",
+    "title": "Swapna Sundari",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-10-30",
+    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
+    "cast": [
+      "Niranjani Shanmugaraja",
+      "Kajanan Kailainathan"
+    ],
+    "director": "Mathavan Maheswaran",
+    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp",
+    "lastListed": "2026-12-21"
+  },
+  {
     "slug": "love-bite-tamil",
     "title": "Love Bite",
     "language": "Tamil",
@@ -267,8 +286,7 @@
     ],
     "director": "Mathavan Maheswaran",
     "posterUrl": "/images/posters/swapna-sundari-sinhala-eap.webp",
-    "lastListed": "2026-12-17",
-    "successor": "swapna-sundari-sinhala"
+    "lastListed": "2026-12-17"
   },
   {
     "slug": "the-further-mis-adventures-of-cliff-booth",

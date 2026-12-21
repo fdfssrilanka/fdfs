@@ -527,29 +527,6 @@
     "posterUrl": "/images/posters/makkal-kaavalan-tamil.webp"
   },
   {
-    "slug": "swapna-sundari-sinhala",
-    "title": "Swapna Sundari",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": null,
-    "releaseDate": "2026-10-30",
-    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
-    "cast": [
-      "Niranjani Shanmugaraja",
-      "Kajanan Kailainathan"
-    ],
-    "director": "Mathavan Maheswaran",
-    "id": "bms-swapna-sundari-sinhala",
-    "status": "now_showing",
-    "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp"
-  },
-  {
     "slug": "zero-ad-the-birth-of-christ",
     "title": "Zero A.D: The Birth Of Christ",
     "language": "English",
