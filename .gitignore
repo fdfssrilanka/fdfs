@@ -49,9 +49,5 @@ next-env.d.ts
 keepalive.log
 dev-server.log
 
-# local sample booking demo (never committed or published)
-/app/demo-booking/
-/components/demo/
-
 # local secrets for wrangler/opennext
 .dev.vars
