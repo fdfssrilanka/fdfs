@@ -1,5 +1,30 @@
 [
   {
+    "slug": "love-bite",
+    "title": "Love Bite",
+    "language": "Tamil",
+    "genres": [
+      "Zombie Horror",
+      "Comedy",
+      "Horror",
+      "Mystery"
+    ],
+    "runtimeMin": 143,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "synopsis": "Love Bite is a Tamil horror-comedy film starring Santhanam and Aparna Das in the lead roles. Set against the backdrop of a zombie outbreak, the story follows Kathir and Amirtha as they struggle to survive and protect the villagers of Kadiyur from an unexpected undead threat. Blending thrilling horror moments with hilarious comedy, the film promises an entertaining cinematic experience. Cast: Santhanam, Aparna Das, Anandraj, Motta Rajendran, VTV Ganesh, Redin Kingsley, Adithya Kathir, Bjorn Surrao, Nirosha and others. Written & Directed by: Selvin Raj Xavier Music Director: Foxn Cinematography: S. Yuva Editor: Pradeep E. Ragav Produced by: Kalpathi S. Aghoram, Kalpathi S. Ganesh & Kalpathi S. Suresh Production Banner: AGS Entertainment Genre: Horror, Comedy Language: Tamil Release Date: 18 December 2026 Runtime: 2 Hours 23 Minutes",
+    "cast": [
+      "Motta Rajendran",
+      "Aparna Das",
+      "Santhanam",
+      "Bjorn Surrao"
+    ],
+    "director": "Selvin Raj Xavier",
+    "posterUrl": "/images/posters/love-bite.webp",
+    "lastListed": "2026-12-21",
+    "successor": "love-bite-tamil-eap"
+  },
+  {
     "slug": "swapna-sundari-sinhala",
     "title": "Swapna Sundari",
     "language": "Sinhala",
@@ -39,32 +64,7 @@
     "director": "Selvin Raj Xavier",
     "posterUrl": "/images/posters/love-bite-tamil.webp",
     "lastListed": "2026-12-18",
-    "successor": "love-bite"
-  },
-  {
-    "slug": "love-bite-tamil-eap",
-    "title": "Love Bite",
-    "language": "Tamil",
-    "genres": [
-      "Zombie Horror",
-      "Comedy",
-      "Horror",
-      "Mystery"
-    ],
-    "runtimeMin": 143,
-    "certificate": "",
-    "releaseDate": "2026-12-18",
-    "synopsis": "Everyday people get swept into bizarre supernatural chaos as eerie events and undead threats escalate, blending humor and horror in a wild fight for survival.",
-    "cast": [
-      "Motta Rajendran",
-      "Aparna Das",
-      "Santhanam",
-      "Bjorn Surrao"
-    ],
-    "director": "Selvin Raj Xavier",
-    "posterUrl": "/images/posters/love-bite-tamil-eap.webp",
-    "lastListed": "2026-12-18",
-    "successor": "love-bite"
+    "successor": "love-bite-tamil-eap"
   },
   {
     "slug": "maya-bonchi-sinhala-eap",
