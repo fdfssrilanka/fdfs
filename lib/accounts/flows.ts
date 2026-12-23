@@ -1,6 +1,7 @@
 import { endSession, fakeVerify, getMember, hashPassword, startSession, verifyPassword } from "./auth";
 import { accountsEnabled } from "./config";
 import { query } from "./db";
+import { safeNext } from "./next";
 
 /** What the forms get back. On success the page does a full navigation to `next`, so the whole site picks up the new session. */
 export interface FormState {
@@ -13,9 +14,6 @@ const MAX_SIGNUPS_PER_HOUR = 200;
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 type Input = Record<string, unknown>;
 const field = (b: Input, key: string, max: number) => (typeof b[key] === "string" ? (b[key] as string).trim().slice(0, max) : "");
-
-/** Only ever go back to a page on this site. */
-const safeNext = (v: unknown) => (typeof v === "string" && /^\/(?![/\\])[^\s]*$/.test(v) && !v.startsWith("/account/sign") ? v : "/saved");
 
 const unavailable: FormState = { error: "Accounts are unavailable right now. Please try again in a few minutes." };
 
@@ -37,7 +35,7 @@ export async function signUp(b: Input): Promise<FormState> {
       [email, name, await hashPassword(password)],
     );
     if (!rows[0]) return { error: "There is already an account with that email. Sign in instead." };
-    await startSession(rows[0].id);
+    await startSession({ id: rows[0].id, email, name });
   } catch {
     return unavailable;
   }
@@ -55,14 +53,14 @@ export async function signIn(b: Input): Promise<FormState> {
     const [{ n }] = await query<{ n: number }>("SELECT count(*)::int AS n FROM member_login_attempts WHERE email = $1 AND NOT ok AND ts > now() - interval '15 minutes'", [email]);
     if (n >= 5) return { error: "Too many failed attempts. Try again in 15 minutes." };
 
-    const m = (await query<{ id: number; password_hash: string }>("SELECT id, password_hash FROM members WHERE email = $1", [email]))[0];
+    const m = (await query<{ id: number; name: string; password_hash: string }>("SELECT id, name, password_hash FROM members WHERE email = $1", [email]))[0];
     const ok = m ? await verifyPassword(password, m.password_hash) : (await fakeVerify(password), false);
     await query("INSERT INTO member_login_attempts (email, ok) VALUES ($1, $2)", [email, ok]);
     await query("DELETE FROM member_login_attempts WHERE ts < now() - interval '1 day'");
     if (!ok || !m) return { error: "Wrong email or password." };
 
     await query("UPDATE members SET last_login_at = now() WHERE id = $1", [m.id]);
-    await startSession(m.id);
+    await startSession({ id: m.id, email, name: m.name });
   } catch {
     return unavailable;
   }

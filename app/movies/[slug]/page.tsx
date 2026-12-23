@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
+import BuyTicketsBar from "@/components/BuyTicketsBar";
 import MovieShowtimes, { type OtherListing } from "@/components/MovieShowtimes";
 import AdSquare from "@/components/AdSquare";
 import CastCircles from "@/components/CastCircles";
@@ -10,7 +11,7 @@ import HeartButton from "@/components/HeartButton";
 import ShareButton from "@/components/ShareButton";
 import TrackView from "@/components/TrackView";
 import TrailerCard from "@/components/TrailerCard";
-import { Play, Ticket } from "lucide-react";
+import { Play } from "lucide-react";
 import Poster from "@/components/Poster";
 import TrailerButton from "@/components/TrailerButton";
 import FilmRatingRow from "@/components/FilmRatingRow";
@@ -168,6 +169,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@graph": graph }} />
       <TrackView kind="movie" id={movie.id} title={movie.title} detail={String(movie.language)} />
+      {(showtimes.length > 0 || others.length > 0) && <BuyTicketsBar title={movie.title} />}
       <section className="relative isolate overflow-hidden border-b border-line">
         <Image src={movie.backdropUrl || movie.posterUrl} alt="" fill priority sizes="100vw" className={`-z-10 object-cover ${movie.backdropUrl ? "object-right lg:object-center" : "scale-110 opacity-40 blur-2xl"}`} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-bg via-bg/85 to-bg/10 max-sm:to-bg/60" />
@@ -187,11 +189,6 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             </p>
             {formats.length > 0 && <div className="mt-3"><BadgeRow names={formats} size="sm" /></div>}
           </div>
-          {(showtimes.length > 0 || others.length > 0) && (
-            <a href="#showtimes" className="col-span-2 flex min-h-12 items-center justify-center gap-2 rounded-lg border border-link2 text-base font-bold text-ink no-underline hover:bg-link2/10 sm:hidden">
-              <Ticket className="size-5 text-accent" aria-hidden /> Buy Tickets
-            </a>
-          )}
           {/* Three small buttons that stay on one row on a phone. */}
           <div className="col-span-2 grid grid-flow-col auto-cols-fr gap-2 sm:col-span-1 sm:flex sm:flex-wrap sm:self-start sm:gap-3">
             <TrailerButton url={movie.trailerUrl} title={movie.title} />

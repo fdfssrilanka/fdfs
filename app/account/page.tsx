@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { getMember } from "@/lib/accounts/auth";
-import { accountsEnabled } from "@/lib/accounts/config";
+import { accountsEnabled, bookUrl } from "@/lib/accounts/config";
 import { getSaved } from "@/lib/accounts/saved";
 import { DeleteAccount, SignOutButton } from "./AccountActions";
 
@@ -27,6 +27,13 @@ export default async function AccountPage() {
         </p>
         <Link href="/saved" className="mt-3 inline-flex min-h-11 items-center bg-accent px-5 text-sm font-extrabold text-accent-ink">See what I saved</Link>
       </section>
+      {bookUrl() && (
+        <section className="border border-line p-4">
+          <h2 className="text-lg font-extrabold">Your tickets</h2>
+          <p className="mt-1 text-sm text-muted">The bookings you made while signed in, with their tickets. Same login, no need to sign in again.</p>
+          <a href={`${bookUrl()}/account/tickets`} className="mt-3 inline-flex min-h-11 items-center bg-accent px-5 text-sm font-extrabold text-accent-ink">See my tickets</a>
+        </section>
+      )}
       <div className="flex flex-wrap gap-3">
         <SignOutButton />
       </div>

@@ -1,6 +1,6 @@
 import { createHmac, randomBytes, scrypt, timingSafeEqual, type ScryptOptions } from "node:crypto";
 import { cookies } from "next/headers";
-import { HINT_COOKIE, SESSION_COOKIE, SESSION_DAYS } from "./config";
+import { cookieDomain, HINT_COOKIE, SESSION_COOKIE, SESSION_DAYS } from "./config";
 import { query } from "./db";
 
 export interface Member {
@@ -51,17 +51,23 @@ const sign = (payload: string) => createHmac("sha256", secret()).update(`member:
 
 const cookieBase = { secure: process.env.NODE_ENV === "production", sameSite: "lax", path: "/", maxAge: SESSION_DAYS * 86400 } as const;
 
-export async function startSession(memberId: number) {
-  const payload = Buffer.from(JSON.stringify({ m: memberId, e: Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400 })).toString("base64url");
+/**
+ * The booking platform reads this same cookie to know who is booking, without its own copy of the members table,
+ * so the signed payload also carries the member's name and email (`n`, `em`). `m` and `e` are unchanged.
+ */
+export async function startSession(member: Member) {
+  const payload = Buffer.from(JSON.stringify({ m: member.id, e: Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400, em: member.email, n: member.name })).toString("base64url");
   const jar = await cookies();
-  jar.set(SESSION_COOKIE, `${payload}.${sign(payload)}`, { ...cookieBase, httpOnly: true });
-  jar.set(HINT_COOKIE, "1", { ...cookieBase, httpOnly: false });
+  const domain = cookieDomain();
+  jar.set(SESSION_COOKIE, `${payload}.${sign(payload)}`, { ...cookieBase, httpOnly: true, domain });
+  jar.set(HINT_COOKIE, "1", { ...cookieBase, httpOnly: false, domain });
 }
 
+/** Expires both cookies with the same Domain they were set with (a browser only removes a cookie when the attributes match). */
 export async function endSession() {
   const jar = await cookies();
-  jar.delete(SESSION_COOKIE);
-  jar.delete(HINT_COOKIE);
+  const domain = cookieDomain();
+  for (const name of [SESSION_COOKIE, HINT_COOKIE]) jar.set(name, "", { ...cookieBase, maxAge: 0, domain });
 }
 
 /** The signed-in member, or null. The row is read on every call, so deleting an account ends its sessions at once. */

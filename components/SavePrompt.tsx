@@ -11,7 +11,7 @@ export default function SavePrompt() {
   if (!prompt) return null;
   const next = encodeURIComponent(pathname || "/saved");
   return (
-    <div role="status" className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-md items-start gap-3 border border-line bg-surface-2 p-4 shadow-2xl">
+    <div role="status" className={`fixed inset-x-3 ${pathname?.startsWith("/movies/") ? "bottom-20 sm:bottom-3" : "bottom-3"} z-40 mx-auto flex max-w-md items-start gap-3 border border-line bg-surface-2 p-4 shadow-2xl`}>
       <Heart className="mt-0.5 size-5 shrink-0 fill-current text-accent" aria-hidden />
       <div className="min-w-0 flex-1 text-sm">
         <p className="font-extrabold">Saved on this device</p>

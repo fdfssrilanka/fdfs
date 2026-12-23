@@ -14,3 +14,13 @@ export const HINT_COOKIE = "fdfs_m";
 export const SESSION_DAYS = 30;
 
 export const MAX_SAVED_PER_KIND = 300;
+
+/**
+ * One login for fdfs.lk and the booking platform (fdfs-book, book.fdfs.lk).
+ * COOKIE_DOMAIN (".fdfs.lk" in production) makes the browser send the sign-in cookie to book.fdfs.lk too; the booking platform
+ * checks the same signature with the same secret (its MEMBER_AUTH_SECRET = this AUTH_SECRET). Unset: this host only.
+ * (On localhost, cookies are shared between ports anyway, so nothing is needed in development.)
+ */
+export const cookieDomain = () => process.env.COOKIE_DOMAIN?.trim() || undefined;
+/** Where the booking platform lives, e.g. https://book.fdfs.lk. Unset: no "My tickets" link and no sign-in hand-back. */
+export const bookUrl = () => (process.env.BOOK_URL ?? "").trim().replace(/\/+$/, "");
