@@ -45,6 +45,22 @@ export function formatRuntime(min: number | null) {
   return `${Math.floor(min / 60)}h ${String(min % 60).padStart(2, "0")}m`;
 }
 
+/** "2 hr 31 min": the runtime spelled out, for the film header. */
+export function formatRuntimeLong(min: number | null) {
+  if (!min) return "";
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return [h ? `${h} hr` : "", m || !h ? `${m} min` : ""].filter(Boolean).join(" ");
+}
+
+/** "Tamil · 3D" from a cinema's film address like /movies/avengers-doomsday-tamil-3d; "" when it names neither. */
+export function editionLabel(url: string) {
+  const parts = (url.split(/[?#]/)[0].split("/").filter(Boolean).pop() ?? "").toLowerCase().split("-");
+  const lang = parts.find((p) => ["sinhala", "tamil", "hindi", "english", "telugu", "malayalam"].includes(p));
+  const fmt = parts.find((p) => /^[23]d$/.test(p));
+  return [lang ? lang[0].toUpperCase() + lang.slice(1) : "", fmt ? fmt.toUpperCase() : ""].filter(Boolean).join(" · ");
+}
+
 export function formatReleaseDate(date: string) {
   if (!date) return "";
   return new Date(`${date}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });

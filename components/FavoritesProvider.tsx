@@ -1,11 +1,16 @@
 "use client";
+import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { HINT_COOKIE } from "@/lib/accounts/config";
+import { trackEvent } from "@/lib/track";
 
 export type SavedKind = "theatre" | "movie";
 const KEYS: Record<SavedKind, string> = { theatre: "fdfs-saved-theatres", movie: "fdfs-saved-movies" };
 /** Set by the sign-in and sign-up forms: on the next page load, add this browser's saved items to the account once. */
 export const MERGE_FLAG = "fdfs-merge-saved";
+/** A movie the visitor tried to save before they had an account: kept here while they register, then saved on the way back. */
+const PENDING_SAVE = "fdfs-pending-save";
+const PENDING_MS = 60 * 60 * 1000;
 const PROMPT_SEEN = "fdfs-save-prompt"; // sessionStorage: ask at most once per visit
 const PROMPT_SNOOZE = "fdfs-save-prompt-until"; // localStorage: "Not now" stays quiet for two weeks
 const SNOOZE_MS = 14 * 24 * 60 * 60 * 1000;
@@ -15,7 +20,8 @@ type Lists = Record<SavedKind, string[]>;
 interface Ctx {
   ids: (kind: SavedKind) => string[];
   has: (kind: SavedKind, id: string) => boolean;
-  toggle: (kind: SavedKind, id: string) => void;
+  /** Returns false when nothing was saved because the visitor was sent to register first. */
+  toggle: (kind: SavedKind, id: string) => boolean;
   total: number;
   /** Visitor accounts are switched on for this site. */
   accounts: boolean;
@@ -26,7 +32,7 @@ interface Ctx {
   dismissPrompt: (snooze: boolean) => void;
 }
 
-const Context = createContext<Ctx>({ ids: () => [], has: () => false, toggle: () => {}, total: 0, accounts: false, member: null, prompt: false, dismissPrompt: () => {} });
+const Context = createContext<Ctx>({ ids: () => [], has: () => false, toggle: () => true, total: 0, accounts: false, member: null, prompt: false, dismissPrompt: () => {} });
 export const useFavorites = () => useContext(Context);
 
 const read = (key: string): string[] => {
@@ -84,6 +90,19 @@ function syncAccount(local: Lists): Promise<Synced | null> {
   return inflight;
 }
 
+/** The movie waiting for an account, if the visitor registered within the last hour. Read once. */
+function takePending(): { kind: SavedKind; id: string } | null {
+  try {
+    const raw = localStorage.getItem(PENDING_SAVE);
+    localStorage.removeItem(PENDING_SAVE);
+    const p = raw ? (JSON.parse(raw) as { kind?: string; id?: string; at?: number }) : null;
+    if (!p || (p.kind !== "movie" && p.kind !== "theatre") || typeof p.id !== "string" || Date.now() - (p.at ?? 0) > PENDING_MS) return null;
+    return { kind: p.kind, id: p.id };
+  } catch {
+    return null;
+  }
+}
+
 /** On sign-out the saved lists belong to the account, not to this browser, so a shared computer doesn't keep them. */
 export function forgetLocalSaved() {
   try {
@@ -98,6 +117,7 @@ export function forgetLocalSaved() {
  * with this browser holding a copy so the hearts show instantly.
  */
 export default function FavoritesProvider({ accounts = false, children }: { accounts?: boolean; children: React.ReactNode }) {
+  const router = useRouter();
   const [saved, setSaved] = useState<Lists>({ theatre: [], movie: [] });
   const [member, setMember] = useState<{ name: string } | null>(null);
   const [prompt, setPrompt] = useState(false);
@@ -132,7 +152,14 @@ export default function FavoritesProvider({ accounts = false, children }: { acco
         if (stale || !r) return;
         memberRef.current = true;
         setMember({ name: r.name });
-        adopt({ movie: r.movie, theatre: r.theatre });
+        let lists: Lists = { movie: r.movie, theatre: r.theatre };
+        // They came here from "Save movie" before having an account: save it now.
+        const p = takePending();
+        if (p && !lists[p.kind].includes(p.id)) {
+          lists = { ...lists, [p.kind]: [...lists[p.kind], p.id] };
+          fetch("/api/saved", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind: p.kind, id: p.id, on: true }) }).catch(() => {});
+        }
+        adopt(lists);
       });
     }
     return () => {
@@ -164,6 +191,15 @@ export default function FavoritesProvider({ accounts = false, children }: { acco
     (kind: SavedKind, id: string) => {
       const list = savedRef.current[kind];
       const on = !list.includes(id);
+      // Saving a movie takes an account (once accounts are switched on): guests go to register with their email, and the movie is saved when they come back.
+      if (on && kind === "movie" && accounts && !memberRef.current && !hasHint()) {
+        try {
+          localStorage.setItem(PENDING_SAVE, JSON.stringify({ kind, id, at: Date.now() }));
+        } catch {}
+        trackEvent("save_needs_account", { movie_id: id, page_path: location.pathname });
+        router.push(`/account/sign-up?why=save&next=${encodeURIComponent(location.pathname + location.search)}`);
+        return false;
+      }
       const next = on ? [...list, id] : list.filter((x) => x !== id);
       savedRef.current = { ...savedRef.current, [kind]: next };
       setSaved(savedRef.current);
@@ -173,8 +209,9 @@ export default function FavoritesProvider({ accounts = false, children }: { acco
       } else if (on && accounts) {
         maybePrompt();
       }
+      return true;
     },
-    [accounts, maybePrompt],
+    [accounts, maybePrompt, router],
   );
 
   const ids = useCallback((kind: SavedKind) => saved[kind], [saved]);

@@ -24,6 +24,8 @@ export interface OtherListing {
   cinemaName: string;
   site: string;
   bookingUrl: string;
+  /** Which edition the link opens, e.g. "Tamil · 3D"; empty when the cinema's address doesn't say. */
+  edition?: string;
 }
 
 export default function MovieShowtimes({ showtimes, theatres, cities, others, offerCinemaIds = [] }: { showtimes: Showtime[]; theatres: Theatre[]; cities: string[]; others: OtherListing[]; offerCinemaIds?: string[] }) {
@@ -128,9 +130,12 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
           <h3 className="mb-3 text-xs font-bold uppercase tracking-wider text-muted">{t("movie.otherBooking")}</h3>
           <ul className="space-y-3">
             {others.map((o) => (
-              <li key={o.cinemaName}>
+              <li key={o.bookingUrl}>
                 <TrackedLink href={o.bookingUrl} track={{ kind: "other_cinema", movieId: o.movieId, cinemaId: o.cinemaId }} className="flex min-h-14 items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3 hover:border-accent">
-                  <span className="font-bold">{o.cinemaName}</span>
+                  <span className="min-w-0">
+                    <span className="block font-bold">{o.cinemaName}</span>
+                    {o.edition && <span className="mt-0.5 block text-xs font-bold uppercase tracking-wide text-muted">{o.edition}</span>}
+                  </span>
                   <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-link">
                     {t("movie.bookOn", { site: o.site })} <ExternalLink className="size-4" aria-hidden />
                   </span>

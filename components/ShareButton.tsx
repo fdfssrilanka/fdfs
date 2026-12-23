@@ -20,8 +20,8 @@ export default function ShareButton({ title }: { title: string }) {
     } catch {}
   };
   return (
-    <button onClick={share} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/40 px-4 text-sm sm:px-6 font-bold hover:border-accent hover:text-accent">
-      {copied ? <Check className="size-4" aria-hidden /> : <Share2 className="size-4" aria-hidden />} {copied ? "Link copied" : "Share"}
+    <button onClick={share} className="inline-flex min-h-10 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-white/40 px-2 text-xs font-bold hover:border-accent hover:text-accent sm:min-h-12 sm:gap-2 sm:px-6 sm:text-sm">
+      {copied ? <Check className="size-3.5 sm:size-4" aria-hidden /> : <Share2 className="size-3.5 sm:size-4" aria-hidden />} {copied ? "Copied" : "Share"}
     </button>
   );
 }

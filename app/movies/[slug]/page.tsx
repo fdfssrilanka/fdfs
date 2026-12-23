@@ -13,12 +13,13 @@ import TrailerCard from "@/components/TrailerCard";
 import { Play, Ticket } from "lucide-react";
 import Poster from "@/components/Poster";
 import TrailerButton from "@/components/TrailerButton";
+import FilmRatingRow from "@/components/FilmRatingRow";
 import { BadgeRow } from "@/components/ExperienceBadge";
 import OffersSection from "@/components/OffersSection";
 import DataUpdated from "@/components/DataUpdated";
 import RetiredMoviePage from "@/components/RetiredMovie";
 import { getCinema, getDataUpdatedAt, getListings, getMovie, getOffers, getOffersForCinemas, getMovies, getRetiredMovie, getRetiredMovies, getShowtimesForMovie, getTheatreById } from "@/lib/data";
-import { formatReleaseDate, formatRuntime, formatUpdated, youtubeId } from "@/lib/format";
+import { editionLabel, formatReleaseDate, formatRuntime, formatRuntimeLong, formatUpdated, youtubeId } from "@/lib/format";
 import { regionOf } from "@/lib/geo";
 import { movieIndexable, robotsFor } from "@/lib/indexing";
 import { joinList, theatreNames } from "@/lib/seo";
@@ -69,7 +70,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
 
   const others: OtherListing[] = getListings(movie.id).map((l) => {
     const c = getCinema(l.cinemaId)!;
-    return { movieId: movie.id, cinemaId: c.id, cinemaName: c.name, site: host(c.website), bookingUrl: l.bookingUrl };
+    return { movieId: movie.id, cinemaId: c.id, cinemaName: c.name, site: host(c.website), bookingUrl: l.bookingUrl, edition: editionLabel(l.bookingUrl) };
   });
   const formats = [...new Set(showtimes.map((s) => s.format))].filter((f) => f !== "2D");
   const vid = youtubeId(movie.trailerUrl);
@@ -134,7 +135,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   const summary = showtimes.length
     ? `${movie.title}${detail ? ` (${detail})` : ""} has showtimes at ${plural(theatres.length, "cinema", "cinemas")} in ${plural(cities.length, "city", "cities")} across Sri Lanka, from ${formatReleaseDate(dates[0])} to ${formatReleaseDate(dates[dates.length - 1])}. The most sessions are at ${busiest}.`
     : others.length
-      ? `${movie.title} is on at ${joinList(others.map((o) => o.cinemaName))}. fdfs.lk can't read their showtimes, so the links below open each cinema's own booking page.`
+      ? `${movie.title} is on at ${joinList([...new Set(others.map((o) => o.cinemaName))])}. fdfs.lk can't read their showtimes, so the links below open each cinema's own booking page.`
       : movie.status === "coming_soon"
         ? `${movie.title}${detail ? ` (${detail})` : ""} ${movie.releaseDate ? `opens in Sri Lankan cinemas on ${formatReleaseDate(movie.releaseDate)}` : "is coming to Sri Lankan cinemas"}. Showtimes aren't published yet; they appear on this page when the cinemas release them.`
         : "";
@@ -178,10 +179,9 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
           </div>
           <div className="min-w-0 sm:self-end">
             <h1 className="font-display text-4xl uppercase leading-none sm:text-6xl">{movie.title}</h1>
-            <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink/85">
+            <FilmRatingRow id={movie.id} title={movie.title} certificate={movie.certificate || undefined} runtime={formatRuntimeLong(movie.runtimeMin) || undefined} />
+            <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink/85">
               {opens && <span>{opens}</span>}
-              {movie.certificate && <span className="rounded border border-ink/60 px-1.5 text-xs font-bold">{movie.certificate}</span>}
-              {movie.runtimeMin && <span>{formatRuntime(movie.runtimeMin)}</span>}
               {movie.genres.length > 0 && <span>{movie.genres.join(" · ")}</span>}
               {movie.language && <span className="rounded bg-link2 px-2 py-0.5 text-xs font-bold text-white">{movie.language}</span>}
             </p>
@@ -192,9 +192,10 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
               <Ticket className="size-5 text-accent" aria-hidden /> Buy Tickets
             </a>
           )}
-          <div className="col-span-2 flex flex-wrap gap-2 sm:col-span-1 sm:self-start sm:gap-3">
+          {/* Three small buttons that stay on one row on a phone. */}
+          <div className="col-span-2 grid grid-flow-col auto-cols-fr gap-2 sm:col-span-1 sm:flex sm:flex-wrap sm:self-start sm:gap-3">
             <TrailerButton url={movie.trailerUrl} title={movie.title} />
-            <HeartButton id={movie.id} name={movie.title} kind="movie" label className="min-h-12 border border-white/40 px-4 sm:px-6" />
+            <HeartButton id={movie.id} name={movie.title} kind="movie" label className="min-h-10 gap-1.5 border border-white/40 px-2 text-xs sm:min-h-12 sm:gap-2 sm:px-6 sm:text-sm" />
             <ShareButton title={movie.title} />
           </div>
         </div>

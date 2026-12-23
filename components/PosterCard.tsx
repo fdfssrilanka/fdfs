@@ -53,7 +53,7 @@ export default function PosterCard({ movie, priority = false, eager = false, tag
           <p className="truncate text-[11px] text-muted">{movie.language}</p>
         ) : (
           <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
-            {movie.language && <span className="rounded bg-surface-2 px-1.5 py-0.5 font-medium text-ink">{movie.language}</span>}
+            {movie.language && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-ink">{movie.language}</span>}
             <span>
               {movie.status === "now_showing"
                 ? t("card.nowShowing")

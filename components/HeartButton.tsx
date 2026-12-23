@@ -27,12 +27,12 @@ export default function HeartButton({ id, name, kind = "theatre", label = false,
       onClick={(e) => {
         e.preventDefault();
         e.stopPropagation();
-        toggle(kind, id);
+        if (!toggle(kind, id)) return;
         trackEvent(saved ? "remove_from_wishlist" : "add_to_wishlist", { content_type: kind, content_name: name.slice(0, 100), [kind === "movie" ? "movie_id" : "theatre_id"]: id, page_path: location.pathname });
       }}
-      className={`inline-flex items-center justify-center gap-2 rounded-full text-sm font-semibold hover:text-accent ${overlay ? "size-9 bg-black/70 ring-1 ring-white/25" : "min-h-11 min-w-11"} ${saved ? "text-accent" : overlay ? "text-white" : "text-ink/80"} ${className}`}
+      className={`inline-flex items-center justify-center whitespace-nowrap rounded-full font-semibold hover:text-accent ${label ? "" : "gap-2 text-sm"} ${overlay ? "size-9 bg-black/70 ring-1 ring-white/25" : label ? "" : "min-h-11 min-w-11"} ${saved ? "text-accent" : overlay ? "text-white" : "text-ink/80"} ${className}`}
     >
-      <Heart className={`${overlay ? "size-5" : "size-6"} ${saved ? "fill-current" : ""}`} aria-hidden />
+      <Heart className={`${overlay ? "size-5" : label ? "size-4 sm:size-6" : "size-6"} ${saved ? "fill-current" : ""}`} aria-hidden />
       {label && (
         <span>
           {saved ? "Saved" : `Save ${noun}`}
