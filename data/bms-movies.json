@@ -377,5 +377,25 @@
     ],
     "director": "Alejandro Monteverde",
     "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/zero-ad-the-birth-of-christ-et00006267-08-12-2026-06-16-42.jpg"
+  },
+  {
+    "bms": "coco",
+    "slug": "coco-sinhala",
+    "title": "Coco",
+    "language": "Sinhala",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-11-27",
+    "status": "now_showing",
+    "synopsis": "A girl befriends a stray dog called Coco, and the bond between them grows into a warm story about compassion and looking after animals on the street.",
+    "cast": [
+      "Sanuthi Gayanga Herath",
+      "Senali Fonseka"
+    ],
+    "director": "",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/coco-et00006248-24-11-2026-09-13-19.jpg"
   }
 ]
