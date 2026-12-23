@@ -183,7 +183,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink/85">
               {opens && <span>{opens}</span>}
               {movie.genres.length > 0 && <span>{movie.genres.join(" · ")}</span>}
-              {movie.language && <span className="rounded bg-link2 px-2 py-0.5 text-xs font-bold text-white">{movie.language}</span>}
+              {movie.language && <span className="rounded bg-link2 px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-white">{movie.language}</span>}
             </p>
             {formats.length > 0 && <div className="mt-3"><BadgeRow names={formats} size="sm" /></div>}
           </div>

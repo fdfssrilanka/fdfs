@@ -22,7 +22,7 @@ export default function RetiredMoviePage({ movie }: { movie: RetiredMovie }) {
             {movie.releaseDate && <span>Released {formatReleaseDate(movie.releaseDate)}</span>}
             {movie.runtimeMin && <span>{formatRuntime(movie.runtimeMin)}</span>}
             {movie.genres.length > 0 && <span>{movie.genres.join(" · ")}</span>}
-            {movie.language && <span className="rounded bg-link2 px-2 py-0.5 text-xs font-bold text-white">{movie.language}</span>}
+            {movie.language && <span className="rounded bg-link2 px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-white">{movie.language}</span>}
           </p>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink/90">
             {movie.title} isn&apos;t showing at any cinema fdfs.lk lists right now. We last had showtimes for it on {formatReleaseDate(movie.lastListed)}. Films often leave cinemas after a few weeks; if it comes back, its showtimes will appear on this page again.
