@@ -62,31 +62,30 @@ export default function MovieShowtimes({ showtimes, theatres, cities, others, of
     return out.sort((a, b) => Number(isSaved("theatre", b.theatre.id)) - Number(isSaved("theatre", a.theatre.id)));
   }, [theatres, inScope, date, activeFormat, isSaved]);
 
-  const chip = (active: boolean) => `min-h-11 shrink-0 rounded-full border px-4 text-sm font-semibold ${active ? "border-link2 bg-link2 text-white" : "border-line bg-surface hover:border-link2"}`;
+  // Format filter as plain text tabs (the selected one filled), the way Fandango does it.
+  const chip = (active: boolean) => `min-h-10 shrink-0 rounded px-3 text-xs font-bold uppercase tracking-wide ${active ? "bg-link2 text-white" : "text-link hover:bg-surface"}`;
 
   return (
     <div id="showtimes" className="scroll-mt-32">
-      <div className="mb-3 flex flex-col items-start gap-2">
-        <h2 className="text-base font-extrabold uppercase tracking-wide sm:text-lg">Theatres near</h2>
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-          <CityPill
-            value={city}
-            onChange={(v) => { setCityOverride(v); trackEvent("select_city", { city: v || "All cities", method: "film_page" }); }}
-            options={cities.map((c) => ({ value: c, label: c }))}
-            allLabel={t("movie.allCities")}
-            onLocate={() => { setCityOverride(null); locate(); }}
-            locating={locating}
-            showLocate={false}
-          />
-          <LocateLink onClick={() => { setCityOverride(null); locate(); }} locating={locating} />
-        </div>
+      <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+        <h2 className="text-xs font-bold uppercase tracking-wider text-muted">Theatres near</h2>
+        <CityPill
+          value={city}
+          onChange={(v) => { setCityOverride(v); trackEvent("select_city", { city: v || "All cities", method: "film_page" }); }}
+          options={cities.map((c) => ({ value: c, label: c }))}
+          allLabel={t("movie.allCities")}
+          onLocate={() => { setCityOverride(null); locate(); }}
+          locating={locating}
+          showLocate={false}
+        />
+        <LocateLink onClick={() => { setCityOverride(null); locate(); }} locating={locating} />
       </div>
       {fellBack && <p className="mb-3 rounded-lg bg-surface px-3 py-2 text-sm text-muted">Not showing in {wanted}. Showing every city where it plays.</p>}
 
       {dates.length > 0 && <DateStrip dates={dates} selected={date} onSelect={setPicked} today={now?.date ?? null} />}
 
       {formats.length > 1 && (
-        <div className="no-scrollbar mt-3 flex gap-2 overflow-x-auto" role="group" aria-label="Format">
+        <div className="no-scrollbar mt-2 flex gap-1 overflow-x-auto" role="group" aria-label="Format">
           <button className={chip(activeFormat === "")} onClick={() => { setFormat(""); trackEvent("select_format", { format: "All formats" }); }}>{t("movie.allFormats")}</button>
           {formats.map((f) => (
             <button key={f} className={chip(activeFormat === f)} onClick={() => { setFormat(f); trackEvent("select_format", { format: f }); }}>{f}</button>

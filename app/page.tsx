@@ -7,6 +7,7 @@ import ImaxBanner from "@/components/ImaxBanner";
 import NewAndComingSoon from "@/components/NewAndComingSoon";
 import OffersSection from "@/components/OffersSection";
 import PosterCard from "@/components/PosterCard";
+import PosterRows from "@/components/PosterRows";
 import PromoStrip, { type Promo } from "@/components/PromoStrip";
 import TheatresNearYou from "@/components/TheatresNearYou";
 import TrailerCard from "@/components/TrailerCard";
@@ -59,9 +60,9 @@ export default function Home() {
     <>
       <h1 className="sr-only">Movies now showing in Sri Lanka: movie showtimes and online ticket booking</h1>
       <PromoStrip promos={promos} />
-      <Carousel title={t("row.nowShowing")} href="/movies" linkLabel="See all movies" slideClass={POSTER_SLIDE}>
+      <PosterRows title={t("row.nowShowing")} href="/movies" linkLabel="See all movies">
         <Posters movies={now} first />
-      </Carousel>
+      </PosterRows>
       <Carousel title={t("row.comingSoon")} href="/coming-soon" linkLabel="See all movies" slideClass={POSTER_SLIDE} defer="posters">
         <Posters movies={soon} />
       </Carousel>

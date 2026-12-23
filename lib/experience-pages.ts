@@ -37,6 +37,14 @@ export const EXPERIENCE_PAGES = [
     showtimeFormat: "Gold Class",
   },
   {
+    slug: "playhouse",
+    experience: "PlayHouse",
+    title: "PlayHouse Cinema in Sri Lanka – Kids & Family Movies | fdfs.lk",
+    description: "PlayHouse is PVR Cinemas' auditorium for children and families at One Galle Face, Colombo. See its movies, showtimes and the cinema's booking link.",
+    h1: "PlayHouse cinema for kids and families in Sri Lanka",
+    intro: "PlayHouse is PVR Cinemas' auditorium for children and families, at One Galle Face Mall in Colombo. Browse the movies PVR is showing and open its venue page for showtimes and booking. Sessions are not labelled by auditorium, so check the booking page to see which show is in PlayHouse.",
+  },
+  {
     slug: "directors-lounge",
     experience: "Director's Lounge",
     title: "Director's Lounge Cinema in Sri Lanka – Showtimes | fdfs.lk",

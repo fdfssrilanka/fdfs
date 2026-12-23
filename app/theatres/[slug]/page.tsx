@@ -18,7 +18,7 @@ import { formatLkr, shortDate } from "@/lib/format";
 import { regionOf } from "@/lib/geo";
 import { timetable } from "@/lib/timetable";
 import { robotsFor } from "@/lib/indexing";
-import { ALSO_KNOWN_AS, joinList, theatreNames } from "@/lib/seo";
+import { ALSO_KNOWN_AS, EXPERIENCE_NOTES, joinList, theatreNames } from "@/lib/seo";
 import { getChainForTheatre } from "@/lib/chains";
 import { host, SITE_URL } from "@/lib/site";
 import { t } from "@/lib/i18n";
@@ -92,6 +92,7 @@ export default async function TheatrePage({ params }: { params: Promise<{ slug: 
         ? { q: `How do I find out what's showing at ${short}?`, a: `${short} posts its schedule on its Facebook page${th.phone ? ` and answers calls on ${th.phone}` : ""}. fdfs.lk doesn't sell tickets.` }
         : { q: `How do I book tickets at ${short}?`, a: `Choose a movie and showtime on fdfs.lk, then book on ${site}, ${cinema.name}'s own booking site. fdfs.lk doesn't sell tickets.` },
     ...(th.experiences.length ? [{ q: `What formats does ${short} have?`, a: `${short} offers ${joinList(th.experiences)}.` }] : []),
+    ...Object.entries(EXPERIENCE_NOTES[th.id] ?? {}).filter(([e]) => th.experiences.includes(e)).map(([e, a]) => ({ q: `What is ${e} at ${short}?`, a })),
     ...(place ? [{ q: `Where is ${short}?`, a: `${th.name} is at ${place}.` }] : []),
   ];
 

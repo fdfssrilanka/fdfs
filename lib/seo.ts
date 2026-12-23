@@ -18,6 +18,14 @@ export function theatreNames(th: Theatre) {
   return { short: s?.short ?? th.name, title: s?.title ?? `${th.name}, ${th.city}` };
 }
 
+/** What a named experience means at a particular theatre, for its FAQ. */
+export const EXPERIENCE_NOTES: Record<string, Record<string, string>> = {
+  "pvr-ogf": {
+    PlayHouse: "PlayHouse is PVR's auditorium for children and families, one of the 9 screens at One Galle Face Mall.",
+    Luxe: "PVR Luxe is the luxury format: auditoriums with recliner seats.",
+  },
+};
+
 export const joinList = (items: string[]) =>
   items.length <= 1 ? (items[0] ?? "") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
 

@@ -1,4 +1,4 @@
-import { Armchair, AudioLines, Crown, Film, Gem, Glasses, LayoutGrid, Monitor, Projector, Rows3, ScanLine, Snowflake, Sofa, Users, Utensils, Zap } from "lucide-react";
+import { Armchair, AudioLines, Blocks, Crown, Film, Gem, Glasses, LayoutGrid, Monitor, Projector, Rows3, ScanLine, Snowflake, Sofa, Users, Utensils, Zap } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 interface Style {
@@ -27,6 +27,7 @@ const STYLES: Record<string, Style> = {
   Multiplex: { icon: LayoutGrid, top: "Multiplex", bottom: "Screens", className: MONO },
   "35mm Film": { icon: Film, top: "35mm", bottom: "Film", className: MONO },
   Luxe: { icon: Sofa, top: "Luxe", bottom: "Recliners", className: MONO },
+  PlayHouse: { icon: Blocks, top: "PlayHouse", bottom: "Kids & Families", className: MONO },
 };
 
 export const hasBadge = (name: string) => name in STYLES;

@@ -6,18 +6,18 @@ import { EXPERIENCE_PAGES } from "@/lib/experience-pages";
 
 export const metadata: Metadata = {
   title: "Cinema Experiences in Sri Lanka – IMAX, 3D & More | fdfs.lk",
-  description: "Explore Sri Lankan cinemas by format and experience, including IMAX, 3D, Dolby Atmos, Gold Class, Director's Lounge and balcony seating.",
+  description: "Explore Sri Lankan cinemas by format and experience, including IMAX, 3D, Dolby Atmos, Gold Class, PlayHouse, Director's Lounge and balcony seating.",
   alternates: { canonical: "/experiences" },
   openGraph: {
     title: "Cinema Experiences in Sri Lanka – IMAX, 3D & More | fdfs.lk",
-    description: "Explore Sri Lankan cinemas by format and experience, including IMAX, 3D, Dolby Atmos, Gold Class, Director's Lounge and balcony seating.",
+    description: "Explore Sri Lankan cinemas by format and experience, including IMAX, 3D, Dolby Atmos, Gold Class, PlayHouse, Director's Lounge and balcony seating.",
     type: "website",
     images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "fdfs.lk cinema experiences in Sri Lanka" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Cinema Experiences in Sri Lanka – IMAX, 3D & More | fdfs.lk",
-    description: "Explore Sri Lankan cinemas by format and experience, including IMAX, 3D, Dolby Atmos, Gold Class, Director's Lounge and balcony seating.",
+    description: "Explore Sri Lankan cinemas by format and experience, including IMAX, 3D, Dolby Atmos, Gold Class, PlayHouse, Director's Lounge and balcony seating.",
     images: ["/opengraph-image.png"],
   },
 };

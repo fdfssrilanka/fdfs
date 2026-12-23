@@ -10,7 +10,7 @@ import HeartButton from "@/components/HeartButton";
 import ShareButton from "@/components/ShareButton";
 import TrackView from "@/components/TrackView";
 import TrailerCard from "@/components/TrailerCard";
-import { Play } from "lucide-react";
+import { Play, Ticket } from "lucide-react";
 import Poster from "@/components/Poster";
 import TrailerButton from "@/components/TrailerButton";
 import { BadgeRow } from "@/components/ExperienceBadge";
@@ -187,6 +187,11 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             </p>
             {formats.length > 0 && <div className="mt-3"><BadgeRow names={formats} size="sm" /></div>}
           </div>
+          {(showtimes.length > 0 || others.length > 0) && (
+            <a href="#showtimes" className="col-span-2 flex min-h-12 items-center justify-center gap-2 rounded-lg border border-link2 text-base font-bold text-ink no-underline hover:bg-link2/10 sm:hidden">
+              <Ticket className="size-5 text-accent" aria-hidden /> Buy Tickets
+            </a>
+          )}
           <div className="col-span-2 flex flex-wrap gap-2 sm:col-span-1 sm:self-start sm:gap-3">
             <TrailerButton url={movie.trailerUrl} title={movie.title} />
             <HeartButton id={movie.id} name={movie.title} kind="movie" label className="min-h-12 border border-white/40 px-4 sm:px-6" />
@@ -195,24 +200,22 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
         </div>
       </section>
 
-      {summary && (
-        <div className="mx-auto max-w-7xl px-4 pt-6">
-          <section aria-label={`${movie.title} at a glance`} className="rounded-xl border border-line p-4 sm:px-5">
-            <p className="leading-relaxed text-ink/90">{summary}</p>
-            {priceLine && <p className="mt-2 leading-relaxed text-ink/90">{priceLine}</p>}
-            {showtimes.length > 0 && <DataUpdated className="mt-2 text-xs text-muted" />}
-          </section>
-        </div>
-      )}
-
-      <div className="mx-auto max-w-7xl px-4 pt-6">
-        <OffersSection offers={getOffersForCinemas([...new Set([...theatres.map((x) => x.cinemaId), ...getListings(movie.id).map((l) => l.cinemaId)])])} />
+      <div className="mx-auto max-w-7xl px-4 pt-5">
+        <OffersSection compact offers={getOffersForCinemas([...new Set([...theatres.map((x) => x.cinemaId), ...getListings(movie.id).map((l) => l.cinemaId)])])} />
       </div>
 
       <div className="mx-auto max-w-7xl px-4 py-6 lg:grid lg:grid-cols-[minmax(0,56rem)_300px] lg:justify-between lg:gap-8">
         <div className="min-w-0 space-y-10">
           <h2 className="sr-only">{movie.title} showtimes and tickets in Sri Lanka</h2>
           {showtimesPanel}
+
+          {summary && (
+            <section aria-label={`${movie.title} at a glance`} className="rounded-xl border border-line p-4 sm:px-5">
+              <p className="leading-relaxed text-ink/90">{summary}</p>
+              {priceLine && <p className="mt-2 leading-relaxed text-ink/90">{priceLine}</p>}
+              {showtimes.length > 0 && <DataUpdated className="mt-2 text-xs text-muted" />}
+            </section>
+          )}
 
           {vid && (
             <section aria-labelledby="videos">

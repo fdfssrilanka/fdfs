@@ -1,11 +1,34 @@
 "use client";
+import { ChevronRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { dateParts } from "@/lib/format";
 import { trackEvent } from "@/lib/track";
 
 export default function DateStrip({ dates, selected, onSelect, today }: { dates: string[]; selected: string; onSelect: (d: string) => void; today: string | null }) {
+  const row = useRef<HTMLDivElement>(null);
+  const [more, setMore] = useState(false);
+  // An arrow on wide screens when more dates are hidden to the right (touch screens just swipe).
+  useEffect(() => {
+    const el = row.current;
+    if (!el) return;
+    const check = () => setMore(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+    const raf = requestAnimationFrame(check);
+    el.addEventListener("scroll", check, { passive: true });
+    window.addEventListener("resize", check);
+    return () => {
+      cancelAnimationFrame(raf);
+      el.removeEventListener("scroll", check);
+      window.removeEventListener("resize", check);
+    };
+  }, [dates.length]);
   return (
     <div className="sticky top-[4.5rem] z-30 -mx-4 border-b border-line bg-bg/95 px-4 backdrop-blur md:top-24">
-      <div role="tablist" aria-label="Choose date" className="no-scrollbar flex gap-2 overflow-x-auto py-3">
+      {more && (
+        <button type="button" aria-label="Show later dates" onClick={() => row.current?.scrollBy({ left: 280, behavior: "smooth" })} className="absolute right-4 top-1/2 z-10 hidden size-9 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-bg text-ink shadow-lg hover:border-link2 md:flex">
+          <ChevronRight className="size-5" aria-hidden />
+        </button>
+      )}
+      <div ref={row} role="tablist" aria-label="Choose date" className="no-scrollbar flex gap-2 overflow-x-auto py-3">
         {dates.map((d, idx) => {
           const p = dateParts(d);
           const active = d === selected;
