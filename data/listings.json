@@ -1,25 +1,5 @@
 [
   {
-    "movieId": "scope-avengers-doomsday",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/avengers-doomsday-tamil-3d"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/avengers-doomsday-english-2d"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/avengers-doomsday-tamil-2d"
-  },
-  {
-    "movieId": "eap-arivu",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/arivu"
-  },
-  {
     "movieId": "scope-eda-re-sinhala",
     "cinemaId": "lite",
     "bookingUrl": "https://www.litecinemas.lk/movies/eda-raa"

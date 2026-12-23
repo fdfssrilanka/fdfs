@@ -445,30 +445,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=k1tnE89PaxA"
   },
   {
-    "id": "eap-arivu",
-    "slug": "arivu-eap",
-    "title": "Arivu",
-    "language": "Tamil",
-    "genres": [
-      "Drama",
-      "Docudrama"
-    ],
-    "runtimeMin": 131,
-    "certificate": "",
-    "releaseDate": "2026-12-11",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A teacher in a mountain village attempts to recruit students but discovers the women have been conditioned to fear education, putting him and his romantic interest in danger.",
-    "cast": [
-      "Vijay Kumar",
-      "Kayal Anandhi"
-    ],
-    "director": "Sathyasiva",
-    "posterUrl": "/images/posters/arivu-eap.webp",
-    "backdropUrl": "/images/backdrops/arivu-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=v9Tg2zkl8co"
-  },
-  {
     "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
     "title": "MaatruBhumi: May War Rest in Peace",
     "language": "Hindi",

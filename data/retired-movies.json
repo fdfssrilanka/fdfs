@@ -1,5 +1,25 @@
 [
   {
+    "slug": "arivu-eap",
+    "title": "Arivu",
+    "language": "Tamil",
+    "genres": [
+      "Drama",
+      "Docudrama"
+    ],
+    "runtimeMin": 131,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "synopsis": "A teacher in a mountain village attempts to recruit students but discovers the women have been conditioned to fear education, putting him and his romantic interest in danger.",
+    "cast": [
+      "Vijay Kumar",
+      "Kayal Anandhi"
+    ],
+    "director": "Sathyasiva",
+    "posterUrl": "/images/posters/arivu-eap.webp",
+    "lastListed": "2026-12-23"
+  },
+  {
     "slug": "king-tamil",
     "title": "King",
     "language": "Tamil",
@@ -913,8 +933,7 @@
     ],
     "director": "Sathyasiva",
     "posterUrl": "/images/posters/arivu.webp",
-    "lastListed": "2026-12-14",
-    "successor": "arivu-eap"
+    "lastListed": "2026-12-14"
   },
   {
     "slug": "sanda-dadayama-i",
