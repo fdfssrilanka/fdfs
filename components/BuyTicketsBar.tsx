@@ -11,19 +11,27 @@ export default function BuyTicketsBar({ title }: { title: string }) {
   const [hidden, setHidden] = useState(false);
 
   useEffect(() => {
-    const targets: Element[] = [];
-    for (const el of [document.getElementById("showtimes"), document.querySelector("footer")]) if (el) targets.push(el);
-    if (!targets.length) return;
-    const visible = new Set<Element>();
-    const io = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (e.isIntersecting) visible.add(e.target);
-        else visible.delete(e.target);
-      }
-      setHidden(visible.size > 0);
-    });
-    targets.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    const showtimes = document.getElementById("showtimes");
+    const footer = document.querySelector("footer");
+    if (!showtimes && !footer) return;
+    const reached = new Set<Element>();
+    const watch = (el: Element | null, rootMargin: string) => {
+      if (!el) return null;
+      const io = new IntersectionObserver(
+        ([e]) => {
+          if (e.isIntersecting) reached.add(e.target);
+          else reached.delete(e.target);
+          setHidden(reached.size > 0);
+        },
+        { rootMargin },
+      );
+      io.observe(el);
+      return io;
+    };
+    // The showtimes count as reached only once they are in the top half of the screen: on a short film header their first edge
+    // already peeks into the bottom of the first screen, and the button must still be there. The footer counts as soon as it shows.
+    const observers = [watch(showtimes, "0px 0px -50% 0px"), watch(footer, "0px")];
+    return () => observers.forEach((io) => io?.disconnect());
   }, []);
 
   return (
