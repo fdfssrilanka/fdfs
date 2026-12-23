@@ -58,6 +58,8 @@ const MOVIE_TO_ID: Record<string, string> = {
   "sanda-dadayama": "jp-sanda-dadayama-i", "om-operation-mole": "eap-om-operation-mole-tamil", "dune-part-three": "scope-dune-part-three",
   coco: "jp-coco-a-wet-heart", "rahai-jeewithe": "eap-rahai-jeewithe-sinhala", "avengers-doomsday": "scope-avengers-doomsday",
   "avengers-doomsday-3d": "scope-avengers-doomsday", "avengers-doomsday-tamil": "scope-avengers-doomsday-tamil", "avengers-doomsday-3d-tamil": "scope-avengers-doomsday-tamil",
+  // King has a Hindi and a Tamil page; BookMyShow's bare "king" is the Hindi one (its Tamil page is "king-tamil", added in data/bms-movies.json).
+  king: "scope-king-hindi",
 };
 
 /** A film BookMyShow lists that no other source has a page for. Kept in data/bms-movies.json so the daily agent can add new ones. */

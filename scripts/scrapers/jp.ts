@@ -31,7 +31,9 @@ const fmt = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Colombo", year: "
 
 /** Sessions carry epoch milliseconds and a direct booking link per showtime. */
 export async function scrape() {
-  const slugs = [...new Set([...unescape(await get(`${BASE}/`)).matchAll(/href="\/movies\/([a-z0-9-]+)"/g)].map((m) => m[1]))];
+  const home = unescape(await get(`${BASE}/`));
+  // The home page links only some films; the rest (for example the 2D and 3D Avengers and the Tamil films) appear only in its embedded film data.
+  const slugs = [...new Set([...home.matchAll(/href="\/movies\/([a-z0-9-]+)"/g), ...home.matchAll(/"slug":"([a-z0-9-]+)","name":"[^"]*","visibility":true/g)].map((m) => m[1]))];
   const movies: Movie[] = [];
   const showtimes: Showtime[] = [];
 
