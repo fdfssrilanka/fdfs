@@ -1,5 +1,52 @@
 [
   {
+    "slug": "kotu-sinhala-eap",
+    "title": "Kotu",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Family"
+    ],
+    "runtimeMin": 108,
+    "certificate": "",
+    "releaseDate": "2026-11-13",
+    "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
+    "cast": [
+      "Isuranga Jayakumara",
+      "Anil Thushanjana",
+      "Jagath Chamila",
+      "Jayani Senanayake"
+    ],
+    "director": "Asanka Sayakkara",
+    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
+    "lastListed": "2026-12-24",
+    "successor": "kotu"
+  },
+  {
+    "slug": "moon-walk-tamil-eap",
+    "title": "Moon Walk",
+    "language": "Tamil",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Family"
+    ],
+    "runtimeMin": 133,
+    "certificate": "",
+    "releaseDate": "2026-12-24",
+    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
+    "cast": [
+      "Prabhu Deva",
+      "A.R. Rahman",
+      "Yogi Babu"
+    ],
+    "director": "Manoj NS",
+    "posterUrl": "/images/posters/moon-walk-tamil-eap.webp",
+    "lastListed": "2026-12-24",
+    "successor": "moonwalk"
+  },
+  {
     "slug": "arivu-eap",
     "title": "Arivu",
     "language": "Tamil",
@@ -17,35 +64,6 @@
     ],
     "director": "Sathyasiva",
     "posterUrl": "/images/posters/arivu-eap.webp",
-    "lastListed": "2026-12-23"
-  },
-  {
-    "slug": "king-tamil",
-    "title": "King",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Drama",
-      "Thriller"
-    ],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-12-24",
-    "synopsis": "An action thriller from director Siddharth Anand in which every player has a game of their own. Tamil-language showings.",
-    "cast": [
-      "Shah Rukh Khan",
-      "Deepika Padukone",
-      "Abhishek Bachchan",
-      "Anil Kapoor",
-      "Rani Mukerji",
-      "Arshad Warsi",
-      "Kareena Kapoor Khan",
-      "Jackie Shroff",
-      "Jaideep Ahlawat",
-      "Raghav Juyal"
-    ],
-    "director": "Siddharth Anand",
-    "posterUrl": "/images/posters/king-tamil.webp",
     "lastListed": "2026-12-23"
   },
   {
@@ -258,7 +276,7 @@
     "director": "Asanka Sayakkara",
     "posterUrl": "/images/posters/kotu-sinhala.webp",
     "lastListed": "2026-12-17",
-    "successor": "kotu-sinhala-eap"
+    "successor": "kotu"
   },
   {
     "slug": "maatrubhumi-hindi",

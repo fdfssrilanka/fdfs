@@ -40,6 +40,30 @@
     "trailerUrl": ""
   },
   {
+    "id": "scope-king-tamil",
+    "slug": "king-tamil",
+    "title": "King – கிங்",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Thriller",
+      "HIND"
+    ],
+    "runtimeMin": 197,
+    "certificate": "",
+    "releaseDate": "2026-12-24",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship",
+    "cast": [
+      "Shah Rukh Khan"
+    ],
+    "director": "Siddharth Anand",
+    "posterUrl": "/images/posters/king-tamil.webp",
+    "backdropUrl": "/images/backdrops/king-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=58Db4zncZ-Y"
+  },
+  {
     "id": "scope-eda-re-sinhala",
     "slug": "eda-re-sinhala",
     "title": "Eda Re - එදා රෑ",
@@ -149,7 +173,7 @@
     "certificate": "",
     "releaseDate": "2026-12-17",
     "status": "now_showing",
-    "featured": true,
+    "featured": false,
     "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
     "cast": [
       "Robert Downey Jr.",
@@ -338,18 +362,44 @@
     "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
   },
   {
-    "id": "eap-kotu-sinhala",
-    "slug": "kotu-sinhala-eap",
-    "title": "Kotu",
+    "id": "jp-moonwalk",
+    "slug": "moonwalk",
+    "title": "Moonwalk",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "runtimeMin": 121,
+    "certificate": "",
+    "releaseDate": "2026-12-22",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
+    "cast": [
+      "A.R. Rahman",
+      "Prabhu Deva",
+      "Yogi Babu"
+    ],
+    "director": "Manoj NS",
+    "posterUrl": "/images/posters/moonwalk.webp",
+    "backdropUrl": "/images/backdrops/moonwalk.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=c1YVm3jHwGI"
+  },
+  {
+    "id": "jp-kotu",
+    "slug": "kotu",
+    "title": "Kotu : කොටු",
     "language": "Sinhala",
     "genres": [
       "Drama",
       "Comedy",
       "Family"
     ],
-    "runtimeMin": 108,
-    "certificate": "",
-    "releaseDate": "2026-11-13",
+    "runtimeMin": 120,
+    "certificate": "R",
+    "releaseDate": "2026-11-19",
     "status": "now_showing",
     "featured": false,
     "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
@@ -360,35 +410,9 @@
       "Jayani Senanayake"
     ],
     "director": "Asanka Sayakkara",
-    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
-    "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
-  },
-  {
-    "id": "eap-moon-walk-tamil",
-    "slug": "moon-walk-tamil-eap",
-    "title": "Moon Walk",
-    "language": "Tamil",
-    "genres": [
-      "Drama",
-      "Comedy",
-      "Family"
-    ],
-    "runtimeMin": 133,
-    "certificate": "",
-    "releaseDate": "2026-12-24",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
-    "cast": [
-      "Prabhu Deva",
-      "A.R. Rahman",
-      "Yogi Babu"
-    ],
-    "director": "Manoj NS",
-    "posterUrl": "/images/posters/moon-walk-tamil-eap.webp",
-    "backdropUrl": "/images/backdrops/moon-walk-tamil-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=c1YVm3jHwGI"
+    "posterUrl": "/images/posters/kotu.webp",
+    "backdropUrl": "/images/backdrops/kotu.webp",
+    "trailerUrl": "https://youtu.be/CasqAl1jEG0?si=GZut-EqV4fLkEQqY"
   },
   {
     "id": "eap-the-mannar-local-tamil",
