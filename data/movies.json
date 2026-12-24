@@ -122,7 +122,7 @@
       "Sci-Fi"
     ],
     "runtimeMin": 151,
-    "certificate": "",
+    "certificate": "U/A",
     "releaseDate": "2026-12-17",
     "status": "now_showing",
     "featured": true,
@@ -312,6 +312,32 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
+    "id": "jp-thagappan",
+    "slug": "thagappan",
+    "title": "Thagappan : தகப்பன்",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Family"
+    ],
+    "runtimeMin": 122,
+    "certificate": "",
+    "releaseDate": "2026-12-24",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Set against the backdrop of Madurai, the story centers on the emotional bond between a father and his son",
+    "cast": [
+      "Jiiva",
+      "Rajisha Vijayan",
+      "Aruldoss"
+    ],
+    "director": "Ra. Venkat",
+    "posterUrl": "/images/posters/thagappan.webp",
+    "backdropUrl": "/images/backdrops/thagappan.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
+  },
+  {
     "id": "eap-kotu-sinhala",
     "slug": "kotu-sinhala-eap",
     "title": "Kotu",
@@ -337,32 +363,6 @@
     "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
     "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
-  },
-  {
-    "id": "eap-thagappan-tamil",
-    "slug": "thagappan-tamil-eap",
-    "title": "Thagappan",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Drama",
-      "Family"
-    ],
-    "runtimeMin": 141,
-    "certificate": "",
-    "releaseDate": "2026-12-25",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A father yearns to build a bond with his young son, Prem, quietly watching over him from a distance. His wife ignores his attempts to reach out as their son is caught between his parents' strained marriage.",
-    "cast": [
-      "Jiiva",
-      "Rajisha Vijayan",
-      "Aruldoss"
-    ],
-    "director": "Ra. Venkat",
-    "posterUrl": "/images/posters/thagappan-tamil-eap.webp",
-    "backdropUrl": "/images/backdrops/thagappan-tamil-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
   },
   {
     "id": "eap-moon-walk-tamil",

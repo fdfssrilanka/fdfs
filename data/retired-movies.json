@@ -69,6 +69,29 @@
     "lastListed": "2026-12-23"
   },
   {
+    "slug": "thagappan-tamil-eap",
+    "title": "Thagappan",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Family"
+    ],
+    "runtimeMin": 141,
+    "certificate": "",
+    "releaseDate": "2026-12-25",
+    "synopsis": "A father yearns to build a bond with his young son, Prem, quietly watching over him from a distance. His wife ignores his attempts to reach out as their son is caught between his parents' strained marriage.",
+    "cast": [
+      "Jiiva",
+      "Rajisha Vijayan",
+      "Aruldoss"
+    ],
+    "director": "Ra. Venkat",
+    "posterUrl": "/images/posters/thagappan-tamil-eap.webp",
+    "lastListed": "2026-12-23",
+    "successor": "thagappan"
+  },
+  {
     "slug": "annamalai-eap",
     "title": "Annamalai",
     "language": "Tamil",

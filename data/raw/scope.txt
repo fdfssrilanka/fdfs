@@ -1,4 +1,4 @@
-SNAPSHOT 2026-12-23T01:36:14Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
+SNAPSHOT 2026-12-24T01:36:32Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
 MOVIES slug|genres|minutes|rating
 king-hindi|Action/Thriller|197|
 avengers-doomsday|Action/Adventure/Sci-Fi|151|
@@ -21,7 +21,7 @@ dune-part-three|CCC|Digital 2D|2026-12-24|1030,1940,2130,2245
 eda-re-sinhala|CCC|Digital 2D|2026-12-24|1245
 dune-part-three|CCC|Gold Class|2026-12-24|1645
 teardrop-nation-episodes-3-4|CCC|Digital 2D|2026-12-24|1800
-avengers-doomsday|CCC|Dolby Atmos|2026-12-25|0600,1200,1800,2350
+avengers-doomsday|CCC|Dolby Atmos|2026-12-25|0600,1200,1750,2055,2359
 avengers-doomsday|CCC|Gold Class|2026-12-25|0615,1000,1300,1830,2130
 avengers-doomsday|CCC|Digital 2D|2026-12-25|0645,1000,1230,2200
 eda-re-sinhala|CCC|Digital 2D|2026-12-25|0930
@@ -31,7 +31,7 @@ dune-part-three|CCC|Digital 2D|2026-12-25|1310,1810
 king-hindi|CCC|Digital 2D|2026-12-25|1545,1945,2115
 teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-25|1900
 jumanji-open-world|CCC|Digital 2D|2026-12-25|2345
-avengers-doomsday|CCC|Dolby Atmos|2026-12-26|0600,1200,1800,2350
+avengers-doomsday|CCC|Dolby Atmos|2026-12-26|0600,1200,1750,2055,2359
 avengers-doomsday|CCC|Gold Class|2026-12-26|0615,1000,1300,1830,2130
 avengers-doomsday|CCC|Digital 2D|2026-12-26|0645,1000,1230,2225
 eda-re-sinhala|CCC|Digital 2D|2026-12-26|0930
@@ -41,7 +41,7 @@ dune-part-three|CCC|Digital 2D|2026-12-26|1310,1810
 king-hindi|CCC|Digital 2D|2026-12-26|1545,1945,2115
 teardrop-nation-episodes-3-4|CCC|Digital 2D|2026-12-26|1900
 jumanji-open-world|CCC|Digital 2D|2026-12-26|2345
-avengers-doomsday|CCC|Dolby Atmos|2026-12-27|0600,1200,1800,2350
+avengers-doomsday|CCC|Dolby Atmos|2026-12-27|0600,1200,1750,2055,2359
 avengers-doomsday|CCC|Gold Class|2026-12-27|0615,1000,1300,1830,2130
 avengers-doomsday|CCC|Digital 2D|2026-12-27|0645,1000,1230,2200
 eda-re-sinhala|CCC|Digital 2D|2026-12-27|0930
@@ -51,13 +51,46 @@ dune-part-three|CCC|Digital 2D|2026-12-27|1310,1810
 king-hindi|CCC|Digital 2D|2026-12-27|1545,1945,2115
 teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-27|1900
 jumanji-open-world|CCC|Digital 2D|2026-12-27|2345
-king-hindi|HCM|Digital 2D|2026-12-24|0645
+avengers-doomsday|CCC|Dolby Atmos|2026-12-28|0900,1500,1815,2130
+avengers-doomsday|CCC|Digital 2D|2026-12-28|0915,1230,2145
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-28|0945
+avengers-doomsday|CCC|Gold Class|2026-12-28|1000,1300,1830,2130
+eda-re-sinhala|CCC|Digital 2D|2026-12-28|1015,1545
+avengers-doomsday|CCC|Digital 3D|2026-12-28|1200,1600,2045
+dune-part-three|CCC|Digital 2D|2026-12-28|1245,1915
+king-hindi|CCC|Digital 2D|2026-12-28|1545,2215
+teardrop-nation-episodes-3-4|CCC|Digital 2D|2026-12-28|1830
+avengers-doomsday|CCC|Dolby Atmos|2026-12-29|0900,1500,1815,2130
+avengers-doomsday|CCC|Digital 2D|2026-12-29|0915,1230,2140
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-29|0945
+avengers-doomsday|CCC|Gold Class|2026-12-29|1000,1300,1830,2130
+eda-re-sinhala|CCC|Digital 2D|2026-12-29|1015,1545
+avengers-doomsday|CCC|Digital 3D|2026-12-29|1200,1605,2045
+dune-part-three|CCC|Digital 2D|2026-12-29|1245,1915
+king-hindi|CCC|Digital 2D|2026-12-29|1545,2215
+teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-29|1830
+avengers-doomsday|CCC|Dolby Atmos|2026-12-30|0900,1500,1815,2130
+avengers-doomsday|CCC|Digital 2D|2026-12-30|0915,1230,2145
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-30|0945
+avengers-doomsday|CCC|Gold Class|2026-12-30|1000,1300,1830,2130
+eda-re-sinhala|CCC|Digital 2D|2026-12-30|1015,1545
+avengers-doomsday|CCC|Digital 3D|2026-12-30|1200,1600,2045
+dune-part-three|CCC|Digital 2D|2026-12-30|1245,1915
+king-hindi|CCC|Digital 2D|2026-12-30|1545,2215
+avengers-doomsday|CCC|Dolby Atmos|2026-12-31|0900,1500,1815,2130
+avengers-doomsday|CCC|Digital 2D|2026-12-31|0915,1230,2130
+ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-31|0945
+avengers-doomsday|CCC|Gold Class|2026-12-31|1000,1300,1830,2130
+eda-re-sinhala|CCC|Digital 2D|2026-12-31|1015,1545
+avengers-doomsday|CCC|Digital 3D|2026-12-31|1200,1600,2045
+dune-part-three|CCC|Digital 2D|2026-12-31|1245,1915
+king-hindi|CCC|Digital 2D|2026-12-31|1545,2215
+king-hindi|HCM|Digital 2D|2026-12-24|0645,1045,2000
 avengers-doomsday|HCM|Dolby Atmos|2026-12-24|0700,1010,1315,1620,1925,2230
 avengers-doomsday|HCM|Digital 3D|2026-12-24|0715,1025,1225,1250,1330,1600,1635,1845,1905,1940,2150,2210,2245,2355
 dune-part-three|HCM|IMAX with Laser|2026-12-24|0900,1200,1500,1820,2120
 avengers-doomsday|HCM|Digital 2D|2026-12-24|0920,1535
 eda-re-sinhala|HCM|Digital 2D|2026-12-24|1000
-king-hindi|HCM|Digital 3D|2026-12-24|1045,2000
 ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-24|1445
 ekageyi-sokari-sinhala|HCM|Digital 3D|2026-12-24|1725
 avengers-doomsday|HCM|Dolby Atmos|2026-12-25|0605,0915,1230,1545,1900,2215
