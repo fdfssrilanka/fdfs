@@ -45,9 +45,7 @@
     "title": "King – கிங்",
     "language": "Tamil",
     "genres": [
-      "Action",
-      "Thriller",
-      "HIND"
+      "Thriller"
     ],
     "runtimeMin": 197,
     "certificate": "",
@@ -161,6 +159,31 @@
     "trailerUrl": "https://www.youtube.com/watch?v=irVNGjRFZGk"
   },
   {
+    "id": "scope-jumanji-open-world",
+    "slug": "jumanji-open-world",
+    "title": "Jumanji: Open World",
+    "language": "English",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "runtimeMin": 121,
+    "certificate": "",
+    "releaseDate": "2026-12-25",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
+    "cast": [
+      "Karen Gillan",
+      "Dwayne Johnson"
+    ],
+    "director": "Jake Kasdan",
+    "posterUrl": "/images/posters/jumanji-open-world.webp",
+    "backdropUrl": "/images/backdrops/jumanji-open-world.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs"
+  },
+  {
     "id": "scope-avengers-doomsday-tamil",
     "slug": "avengers-doomsday-tamil",
     "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday - Tamil)",
@@ -183,30 +206,6 @@
     "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
     "backdropUrl": "/images/backdrops/avengers-doomsday-tamil.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
-  },
-  {
-    "id": "scope-ekageyi-sokari-sinhala",
-    "slug": "ekageyi-sokari-sinhala",
-    "title": "Eka Geyi Sokari - එක ගෙයි සොකරි",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 110,
-    "certificate": "",
-    "releaseDate": "",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
-    "cast": [
-      "Akila Anthony",
-      "Sajitha Anuththara",
-      "Warnakulasooriya Udari"
-    ],
-    "director": "Jackson Anthony",
-    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
-    "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
     "id": "scope-king-hindi",
@@ -233,29 +232,28 @@
     "trailerUrl": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E"
   },
   {
-    "id": "scope-jumanji-open-world",
-    "slug": "jumanji-open-world",
-    "title": "Jumanji: Open World",
-    "language": "English",
+    "id": "scope-ekageyi-sokari-sinhala",
+    "slug": "ekageyi-sokari-sinhala",
+    "title": "Eka Geyi Sokari - එක ගෙයි සොකරි",
+    "language": "Sinhala",
     "genres": [
-      "Action",
-      "Adventure",
-      "Comedy"
+      "Drama"
     ],
-    "runtimeMin": 121,
+    "runtimeMin": 110,
     "certificate": "",
-    "releaseDate": "2026-12-25",
+    "releaseDate": "",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
+    "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
     "cast": [
-      "Karen Gillan",
-      "Dwayne Johnson"
+      "Akila Anthony",
+      "Sajitha Anuththara",
+      "Warnakulasooriya Udari"
     ],
-    "director": "Jake Kasdan",
-    "posterUrl": "/images/posters/jumanji-open-world.webp",
-    "backdropUrl": "/images/backdrops/jumanji-open-world.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs"
+    "director": "Jackson Anthony",
+    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
+    "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
     "id": "scope-irandu-vaanam-tamil",
@@ -388,18 +386,18 @@
     "trailerUrl": "https://www.youtube.com/watch?v=c1YVm3jHwGI"
   },
   {
-    "id": "jp-kotu",
-    "slug": "kotu",
-    "title": "Kotu : කොටු",
+    "id": "eap-kotu-sinhala",
+    "slug": "kotu-sinhala-eap",
+    "title": "Kotu",
     "language": "Sinhala",
     "genres": [
       "Drama",
       "Comedy",
       "Family"
     ],
-    "runtimeMin": 120,
-    "certificate": "R",
-    "releaseDate": "2026-11-19",
+    "runtimeMin": 108,
+    "certificate": "",
+    "releaseDate": "2026-11-13",
     "status": "now_showing",
     "featured": false,
     "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
@@ -410,9 +408,9 @@
       "Jayani Senanayake"
     ],
     "director": "Asanka Sayakkara",
-    "posterUrl": "/images/posters/kotu.webp",
-    "backdropUrl": "/images/backdrops/kotu.webp",
-    "trailerUrl": "https://youtu.be/CasqAl1jEG0?si=GZut-EqV4fLkEQqY"
+    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
   },
   {
     "id": "eap-the-mannar-local-tamil",
@@ -512,30 +510,6 @@
     "backdropUrl": "",
     "trailerUrl": "",
     "posterUrl": "/images/posters/naza-arabic.webp"
-  },
-  {
-    "slug": "sanda-dadayama-sinhala",
-    "title": "Sanda Dadayama",
-    "language": "Sinhala",
-    "genres": [
-      "Adventure",
-      "Drama"
-    ],
-    "runtimeMin": null,
-    "releaseDate": "2026-11-27",
-    "synopsis": "In the political upheaval of late 1980s Sri Lanka, bodies of young men turn up on moonlit roadsides, and the moon becomes a silent witness to a story of mystery and historical trauma.",
-    "cast": [
-      "Kaushalya Fernando",
-      "Mahendra Perera"
-    ],
-    "director": "Asoka Handagama",
-    "id": "bms-sanda-dadayama-sinhala",
-    "status": "now_showing",
-    "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/sanda-dadayama-sinhala.webp"
   },
   {
     "slug": "swapna-sundari-sinhala",

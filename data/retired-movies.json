@@ -1,16 +1,36 @@
 [
   {
-    "slug": "kotu-sinhala-eap",
-    "title": "Kotu",
+    "slug": "sanda-dadayama-sinhala",
+    "title": "Sanda Dadayama",
+    "language": "Sinhala",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-11-27",
+    "synopsis": "In the political upheaval of late 1980s Sri Lanka, bodies of young men turn up on moonlit roadsides, and the moon becomes a silent witness to a story of mystery and historical trauma.",
+    "cast": [
+      "Kaushalya Fernando",
+      "Mahendra Perera"
+    ],
+    "director": "Asoka Handagama",
+    "posterUrl": "/images/posters/sanda-dadayama-sinhala.webp",
+    "lastListed": "2026-12-25"
+  },
+  {
+    "slug": "kotu",
+    "title": "Kotu : කොටු",
     "language": "Sinhala",
     "genres": [
       "Drama",
       "Comedy",
       "Family"
     ],
-    "runtimeMin": 108,
-    "certificate": "",
-    "releaseDate": "2026-11-13",
+    "runtimeMin": 120,
+    "certificate": "R",
+    "releaseDate": "2026-11-19",
     "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
     "cast": [
       "Isuranga Jayakumara",
@@ -19,9 +39,9 @@
       "Jayani Senanayake"
     ],
     "director": "Asanka Sayakkara",
-    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
+    "posterUrl": "/images/posters/kotu.webp",
     "lastListed": "2026-12-24",
-    "successor": "kotu"
+    "successor": "kotu-sinhala-eap"
   },
   {
     "slug": "moon-walk-tamil-eap",
@@ -276,7 +296,7 @@
     "director": "Asanka Sayakkara",
     "posterUrl": "/images/posters/kotu-sinhala.webp",
     "lastListed": "2026-12-17",
-    "successor": "kotu"
+    "successor": "kotu-sinhala-eap"
   },
   {
     "slug": "maatrubhumi-hindi",
@@ -877,8 +897,7 @@
     ],
     "director": "Asoka Handagama",
     "posterUrl": "/images/posters/sanda-dadayama-2d-sinhala-eap.webp",
-    "lastListed": "2026-12-16",
-    "successor": "sanda-dadayama-sinhala"
+    "lastListed": "2026-12-16"
   },
   {
     "slug": "scene-tamil-eap",
