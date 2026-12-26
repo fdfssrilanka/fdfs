@@ -1,4 +1,4 @@
-SNAPSHOT 2026-12-25T01:36:04Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
+SNAPSHOT 2026-12-26T01:36:44Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
 MOVIES slug|genres|minutes|rating
 avengers-doomsday|Action/Adventure/Sci-Fi|151|
 jumanji-open-world|Action/Adventure/Comedy|121|
@@ -6,25 +6,12 @@ eda-re-sinhala|Drama|140|
 ekageyi-sokari-sinhala|Drama|110|
 dune-part-three|Action/Adventure|150|
 king-hindi|Action/Thriller|197|
-teardrop-nation-episodes-1-2|Documentary|159|
 teardrop-nation-episodes-3-4|Documentary|142|
-the-hunger-games-sunrise-on-the-reaping-1|Sci-Fi/Adventure|158|
+teardrop-nation-episodes-1-2|Documentary|159|
 avengers-doomsday-tamil|Action/Adventure|151|
+irandu-vaanam-tamil|Drama|140|
 king-tamil|Thriller|197|
 SESSIONS slug|cinema|experience|date|times(HHMM)
-avengers-doomsday|CCC|Dolby Atmos|2026-12-25|0600,1200,1750,2055,2359
-avengers-doomsday|CCC|Gold Class|2026-12-25|0615,1000,1300,1830,2130
-avengers-doomsday|CCC|Digital 2D|2026-12-25|0645,1000,1230,2200
-jumanji-open-world|CCC|Digital 3D|2026-12-25|0700,1220,1250,1840
-jumanji-open-world|CCC|Dolby Atmos|2026-12-25|0915,1515
-eda-re-sinhala|CCC|Digital 2D|2026-12-25|0930
-avengers-doomsday|CCC|Digital 3D|2026-12-25|0940,1500,1530,2120
-ekageyi-sokari-sinhala|CCC|Digital 2D|2026-12-25|0945,1620
-dune-part-three|CCC|Digital 2D|2026-12-25|1310,1810
-king-hindi|CCC|Digital 2D|2026-12-25|1545,1945,2115
-jumanji-open-world|CCC|Gold Class|2026-12-25|1600
-teardrop-nation-episodes-1-2|CCC|Digital 2D|2026-12-25|1900
-jumanji-open-world|CCC|Digital 2D|2026-12-25|2345
 avengers-doomsday|CCC|Dolby Atmos|2026-12-26|0600,1200,1750,2055,2359
 avengers-doomsday|CCC|Gold Class|2026-12-26|0615,1000,1300,1830,2130
 avengers-doomsday|CCC|Digital 2D|2026-12-26|0645,1000,1230,2225
@@ -101,102 +88,51 @@ dune-part-three|CCC|Digital 2D|2026-12-31|1245,1915
 king-hindi|CCC|Digital 2D|2026-12-31|1545,2215
 jumanji-open-world|CCC|Gold Class|2026-12-31|1600
 jumanji-open-world|CCC|Digital 2D|2026-12-31|1945,2230
-avengers-doomsday|HCM|Dolby Atmos|2026-12-25|0605,0915,1230,1545,1900,2215
-jumanji-open-world|HCM|Digital 3D|2026-12-25|0700,0940,1220,1500,1740,2030
-avengers-doomsday|HCM|Digital 2D|2026-12-25|0700,1010,1320,2220
-dune-part-three|HCM|IMAX with Laser|2026-12-25|0930,1230,1530,1830,2130
-avengers-doomsday|HCM|Digital 3D|2026-12-25|0930,1245,1600,1915,2225,2310
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-25|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-25|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-25|1630,1820,2030
 avengers-doomsday|HCM|Dolby Atmos|2026-12-26|0605,0915,1230,1545,1900,2215
-jumanji-open-world|HCM|Digital 3D|2026-12-26|0700,0940,1220,1500,1740,2030
-avengers-doomsday|HCM|Digital 2D|2026-12-26|0700,1010,1320,2220
-dune-part-three|HCM|IMAX with Laser|2026-12-26|0930,1230,1530,1830,2130
-avengers-doomsday|HCM|Digital 3D|2026-12-26|0930,1245,1600,1915,2225,2310
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-26|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-26|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-26|1630,1820,2030
 avengers-doomsday|HCM|Dolby Atmos|2026-12-27|0605,0920,1240,1600,1915,2240
-jumanji-open-world|HCM|Digital 3D|2026-12-27|0700,1220,1500,1740,2030
-avengers-doomsday|HCM|Digital 2D|2026-12-27|0700,1010,1320,2220
-dune-part-three|HCM|IMAX with Laser|2026-12-27|0930,1230,1530,1830,2130
-avengers-doomsday|HCM|Digital 3D|2026-12-27|0930,1245,1600,1915,2225,2310
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-27|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-27|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-27|1630,1820,2030
 avengers-doomsday|HCM|Dolby Atmos|2026-12-28|0700,1005,1310,1620,1930,2240
-avengers-doomsday|HCM|Digital 2D|2026-12-28|0715,1025,1335,2220
-jumanji-open-world|HCM|Digital 3D|2026-12-28|0745,1030,1310,1550,1840,2045
-dune-part-three|HCM|IMAX with Laser|2026-12-28|0930,1230,1530,1840,2140
-avengers-doomsday|HCM|Digital 3D|2026-12-28|0930,1245,1600,1925,2235
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-28|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-28|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-28|1645,1820,2130
 avengers-doomsday|HCM|Dolby Atmos|2026-12-29|0700,1005,1310,1620,1930,2240
-avengers-doomsday|HCM|Digital 2D|2026-12-29|0715,1025,1335,2215
-jumanji-open-world|HCM|Digital 3D|2026-12-29|0745,1030,1310,1550,1850,2045
-dune-part-three|HCM|IMAX with Laser|2026-12-29|0930,1230,1530,1830,2140
-avengers-doomsday|HCM|Digital 3D|2026-12-29|0930,1245,1600,1925,2235
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-29|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-29|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-29|1645,1820,2130
 avengers-doomsday|HCM|Dolby Atmos|2026-12-30|0700,1005,1310,1620,1930,2235
-avengers-doomsday|HCM|Digital 2D|2026-12-30|0715,1025,1335,2215
-jumanji-open-world|HCM|Digital 3D|2026-12-30|0745,1030,1310,1550,1840,2045
-dune-part-three|HCM|IMAX with Laser|2026-12-30|0930,1230,1530,1830,2130
-avengers-doomsday|HCM|Digital 3D|2026-12-30|0930,1245,1600,1915,2225
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-30|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-30|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-30|1645,1820,2130
 avengers-doomsday|HCM|Dolby Atmos|2026-12-31|0700,1005,1310,1620,1930,2235
-avengers-doomsday|HCM|Digital 2D|2026-12-31|0715,1025,1335,2215
-jumanji-open-world|HCM|Digital 3D|2026-12-31|0745,1030,1310,1550,1840,2045
-dune-part-three|HCM|IMAX with Laser|2026-12-31|0930,1230,1530,1830,2130
-avengers-doomsday|HCM|Digital 3D|2026-12-31|0930,1245,1600,1915,2225
-the-hunger-games-sunrise-on-the-reaping-1|HCM|Digital 2D|2026-12-31|0950
-ekageyi-sokari-sinhala|HCM|Digital 2D|2026-12-31|1300,1540
-king-hindi|HCM|Digital 2D|2026-12-31|1645,1820,2130
-jumanji-open-world|LIBERTY|Digital 3D|2026-12-25|0900,1130,1715
-avengers-doomsday|LIBERTY|Digital 3D|2026-12-25|0915,1400,1515,2000,2315
-avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-25|1215
-king-hindi|LIBERTY|Digital 2D|2026-12-25|2130
 jumanji-open-world|LIBERTY|Digital 3D|2026-12-26|0900,1130,1715
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-26|0915,1215
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-26|1400,1515,2000,2315
+irandu-vaanam-tamil|LIBERTY|Digital 2D|2026-12-26|1830
 king-hindi|LIBERTY|Digital 2D|2026-12-26|2130
 jumanji-open-world|LIBERTY|Digital 3D|2026-12-27|0900,1130,1715
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-27|0915,1215
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-27|1400,1515,2000,2315
+irandu-vaanam-tamil|LIBERTY|Digital 2D|2026-12-27|1830
 king-hindi|LIBERTY|Digital 2D|2026-12-27|2130
 jumanji-open-world|LIBERTY|Digital 3D|2026-12-28|0900,1130,1715
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-28|0915
 king-tamil|LIBERTY|Digital 2D|2026-12-28|1215
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-28|1400,1600,2000,2315
+irandu-vaanam-tamil|LIBERTY|Digital 2D|2026-12-28|1915
 king-hindi|LIBERTY|Digital 2D|2026-12-28|2215
 jumanji-open-world|LIBERTY|Digital 3D|2026-12-29|0900,1130,1715
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-29|0915
 king-tamil|LIBERTY|Digital 2D|2026-12-29|1215
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-29|1400,1600,2000,2315
+irandu-vaanam-tamil|LIBERTY|Digital 2D|2026-12-29|1915
 king-hindi|LIBERTY|Digital 2D|2026-12-29|2215
 jumanji-open-world|LIBERTY|Digital 3D|2026-12-30|0900,1130,1715
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-30|0915
 king-tamil|LIBERTY|Digital 2D|2026-12-30|1215
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-30|1400,1600,2000,2315
+irandu-vaanam-tamil|LIBERTY|Digital 2D|2026-12-30|1915
 king-hindi|LIBERTY|Digital 2D|2026-12-30|2215
 jumanji-open-world|LIBERTY|Digital 3D|2026-12-31|0900,1130,1715
 avengers-doomsday-tamil|LIBERTY|Digital 3D|2026-12-31|0915
 king-tamil|LIBERTY|Digital 2D|2026-12-31|1215
 avengers-doomsday|LIBERTY|Digital 3D|2026-12-31|1400,1600,2000,2315
+irandu-vaanam-tamil|LIBERTY|Digital 2D|2026-12-31|1915
 king-hindi|LIBERTY|Digital 2D|2026-12-31|2215
-avengers-doomsday|KIT|Digital 3D|2026-12-25|0700,1000,1530,1830
-jumanji-open-world|KIT|Digital 3D|2026-12-25|1300
-king-hindi|KIT|Digital 2D|2026-12-25|2130
-avengers-doomsday|KIT|Digital 3D|2026-12-26|0700,1000,1530,1830
-jumanji-open-world|KIT|Digital 3D|2026-12-26|1300
+jumanji-open-world|KIT|Digital 3D|2026-12-26|0730,1300
+avengers-doomsday|KIT|Digital 3D|2026-12-26|1000,1530,1830
 king-hindi|KIT|Digital 2D|2026-12-26|2130
-avengers-doomsday|KIT|Digital 3D|2026-12-27|0700,1000,1530,1830
-jumanji-open-world|KIT|Digital 3D|2026-12-27|1300
+jumanji-open-world|KIT|Digital 3D|2026-12-27|0730,1300
+avengers-doomsday|KIT|Digital 3D|2026-12-27|1000,1530,1830
 king-hindi|KIT|Digital 2D|2026-12-27|2130
 avengers-doomsday|KIT|Digital 3D|2026-12-28|1000,1530,1830
 jumanji-open-world|KIT|Digital 3D|2026-12-28|1300

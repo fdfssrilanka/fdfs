@@ -1,5 +1,25 @@
 [
   {
+    "slug": "coco-sinhala",
+    "title": "Coco",
+    "language": "Sinhala",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-11-27",
+    "synopsis": "A girl befriends a stray dog called Coco, and the bond between them grows into a warm story about compassion and looking after animals on the street.",
+    "cast": [
+      "Sanuthi Gayanga Herath",
+      "Senali Fonseka"
+    ],
+    "director": "",
+    "posterUrl": "/images/posters/coco-sinhala.webp",
+    "lastListed": "2026-12-26"
+  },
+  {
     "slug": "sanda-dadayama-sinhala",
     "title": "Sanda Dadayama",
     "language": "Sinhala",
@@ -592,8 +612,7 @@
     "cast": [],
     "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
     "posterUrl": "/images/posters/coco-a-wet-heart.webp",
-    "lastListed": "2026-12-16",
-    "successor": "coco-sinhala"
+    "lastListed": "2026-12-16"
   },
   {
     "slug": "cricket-sadu-sinhala-1999-eap",
