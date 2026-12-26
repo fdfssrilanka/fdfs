@@ -87,30 +87,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=u-GLAoXCnp4"
   },
   {
-    "id": "scope-the-hunger-games-sunrise-on-the-reaping-1",
-    "slug": "the-hunger-games-sunrise-on-the-reaping-1",
-    "title": "The Hunger Games: Sunrise On The Reaping",
-    "language": "English",
-    "genres": [
-      "Sci-Fi",
-      "Adventure"
-    ],
-    "runtimeMin": 158,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "cast": [
-      "Mckenna Grace",
-      "Jennifer Lawrence"
-    ],
-    "director": "Francis Lawrence",
-    "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping-1.webp",
-    "backdropUrl": "/images/backdrops/the-hunger-games-sunrise-on-the-reaping-1.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=lYXtL5TreOE"
-  },
-  {
     "id": "scope-dune-part-three",
     "slug": "dune-part-three",
     "title": "Dune: Part Three",
@@ -172,7 +148,7 @@
     "certificate": "",
     "releaseDate": "2026-12-25",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
     "cast": [
       "Karen Gillan",
@@ -653,60 +629,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
   },
   {
-    "id": "eap-the-mannar-local-tamil",
-    "slug": "the-mannar-local-tamil-eap",
-    "title": "The Mannar",
-    "language": "Tamil",
-    "genres": [
-      "Thriller",
-      "Drama",
-      "romantic"
-    ],
-    "runtimeMin": 110,
-    "certificate": "",
-    "releaseDate": "2026-12-18",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "The craving within a dead memory.....",
-    "cast": [
-      "Sanjaya Muramudali",
-      "Purvika Rasasinghem",
-      "Sugath Janaka"
-    ],
-    "director": "N. S. Thanapalasundaram",
-    "posterUrl": "/images/posters/the-mannar-local-tamil-eap.webp",
-    "backdropUrl": "/images/backdrops/the-mannar-local-tamil-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=gOtdh13G7IU"
-  },
-  {
-    "id": "eap-love-bite-tamil",
-    "slug": "love-bite-tamil-eap",
-    "title": "Love Bite",
-    "language": "Tamil",
-    "genres": [
-      "Zombie Horror",
-      "Comedy",
-      "Horror",
-      "Mystery"
-    ],
-    "runtimeMin": 143,
-    "certificate": "",
-    "releaseDate": "2026-12-18",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Everyday people get swept into bizarre supernatural chaos as eerie events and undead threats escalate, blending humor and horror in a wild fight for survival.",
-    "cast": [
-      "Motta Rajendran",
-      "Aparna Das",
-      "Santhanam",
-      "Bjorn Surrao"
-    ],
-    "director": "Selvin Raj Xavier",
-    "posterUrl": "/images/posters/love-bite-tamil-eap.webp",
-    "backdropUrl": "/images/backdrops/love-bite-tamil-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=k1tnE89PaxA"
-  },
-  {
     "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
     "title": "MaatruBhumi: May War Rest in Peace",
     "language": "Hindi",
@@ -750,6 +672,32 @@
     "backdropUrl": "",
     "trailerUrl": "",
     "posterUrl": "/images/posters/naza-arabic.webp"
+  },
+  {
+    "slug": "love-bite-tamil",
+    "title": "Love Bite",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-12-18",
+    "synopsis": "An ancient virus sets off a zombie outbreak in the village of Kadiyur, and two villagers join forces to protect their neighbours in this Tamil horror comedy.",
+    "cast": [
+      "Santhanam",
+      "Aparna Das",
+      "Mottai Rajendran"
+    ],
+    "director": "Selvin Raj Xavier",
+    "id": "bms-love-bite-tamil",
+    "status": "coming_soon",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/love-bite-tamil.webp"
   },
   {
     "slug": "swapna-sundari-sinhala",

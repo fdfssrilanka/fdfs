@@ -20,6 +20,73 @@
     "lastListed": "2026-12-26"
   },
   {
+    "slug": "love-bite-tamil-eap",
+    "title": "Love Bite",
+    "language": "Tamil",
+    "genres": [
+      "Zombie Horror",
+      "Comedy",
+      "Horror",
+      "Mystery"
+    ],
+    "runtimeMin": 143,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "synopsis": "Everyday people get swept into bizarre supernatural chaos as eerie events and undead threats escalate, blending humor and horror in a wild fight for survival.",
+    "cast": [
+      "Motta Rajendran",
+      "Aparna Das",
+      "Santhanam",
+      "Bjorn Surrao"
+    ],
+    "director": "Selvin Raj Xavier",
+    "posterUrl": "/images/posters/love-bite-tamil-eap.webp",
+    "lastListed": "2026-12-26",
+    "successor": "love-bite-tamil"
+  },
+  {
+    "slug": "the-hunger-games-sunrise-on-the-reaping-1",
+    "title": "The Hunger Games: Sunrise On The Reaping",
+    "language": "English",
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "runtimeMin": 158,
+    "certificate": "",
+    "releaseDate": "2026-11-20",
+    "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "cast": [
+      "Mckenna Grace",
+      "Jennifer Lawrence"
+    ],
+    "director": "Francis Lawrence",
+    "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping-1.webp",
+    "lastListed": "2026-12-26"
+  },
+  {
+    "slug": "the-mannar-local-tamil-eap",
+    "title": "The Mannar",
+    "language": "Tamil",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "romantic"
+    ],
+    "runtimeMin": 110,
+    "certificate": "",
+    "releaseDate": "2026-12-18",
+    "synopsis": "The craving within a dead memory.....",
+    "cast": [
+      "Sanjaya Muramudali",
+      "Purvika Rasasinghem",
+      "Sugath Janaka"
+    ],
+    "director": "N. S. Thanapalasundaram",
+    "posterUrl": "/images/posters/the-mannar-local-tamil-eap.webp",
+    "lastListed": "2026-12-26"
+  },
+  {
     "slug": "sanda-dadayama-sinhala",
     "title": "Sanda Dadayama",
     "language": "Sinhala",
@@ -194,7 +261,7 @@
     "director": "Selvin Raj Xavier",
     "posterUrl": "/images/posters/love-bite.webp",
     "lastListed": "2026-12-21",
-    "successor": "love-bite-tamil-eap"
+    "successor": "love-bite-tamil"
   },
   {
     "slug": "mr-bhaarath-eap",
@@ -214,29 +281,6 @@
     "director": "Niranjan",
     "posterUrl": "/images/posters/mr-bhaarath-eap.webp",
     "lastListed": "2026-12-21"
-  },
-  {
-    "slug": "love-bite-tamil",
-    "title": "Love Bite",
-    "language": "Tamil",
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Horror"
-    ],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-12-18",
-    "synopsis": "An ancient virus sets off a zombie outbreak in the village of Kadiyur, and two villagers join forces to protect their neighbours in this Tamil horror comedy.",
-    "cast": [
-      "Santhanam",
-      "Aparna Das",
-      "Mottai Rajendran"
-    ],
-    "director": "Selvin Raj Xavier",
-    "posterUrl": "/images/posters/love-bite-tamil.webp",
-    "lastListed": "2026-12-18",
-    "successor": "love-bite-tamil-eap"
   },
   {
     "slug": "maya-bonchi-sinhala-eap",
@@ -1567,8 +1611,7 @@
     ],
     "director": "Francis Lawrence",
     "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping.webp",
-    "lastListed": "2026-11-05",
-    "successor": "the-hunger-games-sunrise-on-the-reaping-1"
+    "lastListed": "2026-11-05"
   },
   {
     "slug": "the-odyssey",

@@ -1,15 +1,5 @@
 [
   {
-    "movieId": "eap-the-mannar-local-tamil",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/the-mannar-local-tamil"
-  },
-  {
-    "movieId": "eap-love-bite-tamil",
-    "cinemaId": "eap",
-    "bookingUrl": "https://eapmovies.com/movies/love-bite-tamil"
-  },
-  {
     "movieId": "scope-eda-re-sinhala",
     "cinemaId": "lite",
     "bookingUrl": "https://www.litecinemas.lk/movies/eda-raa"
