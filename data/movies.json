@@ -626,6 +626,54 @@
     "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
   },
   {
+    "id": "jp-coco-a-wet-heart",
+    "slug": "coco-a-wet-heart",
+    "title": "COCO : කොකො",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "live animals"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-11-24",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "The story centers on a touching bond between a young girl and a street dog named Coco, highlighting love, compassion, pain, hope, and people's responsibility toward animals.",
+    "cast": [],
+    "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
+    "posterUrl": "/images/posters/coco-a-wet-heart.webp",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
+  },
+  {
+    "id": "jp-ramayana-3d-hindi",
+    "slug": "ramayana-3d-hindi",
+    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Epic",
+      "Fantasy"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "2026-11-07",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
+    "cast": [
+      "Sai Pallavi",
+      "Ranbir Kapoor",
+      "Yash"
+    ],
+    "director": "Nitesh Tiwari",
+    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
+  },
+  {
     "id": "eap-kotu-sinhala",
     "slug": "kotu-sinhala-eap",
     "title": "Kotu",
@@ -722,29 +770,6 @@
     "backdropUrl": "",
     "trailerUrl": "",
     "posterUrl": "/images/posters/love-bite-tamil.webp"
-  },
-  {
-    "slug": "swapna-sundari-sinhala",
-    "title": "Swapna Sundari",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": null,
-    "releaseDate": "2026-10-30",
-    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
-    "cast": [
-      "Niranjani Shanmugaraja",
-      "Kajanan Kailainathan"
-    ],
-    "director": "Mathavan Maheswaran",
-    "id": "bms-swapna-sundari-sinhala",
-    "status": "now_showing",
-    "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp"
   },
   {
     "slug": "zero-ad-the-birth-of-christ",

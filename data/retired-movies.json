@@ -1,5 +1,24 @@
 [
   {
+    "slug": "swapna-sundari-sinhala",
+    "title": "Swapna Sundari",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-10-30",
+    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
+    "cast": [
+      "Niranjani Shanmugaraja",
+      "Kajanan Kailainathan"
+    ],
+    "director": "Mathavan Maheswaran",
+    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp",
+    "lastListed": "2026-12-27"
+  },
+  {
     "slug": "coco-sinhala",
     "title": "Coco",
     "language": "Sinhala",
@@ -17,7 +36,8 @@
     ],
     "director": "",
     "posterUrl": "/images/posters/coco-sinhala.webp",
-    "lastListed": "2026-12-26"
+    "lastListed": "2026-12-26",
+    "successor": "coco-a-wet-heart"
   },
   {
     "slug": "love-bite-tamil-eap",
@@ -438,7 +458,8 @@
     ],
     "director": "Nitesh Tiwari",
     "posterUrl": "/images/posters/ramayana-rise-of-a-legend-hindi.webp",
-    "lastListed": "2026-12-17"
+    "lastListed": "2026-12-17",
+    "successor": "ramayana-3d-hindi"
   },
   {
     "slug": "ramayana-rise-of-a-legend-tamil",
@@ -481,8 +502,7 @@
     ],
     "director": "Mathavan Maheswaran",
     "posterUrl": "/images/posters/swapna-sundari-sinhala-eap.webp",
-    "lastListed": "2026-12-17",
-    "successor": "swapna-sundari-sinhala"
+    "lastListed": "2026-12-17"
   },
   {
     "slug": "the-further-mis-adventures-of-cliff-booth",
@@ -619,23 +639,6 @@
     ],
     "director": "Nelson Dilipkumar",
     "posterUrl": "/images/posters/ayu-sinhala-1809-eap.webp",
-    "lastListed": "2026-12-16"
-  },
-  {
-    "slug": "coco-a-wet-heart",
-    "title": "COCO : කොකො",
-    "language": "Sinhala",
-    "genres": [
-      "Drama",
-      "live animals"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-11-24",
-    "synopsis": "The story centers on a touching bond between a young girl and a street dog named Coco, highlighting love, compassion, pain, hope, and people's responsibility toward animals.",
-    "cast": [],
-    "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
-    "posterUrl": "/images/posters/coco-a-wet-heart.webp",
     "lastListed": "2026-12-16"
   },
   {

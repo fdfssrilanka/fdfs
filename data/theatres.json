@@ -27,7 +27,7 @@
       "AC"
     ],
     "priceFrom": 1200,
-    "priceTo": 3300,
+    "priceTo": 3100,
     "priceAsOf": "2026-12-27"
   },
   {
@@ -85,7 +85,7 @@
       "AC"
     ],
     "priceFrom": 650,
-    "priceTo": 700,
+    "priceTo": 650,
     "priceAsOf": "2026-12-27"
   },
   {
@@ -112,7 +112,7 @@
       "AC"
     ],
     "priceFrom": 600,
-    "priceTo": 650,
+    "priceTo": 600,
     "priceAsOf": "2026-12-27"
   },
   {
@@ -712,7 +712,7 @@
   },
   {
     "id": "nfc-ritz-borella",
-    "cinemaId": "bms",
+    "cinemaId": "nfc",
     "slug": "ritz-borella",
     "name": "Ritz Borella",
     "city": "Colombo",
@@ -728,14 +728,11 @@
     ],
     "phone": "+94112695384",
     "details": "1 screen · A/C · digital (E-Cinema)",
+    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ],
-    "priceFrom": 600,
-    "priceTo": 600,
-    "priceAsOf": "2026-12-27",
-    "confirmed": true
+    ]
   },
   {
     "id": "nfc-rio-colombo",
@@ -1141,7 +1138,7 @@
       "AC"
     ],
     "priceFrom": 800,
-    "priceTo": 1500,
+    "priceTo": 1100,
     "priceAsOf": "2026-12-27",
     "confirmed": true
   },
@@ -1409,7 +1406,7 @@
   },
   {
     "id": "nfc-prasanna-lite",
-    "cinemaId": "bms",
+    "cinemaId": "nfc",
     "slug": "prasanna-lite",
     "name": "Prasanna Lite",
     "city": "Gampaha",
@@ -1425,14 +1422,11 @@
     ],
     "phone": "+94778233521",
     "details": "1 screen · A/C · digital (E-Cinema)",
+    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ],
-    "priceFrom": 550,
-    "priceTo": 550,
-    "priceAsOf": "2026-12-27",
-    "confirmed": true
+    ]
   },
   {
     "id": "nfc-city-cinema-gampaha",
@@ -3046,7 +3040,7 @@
     "phone": "",
     "confirmed": true,
     "priceFrom": 450,
-    "priceTo": 450,
+    "priceTo": 550,
     "priceAsOf": "2026-12-27"
   },
   {
