@@ -45,26 +45,6 @@
     "successor": "love-bite-tamil"
   },
   {
-    "slug": "the-hunger-games-sunrise-on-the-reaping-1",
-    "title": "The Hunger Games: Sunrise On The Reaping",
-    "language": "English",
-    "genres": [
-      "Sci-Fi",
-      "Adventure"
-    ],
-    "runtimeMin": 158,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "cast": [
-      "Mckenna Grace",
-      "Jennifer Lawrence"
-    ],
-    "director": "Francis Lawrence",
-    "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping-1.webp",
-    "lastListed": "2026-12-26"
-  },
-  {
     "slug": "the-mannar-local-tamil-eap",
     "title": "The Mannar",
     "language": "Tamil",
@@ -1611,7 +1591,8 @@
     ],
     "director": "Francis Lawrence",
     "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping.webp",
-    "lastListed": "2026-11-05"
+    "lastListed": "2026-11-05",
+    "successor": "the-hunger-games-sunrise-on-the-reaping-1"
   },
   {
     "slug": "the-odyssey",
