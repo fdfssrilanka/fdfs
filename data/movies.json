@@ -279,6 +279,37 @@
     "trailerUrl": ""
   },
   {
+    "id": "scope-suriya-arana-sinhala",
+    "slug": "suriya-arana-sinhala",
+    "title": "Suriya Arana - සූරිය අරණ",
+    "language": "Sinhala",
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "runtimeMin": 108,
+    "certificate": "",
+    "releaseDate": "2027-01-21",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "In a remote village, a young novice monk and a hunter's son become friends in secret.",
+    "cast": [
+      "Jackson Anthony",
+      "Jayalath Manoratne",
+      "Sajitha Anuththara",
+      "Dasun Madushanka",
+      "Duleeka Marapana",
+      "G.R. Perera",
+      "Jayani Senanayake",
+      "Giriraj Kaushalya",
+      "D.B. Gangodathenna"
+    ],
+    "director": "Somaratne Dissanayake",
+    "posterUrl": "/images/posters/suriya-arana-sinhala.webp",
+    "backdropUrl": "/images/backdrops/suriya-arana-sinhala.webp",
+    "trailerUrl": ""
+  },
+  {
     "id": "scope-the-angry-birds-movie-3",
     "slug": "the-angry-birds-movie-3",
     "title": "The Angry Birds Movie 3",
@@ -374,34 +405,6 @@
     "posterUrl": "/images/posters/the-beekeeper-2.webp",
     "backdropUrl": "/images/backdrops/the-beekeeper-2.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=5HK3wimDxBI"
-  },
-  {
-    "id": "scope-suriya-arana-sinhala",
-    "slug": "suriya-arana-sinhala",
-    "title": "Suriya Arana - සූරිය අරණ",
-    "language": "Sinhala",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2027-01-21",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "In a remote village, a young novice monk and a hunter's son become friends in secret.",
-    "cast": [
-      "Jackson Anthony",
-      "Jayalath Manoratne",
-      "Sajitha Anuththara",
-      "Dasun Madushanka",
-      "Duleeka Marapana",
-      "G.R. Perera",
-      "Jayani Senanayake",
-      "Giriraj Kaushalya",
-      "D.B. Gangodathenna"
-    ],
-    "director": "Somaratne Dissanayake",
-    "posterUrl": "/images/posters/suriya-arana-sinhala.webp",
-    "backdropUrl": "/images/backdrops/suriya-arana-sinhala.webp",
-    "trailerUrl": ""
   },
   {
     "id": "scope-the-rescue",
