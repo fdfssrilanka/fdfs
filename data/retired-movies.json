@@ -1,5 +1,28 @@
 [
   {
+    "slug": "moonwalk",
+    "title": "Moonwalk",
+    "language": "Tamil",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "runtimeMin": 121,
+    "certificate": "",
+    "releaseDate": "2026-12-22",
+    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
+    "cast": [
+      "A.R. Rahman",
+      "Prabhu Deva",
+      "Yogi Babu"
+    ],
+    "director": "Manoj NS",
+    "posterUrl": "/images/posters/moonwalk.webp",
+    "lastListed": "2026-12-28",
+    "successor": "moon-walk-tamil-eap"
+  },
+  {
     "slug": "swapna-sundari-sinhala",
     "title": "Swapna Sundari",
     "language": "Sinhala",
@@ -129,29 +152,6 @@
     "posterUrl": "/images/posters/kotu.webp",
     "lastListed": "2026-12-24",
     "successor": "kotu-sinhala-eap"
-  },
-  {
-    "slug": "moon-walk-tamil-eap",
-    "title": "Moon Walk",
-    "language": "Tamil",
-    "genres": [
-      "Drama",
-      "Comedy",
-      "Family"
-    ],
-    "runtimeMin": 133,
-    "certificate": "",
-    "releaseDate": "2026-12-24",
-    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
-    "cast": [
-      "Prabhu Deva",
-      "A.R. Rahman",
-      "Yogi Babu"
-    ],
-    "director": "Manoj NS",
-    "posterUrl": "/images/posters/moon-walk-tamil-eap.webp",
-    "lastListed": "2026-12-24",
-    "successor": "moonwalk"
   },
   {
     "slug": "arivu-eap",

@@ -574,32 +574,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=82MhKZHNFhg"
   },
   {
-    "id": "jp-moonwalk",
-    "slug": "moonwalk",
-    "title": "Moonwalk",
-    "language": "Tamil",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Family"
-    ],
-    "runtimeMin": 121,
-    "certificate": "",
-    "releaseDate": "2026-12-22",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
-    "cast": [
-      "A.R. Rahman",
-      "Prabhu Deva",
-      "Yogi Babu"
-    ],
-    "director": "Manoj NS",
-    "posterUrl": "/images/posters/moonwalk.webp",
-    "backdropUrl": "/images/backdrops/moonwalk.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=c1YVm3jHwGI"
-  },
-  {
     "id": "jp-thagappan",
     "slug": "thagappan",
     "title": "Thagappan : தகப்பன்",
@@ -699,6 +673,32 @@
     "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
     "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
+  },
+  {
+    "id": "eap-moon-walk-tamil",
+    "slug": "moon-walk-tamil-eap",
+    "title": "Moon Walk",
+    "language": "Tamil",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Family"
+    ],
+    "runtimeMin": 133,
+    "certificate": "",
+    "releaseDate": "2026-12-24",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Moonwalk is a family comedy starring Prabhudeva, Yogi Babu, and Arjun Ashokan. With music by A.R. Rahman, it marks his acting debut and a 30-year reunion with Prabhudeva. A wholesome mix of dance and humor for audiences of all ages.",
+    "cast": [
+      "Prabhu Deva",
+      "A.R. Rahman",
+      "Yogi Babu"
+    ],
+    "director": "Manoj NS",
+    "posterUrl": "/images/posters/moon-walk-tamil-eap.webp",
+    "backdropUrl": "/images/backdrops/moon-walk-tamil-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=c1YVm3jHwGI"
   },
   {
     "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
