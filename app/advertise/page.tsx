@@ -14,6 +14,8 @@ const SPACES = [
   {
     n: 1,
     name: "Top banner",
+    week: "2,500",
+    month: "7,500",
     rows: [
       ["Where", "At the very top of every page"],
       ["Seen on", "Phones, tablets and computers"],
@@ -23,6 +25,8 @@ const SPACES = [
   {
     n: 2,
     name: "Side box",
+    week: "1,000",
+    month: "3,000",
     rows: [
       ["Where", "Beside every film page and cinema page. It stays in view as the page scrolls."],
       ["Seen on", "Computers and large tablets (screens 1024 px wide and up)"],
@@ -41,7 +45,7 @@ const WHO = ["Cinemas and film distributors", "Restaurants and cafés", "Malls a
 
 const STEPS = [
   { title: "Tell us what to promote", text: "Email us your brand, the space you want and the dates." },
-  { title: "We confirm and quote", text: "We check the space is free and send you the price." },
+  { title: "We confirm and quote", text: "We check the space is free and confirm the dates and price." },
   { title: "Send your image", text: "Send it at the exact size, with the page it should open. It goes live on the agreed date." },
 ];
 
@@ -107,12 +111,12 @@ export default function Advertise() {
           </div>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {SPACES.map((s) => (
-              <div key={s.n} className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
+              <div key={s.n} className="flex flex-col rounded-2xl border border-line bg-surface p-5 sm:p-6">
                 <h3 className="flex items-center gap-3 text-lg font-bold">
                   <span className="flex size-8 items-center justify-center rounded-full bg-accent font-display text-xl text-accent-ink">{s.n}</span>
                   {s.name}
                 </h3>
-                <dl className="mt-4 space-y-3 text-sm">
+                <dl className="mb-5 mt-4 space-y-3 text-sm">
                   {s.rows.map(([k, v]) => (
                     <div key={k}>
                       <dt className="text-xs font-bold uppercase tracking-wider text-muted">{k}</dt>
@@ -120,9 +124,14 @@ export default function Advertise() {
                     </div>
                   ))}
                 </dl>
+                <div className="mt-auto flex flex-wrap items-baseline gap-x-6 gap-y-1 border-t border-line pt-4">
+                  <p><span className="font-display text-3xl">Rs. {s.week}</span> <span className="text-sm text-muted">a week</span></p>
+                  <p><span className="font-display text-3xl">Rs. {s.month}</span> <span className="text-sm text-muted">a month</span></p>
+                </div>
               </div>
             ))}
           </div>
+          <p className="mt-4 text-sm text-muted">Launch prices in Sri Lankan rupees. They may rise as the audience grows.</p>
         </section>
 
         <section aria-labelledby="audience" className="border-t border-line py-14">
@@ -176,7 +185,7 @@ export default function Advertise() {
           <section aria-labelledby="contact" className="border-t border-line py-14">
             <h2 id="contact" className="font-display text-4xl uppercase sm:text-5xl">Ready to start?</h2>
             <p className="mt-3 max-w-2xl text-muted">
-              Write to <a href={mail} className="text-link underline underline-offset-2">{ADVERTISE_EMAIL}</a> with your brand, the space you want and your dates. Prices are on request.
+              Write to <a href={mail} className="text-link underline underline-offset-2">{ADVERTISE_EMAIL}</a> with your brand, the space you want and your dates. Prices are listed above.
             </p>
             <a href={mail} className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-full bg-link2 px-6 text-sm font-bold text-white hover:brightness-110">
               <Mail className="size-4" aria-hidden /> Email us
