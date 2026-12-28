@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import LegalPage, { Contact, H2 } from "@/components/LegalPage";
-import { accountsEnabled } from "@/lib/accounts/config";
+import { accountsShown } from "@/lib/accounts/config";
 import { GTM_ID } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -29,7 +29,7 @@ const ACCOUNT_COOKIES = [
 ];
 
 export default function Cookies() {
-  const accounts = accountsEnabled();
+  const accounts = accountsShown();
   return (
     <LegalPage title="Cookie policy" current="/cookies" toc={TOC}>
       <p>This page lists the cookies and similar browser storage used on fdfs.lk, so you know what is on your device and how to remove it.</p>

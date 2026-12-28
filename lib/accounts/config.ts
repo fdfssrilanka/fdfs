@@ -7,6 +7,14 @@
  */
 export const accountsEnabled = () => !!process.env.DATABASE_URL && (process.env.AUTH_SECRET?.length ?? 0) >= 32;
 
+/**
+ * Whether the pages that are built ahead of time (header, saved-film prompts, privacy and cookie text) show accounts.
+ * On Cloudflare the two secrets above exist only while the site runs, not while it is built, so those pages cannot see them.
+ * Set NEXT_PUBLIC_ACCOUNTS=on as a build variable (it is not a secret) to show accounts there. The sign-in pages and the
+ * server calls still check accountsEnabled() themselves, so nothing works until the secrets are really set.
+ */
+export const accountsShown = () => accountsEnabled() || process.env.NEXT_PUBLIC_ACCOUNTS === "on";
+
 /** Signed, httpOnly session cookie. */
 export const SESSION_COOKIE = "fdfs_member";
 /** Readable "a session probably exists" marker, so signed-out visitors never trigger a request to the server. */

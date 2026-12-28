@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import LegalPage, { Contact, H2 } from "@/components/LegalPage";
-import { accountsEnabled } from "@/lib/accounts/config";
+import { accountsShown } from "@/lib/accounts/config";
 import { GTM_ID } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ const TOC = [
 ];
 
 export default function Privacy() {
-  const accounts = accountsEnabled();
+  const accounts = accountsShown();
   return (
     <LegalPage title="Privacy policy" current="/privacy" toc={accounts ? [...TOC.slice(0, 4), { id: "account", label: "Accounts" }, ...TOC.slice(4)] : TOC}>
       <p>This policy explains what fdfs.lk (&ldquo;we&rdquo;, &ldquo;us&rdquo;) does with information when you use the website. We keep it to the minimum needed to show you cinemas and showtimes.</p>
