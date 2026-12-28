@@ -46,6 +46,11 @@ export default function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; 
       </label>
       {/* Hidden from people and screen readers; automated sign-up scripts tend to fill it in. */}
       {up && <input name="website" type="text" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0 opacity-0" />}
+      {!up && (
+        <p className="-mt-2 text-right text-sm">
+          <Link href="/account/forgot" className="font-semibold text-ink underline hover:text-accent">Forgot your password?</Link>
+        </p>
+      )}
       {error && <p role="alert" className="text-sm font-semibold text-accent">{error}</p>}
       <button disabled={busy} className="min-h-11 w-full bg-accent px-4 text-sm font-extrabold text-accent-ink disabled:opacity-60">
         {busy ? (up ? "Creating your account…" : "Signing in…") : up ? "Create account" : "Sign in"}

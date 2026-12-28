@@ -56,7 +56,9 @@ const cookieBase = { secure: process.env.NODE_ENV === "production", sameSite: "l
  * so the signed payload also carries the member's name and email (`n`, `em`). `m` and `e` are unchanged.
  */
 export async function startSession(member: Member) {
-  const payload = Buffer.from(JSON.stringify({ m: member.id, e: Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400, em: member.email, n: member.name })).toString("base64url");
+  const now = Math.floor(Date.now() / 1000);
+  // `i`: when it was issued, so a password change can end every sign-in made before it (see getMember).
+  const payload = Buffer.from(JSON.stringify({ m: member.id, e: now + SESSION_DAYS * 86400, i: now, em: member.email, n: member.name })).toString("base64url");
   const jar = await cookies();
   const domain = cookieDomain();
   jar.set(SESSION_COOKIE, `${payload}.${sign(payload)}`, { ...cookieBase, httpOnly: true, domain });
@@ -70,7 +72,10 @@ export async function endSession() {
   for (const name of [SESSION_COOKIE, HINT_COOKIE]) jar.set(name, "", { ...cookieBase, maxAge: 0, domain });
 }
 
-/** The signed-in member, or null. The row is read on every call, so deleting an account ends its sessions at once. */
+/**
+ * The signed-in member, or null. The row is read on every call, so deleting an account ends its sessions at once, and so does a
+ * password reset: a cookie issued before the password last changed no longer counts.
+ */
 export async function getMember(): Promise<Member | null> {
   const raw = (await cookies()).get(SESSION_COOKIE)?.value;
   if (!raw) return null;
@@ -79,12 +84,21 @@ export async function getMember(): Promise<Member | null> {
   const want = Buffer.from(sign(payload));
   const got = Buffer.from(sig);
   if (want.length !== got.length || !timingSafeEqual(want, got)) return null;
-  let data: { m?: unknown; e?: unknown };
+  let data: { m?: unknown; e?: unknown; i?: unknown };
   try {
     data = JSON.parse(Buffer.from(payload, "base64url").toString());
   } catch {
     return null;
   }
   if (!Number.isInteger(data.m) || typeof data.e !== "number" || data.e < Date.now() / 1000) return null;
-  return (await query<Member>("SELECT id, email, name FROM members WHERE id = $1", [data.m]))[0] ?? null;
+  // A cookie from before `i` existed was issued SESSION_DAYS before it runs out.
+  const issued = typeof data.i === "number" ? data.i : data.e - SESSION_DAYS * 86400;
+  return (
+    (
+      await query<Member>(
+        "SELECT id, email, name FROM members WHERE id = $1 AND (password_changed_at IS NULL OR date_trunc('second', password_changed_at) <= to_timestamp($2))",
+        [data.m, issued],
+      )
+    )[0] ?? null
+  );
 }

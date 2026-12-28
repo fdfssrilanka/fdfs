@@ -51,7 +51,9 @@ export async function verifyPassword(password: string, stored: string): Promise<
 }
 
 export async function startSession(userId: number) {
-  const payload = b64(enc.encode(JSON.stringify({ uid: userId, exp: Math.floor(Date.now() / 1000) + MAX_AGE })));
+  const now = Math.floor(Date.now() / 1000);
+  // `iat`: when it was issued, so a password change ends every sign-in made before it (see getSession).
+  const payload = b64(enc.encode(JSON.stringify({ uid: userId, exp: now + MAX_AGE, iat: now })));
   (await cookies()).set(COOKIE, `${payload}.${await hmac(payload)}`, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
@@ -71,15 +73,22 @@ export async function getSession(): Promise<Session | null> {
   if (!raw) return null;
   const [payload, sig] = raw.split(".");
   if (!payload || !sig || (await hmac(payload)) !== sig) return null;
-  let data: { uid: number; exp: number };
+  let data: { uid: number; exp: number; iat?: number };
   try {
     data = JSON.parse(new TextDecoder().decode(unb64(payload)));
   } catch {
     return null;
   }
   if (!data.uid || data.exp < Date.now() / 1000) return null;
-  const u = await one<{ id: number; email: string; name: string; role: "admin" | "owner"; disabled: number }>("SELECT id, email, name, role, disabled FROM users WHERE id = ?", data.uid);
+  type Row = { id: number; email: string; name: string; role: "admin" | "owner"; disabled: number; password_changed_at?: string | null };
+  // Until migration 0002 is applied to the live database the column does not exist yet; sign-ins then work as before.
+  const u = await one<Row>("SELECT id, email, name, role, disabled, password_changed_at FROM users WHERE id = ?", data.uid).catch(() =>
+    one<Row>("SELECT id, email, name, role, disabled FROM users WHERE id = ?", data.uid),
+  );
   if (!u || u.disabled) return null;
+  // datetime('now') is UTC "YYYY-MM-DD HH:MM:SS". A cookie from before `iat` existed was issued MAX_AGE before it runs out.
+  const issued = data.iat ?? data.exp - MAX_AGE;
+  if (u.password_changed_at && Date.parse(`${u.password_changed_at.replace(" ", "T")}Z`) / 1000 > issued) return null;
   return { id: u.id, email: u.email, name: u.name, role: u.role };
 }
 

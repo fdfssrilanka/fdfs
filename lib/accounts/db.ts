@@ -35,6 +35,17 @@ CREATE TABLE IF NOT EXISTS member_login_attempts (
   ok BOOLEAN NOT NULL
 );
 CREATE INDEX IF NOT EXISTS member_login_attempts_email_ts ON member_login_attempts (email, ts);
+-- "Forgot password": one-use links for an hour; only the SHA-256 of the link's token is kept.
+ALTER TABLE members ADD COLUMN IF NOT EXISTS password_changed_at TIMESTAMPTZ;
+CREATE TABLE IF NOT EXISTS member_password_resets (
+  id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  member_id INTEGER NOT NULL REFERENCES members(id) ON DELETE CASCADE,
+  token_hash TEXT NOT NULL UNIQUE,
+  expires_at TIMESTAMPTZ NOT NULL,
+  used_at TIMESTAMPTZ,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS member_password_resets_member ON member_password_resets (member_id, created_at);
 `;
 
 async function ensureSchema() {

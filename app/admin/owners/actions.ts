@@ -57,7 +57,10 @@ export async function resetPassword(form: FormData) {
   const uid = Number(form.get("user"));
   const password = String(form.get("password") ?? "");
   if (password.length < 10) return;
-  await exec("UPDATE users SET password_hash = ? WHERE id = ?", await hashPassword(password), uid);
+  // Signs the owner out everywhere too (getSession refuses cookies from before the change).
+  const hash = await hashPassword(password);
+  // Falls back to the plain update until migration 0002 (password_changed_at) is applied to the live database.
+  await exec("UPDATE users SET password_hash = ?, password_changed_at = datetime('now') WHERE id = ?", hash, uid).catch(() => exec("UPDATE users SET password_hash = ? WHERE id = ?", hash, uid));
   await audit(admin, "owner.password_reset", `user ${uid}`);
   refresh();
 }

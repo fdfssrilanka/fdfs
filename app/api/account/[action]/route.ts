@@ -1,4 +1,4 @@
-import { deleteAccount, signIn, signOut, signUp, type FormState } from "@/lib/accounts/flows";
+import { deleteAccount, forgotPassword, resetPassword, signIn, signOut, signUp, type FormState } from "@/lib/accounts/flows";
 
 export const dynamic = "force-dynamic";
 
@@ -7,6 +7,8 @@ const ACTIONS: Record<string, (body: Record<string, unknown>) => Promise<FormSta
   "sign-in": signIn,
   "sign-out": signOut,
   delete: deleteAccount,
+  forgot: forgotPassword,
+  reset: resetPassword,
 };
 
 /**
