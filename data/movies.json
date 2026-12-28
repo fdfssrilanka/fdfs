@@ -1,139 +1,5 @@
 [
   {
-    "id": "scope-teardrop-nation-episodes-1-2",
-    "slug": "teardrop-nation-episodes-1-2",
-    "title": "TEARDROP NATION - EPISODES 1 & 2",
-    "language": "English",
-    "genres": [
-      "Documentary"
-    ],
-    "runtimeMin": 159,
-    "certificate": "",
-    "releaseDate": "2026-10-23",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "The Seeds We Sow Discover how three decades of class, caste, and institutional discrimination following independence fractured Sri Lankan society and ignited parallel youth revolutionary movements across the island. The Trigger Explore the volatile political flashpoints, rising authoritarianism, and deadly consolidation of power that ultimately triggered the devastating First Eelam War.",
-    "cast": [],
-    "director": "",
-    "posterUrl": "/images/posters/teardrop-nation-episodes-1-2.webp",
-    "backdropUrl": "/images/backdrops/teardrop-nation-episodes-1-2.webp",
-    "trailerUrl": ""
-  },
-  {
-    "id": "scope-teardrop-nation-episodes-3-4",
-    "slug": "teardrop-nation-episodes-3-4",
-    "title": "TEARDROP NATION - EPISODES 3 & 4",
-    "language": "English",
-    "genres": [
-      "Documentary"
-    ],
-    "runtimeMin": 142,
-    "certificate": "",
-    "releaseDate": "2026-12-31",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A Battle for Peace Experience one of the nation's bloodiest eras as the state battles dual insurgencies amidst failed international peace accords, mass disappearances, and a hidden toll on the Muslim community. The final episode traces Sri Lanka’s turbulent journey through the Third and Fourth Eelam Wars, exposing the devastating human cost of conflict and the fractures within both sides. It questions whether anyone truly won and whether lasting peace has been achieved.",
-    "cast": [],
-    "director": "",
-    "posterUrl": "/images/posters/teardrop-nation-episodes-3-4.webp",
-    "backdropUrl": "/images/backdrops/teardrop-nation-episodes-3-4.webp",
-    "trailerUrl": ""
-  },
-  {
-    "id": "scope-king-tamil",
-    "slug": "king-tamil",
-    "title": "King – கிங்",
-    "language": "Tamil",
-    "genres": [
-      "Thriller"
-    ],
-    "runtimeMin": 197,
-    "certificate": "",
-    "releaseDate": "2026-12-24",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship",
-    "cast": [
-      "Shah Rukh Khan"
-    ],
-    "director": "Siddharth Anand",
-    "posterUrl": "/images/posters/king-tamil.webp",
-    "backdropUrl": "/images/backdrops/king-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=58Db4zncZ-Y"
-  },
-  {
-    "id": "scope-eda-re-sinhala",
-    "slug": "eda-re-sinhala",
-    "title": "Eda Re - එදා රෑ",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 140,
-    "certificate": "",
-    "releaseDate": "2026-09-18",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "Eda Raa (One Voice, Million Hearts) is a highly anticipated 2026 Sri Lankan Sinhala biographical drama film that chronicles the life, true-to-life struggles, and enduring musical legacy of the legendary vocalist Milton Mallawarachchi.",
-    "cast": [
-      "Roshan Ravindra",
-      "Nethmi Roshel Rogers",
-      "Senali Fonseka",
-      "Sheshadrie Priyasad"
-    ],
-    "director": "Aruna Jayawardane",
-    "posterUrl": "/images/posters/eda-re-sinhala.webp",
-    "backdropUrl": "/images/backdrops/eda-re-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=u-GLAoXCnp4"
-  },
-  {
-    "id": "scope-the-hunger-games-sunrise-on-the-reaping-1",
-    "slug": "the-hunger-games-sunrise-on-the-reaping-1",
-    "title": "The Hunger Games: Sunrise On The Reaping",
-    "language": "English",
-    "genres": [
-      "Sci-Fi",
-      "Adventure"
-    ],
-    "runtimeMin": 158,
-    "certificate": "",
-    "releaseDate": "2026-11-20",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "cast": [
-      "Mckenna Grace",
-      "Jennifer Lawrence"
-    ],
-    "director": "Francis Lawrence",
-    "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping-1.webp",
-    "backdropUrl": "/images/backdrops/the-hunger-games-sunrise-on-the-reaping-1.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=lYXtL5TreOE"
-  },
-  {
-    "id": "scope-dune-part-three",
-    "slug": "dune-part-three",
-    "title": "Dune: Part Three",
-    "language": "English",
-    "genres": [
-      "Action",
-      "Adventure"
-    ],
-    "runtimeMin": 150,
-    "certificate": "",
-    "releaseDate": "2026-12-17",
-    "status": "now_showing",
-    "featured": true,
-    "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
-    "cast": [
-      "Florence Pugh"
-    ],
-    "director": "Denis Villeneuve",
-    "posterUrl": "/images/posters/dune-part-three.webp",
-    "backdropUrl": "/images/backdrops/dune-part-three.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
-  },
-  {
     "id": "scope-avengers-doomsday",
     "slug": "avengers-doomsday",
     "title": "Avengers: Doomsday",
@@ -172,7 +38,7 @@
     "certificate": "",
     "releaseDate": "2026-12-25",
     "status": "now_showing",
-    "featured": false,
+    "featured": true,
     "synopsis": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
     "cast": [
       "Karen Gillan",
@@ -184,28 +50,100 @@
     "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs"
   },
   {
-    "id": "scope-avengers-doomsday-tamil",
-    "slug": "avengers-doomsday-tamil",
-    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday - Tamil)",
-    "language": "Tamil",
+    "id": "scope-dune-part-three",
+    "slug": "dune-part-three",
+    "title": "Dune: Part Three",
+    "language": "English",
     "genres": [
       "Action",
       "Adventure"
     ],
-    "runtimeMin": 151,
+    "runtimeMin": 150,
     "certificate": "",
     "releaseDate": "2026-12-17",
     "status": "now_showing",
-    "featured": false,
-    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+    "featured": true,
+    "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
     "cast": [
-      "Robert Downey Jr.",
-      "Pedro Pascal"
+      "Florence Pugh"
     ],
-    "director": "Anthony Russo",
-    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
-    "backdropUrl": "/images/backdrops/avengers-doomsday-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
+    "director": "Denis Villeneuve",
+    "posterUrl": "/images/posters/dune-part-three.webp",
+    "backdropUrl": "/images/backdrops/dune-part-three.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=NdvqHc56lE0"
+  },
+  {
+    "id": "scope-the-hunger-games-sunrise-on-the-reaping-1",
+    "slug": "the-hunger-games-sunrise-on-the-reaping-1",
+    "title": "The Hunger Games: Sunrise On The Reaping",
+    "language": "English",
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "runtimeMin": 158,
+    "certificate": "",
+    "releaseDate": "2026-11-20",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "cast": [
+      "Mckenna Grace",
+      "Jennifer Lawrence"
+    ],
+    "director": "Francis Lawrence",
+    "posterUrl": "/images/posters/the-hunger-games-sunrise-on-the-reaping-1.webp",
+    "backdropUrl": "/images/backdrops/the-hunger-games-sunrise-on-the-reaping-1.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=lYXtL5TreOE"
+  },
+  {
+    "id": "scope-ekageyi-sokari-sinhala",
+    "slug": "ekageyi-sokari-sinhala",
+    "title": "Eka Geyi Sokari - එක ගෙයි සොකරි",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 110,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
+    "cast": [
+      "Akila Anthony",
+      "Sajitha Anuththara",
+      "Warnakulasooriya Udari"
+    ],
+    "director": "Jackson Anthony",
+    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
+    "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
+  },
+  {
+    "id": "scope-eda-re-sinhala",
+    "slug": "eda-re-sinhala",
+    "title": "Eda Re - එදා රෑ",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 140,
+    "certificate": "",
+    "releaseDate": "2026-09-18",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Eda Raa (One Voice, Million Hearts) is a highly anticipated 2026 Sri Lankan Sinhala biographical drama film that chronicles the life, true-to-life struggles, and enduring musical legacy of the legendary vocalist Milton Mallawarachchi.",
+    "cast": [
+      "Roshan Ravindra",
+      "Nethmi Roshel Rogers",
+      "Senali Fonseka",
+      "Sheshadrie Priyasad"
+    ],
+    "director": "Aruna Jayawardane",
+    "posterUrl": "/images/posters/eda-re-sinhala.webp",
+    "backdropUrl": "/images/backdrops/eda-re-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=u-GLAoXCnp4"
   },
   {
     "id": "scope-king-hindi",
@@ -232,30 +170,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E"
   },
   {
-    "id": "scope-ekageyi-sokari-sinhala",
-    "slug": "ekageyi-sokari-sinhala",
-    "title": "Eka Geyi Sokari - එක ගෙයි සොකරි",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 110,
-    "certificate": "",
-    "releaseDate": "",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
-    "cast": [
-      "Akila Anthony",
-      "Sajitha Anuththara",
-      "Warnakulasooriya Udari"
-    ],
-    "director": "Jackson Anthony",
-    "posterUrl": "/images/posters/ekageyi-sokari-sinhala.webp",
-    "backdropUrl": "/images/backdrops/ekageyi-sokari-sinhala.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
-  },
-  {
     "id": "scope-irandu-vaanam-tamil",
     "slug": "irandu-vaanam-tamil",
     "title": "Irandu Vaanam",
@@ -279,94 +193,89 @@
     "trailerUrl": "https://www.youtube.com/watch?v=elf-RA_WuOM"
   },
   {
-    "id": "scope-ice-age-boiling-point",
-    "slug": "ice-age-boiling-point",
-    "title": "Ice Age: Boiling Point",
-    "language": "English",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2027-02-05",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "Manny, Sid, Diego, Ellie, Scrat and the rest of the herd head into unknown parts of the perilous Lost World, where dinosaurs and rivers of lava stand in their way.",
-    "cast": [
-      "Ray Romano",
-      "John Leguizamo",
-      "Denis Leary",
-      "Simon Pegg",
-      "Queen Latifah",
-      "Ashley Park",
-      "Adam Devine",
-      "Coco Jones",
-      "Josh Peck",
-      "Vincent Tong",
-      "Chris Wedge",
-      "Kari Wahlgren",
-      "Dee Bradley Baker",
-      "Eduardo Franco",
-      "James Austin Johnson"
+    "id": "scope-avengers-doomsday-tamil",
+    "slug": "avengers-doomsday-tamil",
+    "title": "அவெஞ்சர்ஸ்: டூம்ஸ்டே (Avengers: Doomsday - Tamil)",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Adventure"
     ],
-    "director": "John C. Donkin",
-    "posterUrl": "/images/posters/ice-age-boiling-point.webp",
-    "backdropUrl": "/images/backdrops/ice-age-boiling-point.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=e67Qtn_3hkc"
+    "runtimeMin": 151,
+    "certificate": "",
+    "releaseDate": "2026-12-17",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+    "cast": [
+      "Robert Downey Jr.",
+      "Pedro Pascal"
+    ],
+    "director": "Anthony Russo",
+    "posterUrl": "/images/posters/avengers-doomsday-tamil.webp",
+    "backdropUrl": "/images/backdrops/avengers-doomsday-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=bWDGKRdiVZc"
   },
   {
-    "id": "scope-narnia-the-magicians-nephew",
-    "slug": "narnia-the-magicians-nephew",
-    "title": "NARNIA: THE MAGICIAN'S NEPHEW",
-    "language": "English",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2027-02-12",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "Two children find a forest of pools, each one a doorway to another world. In a ruined city they awaken a merciless queen, and by mistake she follows them back to London.",
-    "cast": [
-      "David McKenna",
-      "Beatrice Campbell",
-      "Emma Mackey",
-      "Carey Mulligan",
-      "Ciarán Hinds",
-      "Daniel Craig",
-      "Meryl Streep",
-      "Kobna Holdbrook-Smith",
-      "Denise Gough",
-      "Susan Wokoma"
+    "id": "scope-king-tamil",
+    "slug": "king-tamil",
+    "title": "King – கிங்",
+    "language": "Tamil",
+    "genres": [
+      "Thriller"
     ],
-    "director": "Greta Gerwig",
-    "posterUrl": "/images/posters/narnia-the-magicians-nephew.webp",
-    "backdropUrl": "/images/backdrops/narnia-the-magicians-nephew.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=UKudfKgUrfY"
+    "runtimeMin": 197,
+    "certificate": "",
+    "releaseDate": "2026-12-24",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship",
+    "cast": [
+      "Shah Rukh Khan"
+    ],
+    "director": "Siddharth Anand",
+    "posterUrl": "/images/posters/king-tamil.webp",
+    "backdropUrl": "/images/backdrops/king-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=58Db4zncZ-Y"
   },
   {
-    "id": "scope-suriya-arana-sinhala",
-    "slug": "suriya-arana-sinhala",
-    "title": "Suriya Arana - සූරිය අරණ",
-    "language": "Sinhala",
-    "genres": [],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2027-12-21",
-    "status": "coming_soon",
-    "featured": false,
-    "synopsis": "In a remote village, a young novice monk and a hunter's son become friends in secret.",
-    "cast": [
-      "Jackson Anthony",
-      "Jayalath Manoratne",
-      "Sajitha Anuththara",
-      "Dasun Madushanka",
-      "Duleeka Marapana",
-      "G.R. Perera",
-      "Jayani Senanayake",
-      "Giriraj Kaushalya",
-      "D.B. Gangodathenna"
+    "id": "scope-teardrop-nation-episodes-1-2",
+    "slug": "teardrop-nation-episodes-1-2",
+    "title": "TEARDROP NATION - EPISODES 1 & 2",
+    "language": "English",
+    "genres": [
+      "Documentary"
     ],
-    "director": "Somaratne Dissanayake",
-    "posterUrl": "/images/posters/suriya-arana-sinhala.webp",
-    "backdropUrl": "/images/backdrops/suriya-arana-sinhala.webp",
+    "runtimeMin": 159,
+    "certificate": "",
+    "releaseDate": "2026-10-23",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "The Seeds We Sow Discover how three decades of class, caste, and institutional discrimination following independence fractured Sri Lankan society and ignited parallel youth revolutionary movements across the island. The Trigger Explore the volatile political flashpoints, rising authoritarianism, and deadly consolidation of power that ultimately triggered the devastating First Eelam War.",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/teardrop-nation-episodes-1-2.webp",
+    "backdropUrl": "/images/backdrops/teardrop-nation-episodes-1-2.webp",
+    "trailerUrl": ""
+  },
+  {
+    "id": "scope-teardrop-nation-episodes-3-4",
+    "slug": "teardrop-nation-episodes-3-4",
+    "title": "TEARDROP NATION - EPISODES 3 & 4",
+    "language": "English",
+    "genres": [
+      "Documentary"
+    ],
+    "runtimeMin": 142,
+    "certificate": "",
+    "releaseDate": "2026-12-31",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A Battle for Peace Experience one of the nation's bloodiest eras as the state battles dual insurgencies amidst failed international peace accords, mass disappearances, and a hidden toll on the Muslim community. The final episode traces Sri Lanka’s turbulent journey through the Third and Fourth Eelam Wars, exposing the devastating human cost of conflict and the fractures within both sides. It questions whether anyone truly won and whether lasting peace has been achieved.",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/teardrop-nation-episodes-3-4.webp",
+    "backdropUrl": "/images/backdrops/teardrop-nation-episodes-3-4.webp",
     "trailerUrl": ""
   },
   {
@@ -440,6 +349,61 @@
     "trailerUrl": "https://www.youtube.com/watch?v=HnWvg90lQt8"
   },
   {
+    "id": "scope-the-beekeeper-2",
+    "slug": "the-beekeeper-2",
+    "title": "The Beekeeper 2",
+    "language": "English",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2027-01-15",
+    "status": "coming_soon",
+    "featured": false,
+    "synopsis": "Adam Clay, once a government assassin and now a hunted man, keeps up his campaign against the people who did him wrong.",
+    "cast": [
+      "Jason Statham",
+      "Pom Klementieff",
+      "Jeremy Irons",
+      "Emmy Raver-Lampman",
+      "Bobby Naderi",
+      "Jemma Redgrave",
+      "Yara Shahidi",
+      "Adam Copeland"
+    ],
+    "director": "Timo Tjahjanto",
+    "posterUrl": "/images/posters/the-beekeeper-2.webp",
+    "backdropUrl": "/images/backdrops/the-beekeeper-2.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=5HK3wimDxBI"
+  },
+  {
+    "id": "scope-suriya-arana-sinhala",
+    "slug": "suriya-arana-sinhala",
+    "title": "Suriya Arana - සූරිය අරණ",
+    "language": "Sinhala",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2027-01-21",
+    "status": "coming_soon",
+    "featured": false,
+    "synopsis": "In a remote village, a young novice monk and a hunter's son become friends in secret.",
+    "cast": [
+      "Jackson Anthony",
+      "Jayalath Manoratne",
+      "Sajitha Anuththara",
+      "Dasun Madushanka",
+      "Duleeka Marapana",
+      "G.R. Perera",
+      "Jayani Senanayake",
+      "Giriraj Kaushalya",
+      "D.B. Gangodathenna"
+    ],
+    "director": "Somaratne Dissanayake",
+    "posterUrl": "/images/posters/suriya-arana-sinhala.webp",
+    "backdropUrl": "/images/backdrops/suriya-arana-sinhala.webp",
+    "trailerUrl": ""
+  },
+  {
     "id": "scope-the-rescue",
     "slug": "the-rescue",
     "title": "The Rescue",
@@ -468,6 +432,40 @@
     "trailerUrl": "https://www.youtube.com/watch?v=nzNYomSd5Ls"
   },
   {
+    "id": "scope-ice-age-boiling-point",
+    "slug": "ice-age-boiling-point",
+    "title": "Ice Age: Boiling Point",
+    "language": "English",
+    "genres": [],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2027-02-05",
+    "status": "coming_soon",
+    "featured": false,
+    "synopsis": "Manny, Sid, Diego, Ellie, Scrat and the rest of the herd head into unknown parts of the perilous Lost World, where dinosaurs and rivers of lava stand in their way.",
+    "cast": [
+      "Ray Romano",
+      "John Leguizamo",
+      "Denis Leary",
+      "Simon Pegg",
+      "Queen Latifah",
+      "Ashley Park",
+      "Adam Devine",
+      "Coco Jones",
+      "Josh Peck",
+      "Vincent Tong",
+      "Chris Wedge",
+      "Kari Wahlgren",
+      "Dee Bradley Baker",
+      "Eduardo Franco",
+      "James Austin Johnson"
+    ],
+    "director": "John C. Donkin",
+    "posterUrl": "/images/posters/ice-age-boiling-point.webp",
+    "backdropUrl": "/images/backdrops/ice-age-boiling-point.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=e67Qtn_3hkc"
+  },
+  {
     "id": "scope-karoshi",
     "slug": "karoshi",
     "title": "Karoshi",
@@ -494,31 +492,33 @@
     "trailerUrl": "https://www.youtube.com/watch?v=kFaq56Xp_Z8"
   },
   {
-    "id": "scope-the-beekeeper-2",
-    "slug": "the-beekeeper-2",
-    "title": "The Beekeeper 2",
+    "id": "scope-narnia-the-magicians-nephew",
+    "slug": "narnia-the-magicians-nephew",
+    "title": "NARNIA: THE MAGICIAN'S NEPHEW",
     "language": "English",
     "genres": [],
     "runtimeMin": null,
     "certificate": "",
-    "releaseDate": "2027-01-15",
+    "releaseDate": "2027-02-12",
     "status": "coming_soon",
     "featured": false,
-    "synopsis": "Adam Clay, once a government assassin and now a hunted man, keeps up his campaign against the people who did him wrong.",
+    "synopsis": "Two children find a forest of pools, each one a doorway to another world. In a ruined city they awaken a merciless queen, and by mistake she follows them back to London.",
     "cast": [
-      "Jason Statham",
-      "Pom Klementieff",
-      "Jeremy Irons",
-      "Emmy Raver-Lampman",
-      "Bobby Naderi",
-      "Jemma Redgrave",
-      "Yara Shahidi",
-      "Adam Copeland"
+      "David McKenna",
+      "Beatrice Campbell",
+      "Emma Mackey",
+      "Carey Mulligan",
+      "Ciarán Hinds",
+      "Daniel Craig",
+      "Meryl Streep",
+      "Kobna Holdbrook-Smith",
+      "Denise Gough",
+      "Susan Wokoma"
     ],
-    "director": "Timo Tjahjanto",
-    "posterUrl": "/images/posters/the-beekeeper-2.webp",
-    "backdropUrl": "/images/backdrops/the-beekeeper-2.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=5HK3wimDxBI"
+    "director": "Greta Gerwig",
+    "posterUrl": "/images/posters/narnia-the-magicians-nephew.webp",
+    "backdropUrl": "/images/backdrops/narnia-the-magicians-nephew.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=UKudfKgUrfY"
   },
   {
     "id": "jp-ekagei-solaris",
