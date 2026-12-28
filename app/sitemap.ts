@@ -28,6 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/book-movie-tickets", 0.7, false),
     u("/cinema-contact-numbers", 0.5, false),
     u("/about", 0.3, false),
+    u("/advertise", 0.3, false),
     u("/terms", 0.2, false),
     u("/privacy", 0.2, false),
     u("/cookies", 0.2, false),

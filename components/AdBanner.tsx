@@ -25,7 +25,7 @@ function DummyAd() {
         <span className="block truncate font-display text-xl uppercase text-accent md:text-3xl">Your brand on the big screen</span>
         <span className="block truncate text-[11px] text-ink/80 md:text-sm">Reach moviegoers across Sri Lanka with fdfs.lk</span>
       </span>
-      <Link href="/about" className="shrink-0 rounded-full bg-accent px-3 py-1.5 text-[11px] font-bold text-accent-ink md:px-5 md:py-2.5 md:text-sm">Advertise</Link>
+      <Link href="/advertise" className="shrink-0 rounded-full bg-accent px-3 py-1.5 text-[11px] font-bold text-accent-ink md:px-5 md:py-2.5 md:text-sm">Advertise</Link>
     </div>
   );
 }

@@ -31,7 +31,7 @@ export default function AdSquare() {
             <span className="flex size-14 items-center justify-center rounded-full bg-accent text-accent-ink"><Megaphone className="size-7" aria-hidden /></span>
             <span className="font-display text-3xl uppercase leading-none text-accent">Your brand on the big screen</span>
             <span className="text-sm text-ink/80">Reach moviegoers across Sri Lanka</span>
-            <Link href="/about" className="rounded-full bg-accent px-5 py-2 text-sm font-bold text-accent-ink">Advertise</Link>
+            <Link href="/advertise" className="rounded-full bg-accent px-5 py-2 text-sm font-bold text-accent-ink">Advertise</Link>
           </div>
         )}
       </div>
