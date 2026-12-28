@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 45
     env:
       TZ: Asia/Colombo
+      # Cinemas on book.fdfs.lk: their showtimes come from it, not from their own sites (empty: off). See sync-booking.yml.
+      BOOKING_FEED_URL: ${{ vars.BOOKING_FEED_URL }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       NEXT_PUBLIC_ADSENSE_CLIENT: ${{ vars.NEXT_PUBLIC_ADSENSE_CLIENT }}

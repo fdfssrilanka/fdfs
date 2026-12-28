@@ -1,7 +1,6 @@
-import { mkdir, writeFile, access, readFile } from "node:fs/promises";
+import { mkdir, writeFile, readFile } from "node:fs/promises";
 import path from "node:path";
-import { download } from "./lib/http";
-import { ensureSmallPoster, toWebp } from "./lib/images";
+import { localImage } from "./lib/images";
 import * as scope from "./scrapers/scope";
 import * as eap from "./scrapers/eap";
 import * as pvr from "./scrapers/pvr";
@@ -12,6 +11,7 @@ import * as nfc from "./scrapers/nfc";
 import * as lite from "./scrapers/lite";
 import { deriveSpecs } from "./lib/specs";
 import * as bms from "./scrapers/bookmyshow";
+import * as platform from "./scrapers/platform";
 import * as tt from "./scrapers/taktikbook";
 import * as offersScraper from "./scrapers/offers";
 import * as dialus from "./scrapers/dialus";
@@ -24,34 +24,6 @@ import { todayInColombo } from "../lib/format";
 import type { Movie, RetiredMovie, Showtime } from "../lib/types";
 
 const DATA = path.join(process.cwd(), "data");
-const IMG = path.join(process.cwd(), "public", "images");
-const exists = (p: string) => access(p).then(() => true, () => false);
-
-/** Download artwork once, then keep a resized WebP copy under /public/images. */
-async function localImage(url: string, dir: "posters" | "backdrops" | "offers", slug: string): Promise<string> {
-  const webp = path.join(IMG, dir, `${slug}.webp`);
-  if (!url) {
-    // The source gave no artwork this time (the film dropped off its "now showing" page but still has sessions,
-    // or the image was rejected). Keep the copy we already downloaded instead of blanking the film's poster.
-    if (!(await exists(webp))) return "";
-    if (dir === "posters") await ensureSmallPoster(webp);
-    return `/images/${dir}/${slug}.webp`;
-  }
-  if (dir === "posters" && (await exists(webp))) await ensureSmallPoster(webp);
-  if (!(await exists(webp))) {
-    await mkdir(path.dirname(webp), { recursive: true });
-    const ext = path.extname(new URL(url).pathname).toLowerCase() || ".jpg";
-    const raw = path.join(IMG, dir, `${slug}${ext}`);
-    if (!(await download(url, raw))) return console.warn("image failed", url), "";
-    try {
-      await toWebp(raw, dir);
-    } catch (err) {
-      console.warn("image convert failed", url, (err as Error).message);
-      return "";
-    }
-  }
-  return `/images/${dir}/${slug}.webp`;
-}
 
 async function main() {
   const [s, e, j, t, n] = [await scope.scrape(), await eap.scrape(), await jp.scrape(), await tm.scrape(), await nfc.scrape()];
@@ -161,7 +133,14 @@ async function main() {
   const allTheatres = deriveSpecs(lite.applyLite([...theatres, ...n.theatres]));
   const b = bms.applyBms(allTheatres, showtimes, movies);
   console.log(`BookMyShow snapshot: ${b.added} showtimes at ${b.theatresWith} theatres (${b.skippedHasOwnTimes} already have their own times, ${b.extended} sessions added after their last date); no page for: ${b.unmatchedMovies.join(", ")}`);
-  // Films only BookMyShow lists arrive with a poster URL on BookMyShow; keep a resized WebP copy like every other poster.
+  // Cinemas that keep their programme on the booking platform: their showtimes come from it, not from their own sites. Only when BOOKING_FEED_URL is set.
+  const feed = await platform.loadFeed();
+  if (feed) {
+    const p = platform.applyPlatform(showtimes, allTheatres, movies, feed);
+    console.log(`booking platform: ${p.listed} showtimes from it at ${p.theatres.length} theatres (${p.replaced} from their own sites dropped), ${p.newFilms.length} films added, ${p.unmatched} not matched (theatres: ${p.theatres.join(", ") || "none"})`);
+  }
+
+  // Films only BookMyShow or the booking platform lists arrive with a poster web address; keep a resized WebP copy like every other poster.
   for (const m of movies) if (/^https?:/.test(m.posterUrl)) m.posterUrl = await localImage(m.posterUrl, "posters", m.slug);
 
   const movieIds = new Set(movies.map((movie) => movie.id));

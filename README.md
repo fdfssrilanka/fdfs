@@ -35,6 +35,14 @@ Runs the scrapers in `scripts/scrapers/` (Scope, JP Cineplex, EAP and Ticketmast
 
 To add a cinema, write a scraper in `scripts/scrapers/<chain>.ts` returning `cinema`, `theatres`, `movies` and `showtimes` (or `listings`), and register it in `scripts/update-data.ts`. Read `robots.txt` first, keep the 1 s delay in `scripts/lib/http.ts`.
 
+### Booking platform sync (book.fdfs.lk)
+
+Cinemas that sell tickets through the booking platform (the separate `fdfs-book` project) keep their programme there. With the
+repository variable `BOOKING_FEED_URL` set (e.g. `https://book.fdfs.lk/api/feed/fdfs`), their showtimes on fdfs.lk come only from
+the platform: the daily refresh and the hourly `npm run update-platform` (`.github/workflows/sync-booking.yml`) drop what was read
+from their own sites and list the platform's shows, with Book links, adding any film only the platform has. Every other cinema is
+unchanged. Unset: off. The platform reads this repository's `data/` folder every hour in the other direction.
+
 ## Deploy to Cloudflare
 
 ```bash

@@ -1,0 +1,67 @@
+name: Sync with the booking platform
+
+# Every hour: cinemas that keep their programme on book.fdfs.lk get exactly the shows listed there (scripts/update-platform.ts).
+# No cinema website is read. Commits only when something changed; each commit redeploys the site like the daily refresh.
+# Off until the repository variable BOOKING_FEED_URL is set (Settings → Secrets and variables → Actions → Variables),
+# e.g. https://book.fdfs.lk/api/feed/fdfs.
+
+on:
+  schedule:
+    - cron: "15 * * * *" # every hour at :15
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-showtimes # never at the same time as the daily refresh: both write the same files
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: vars.BOOKING_FEED_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Colombo
+      BOOKING_FEED_URL: ${{ vars.BOOKING_FEED_URL }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      NEXT_PUBLIC_ADSENSE_CLIENT: ${{ vars.NEXT_PUBLIC_ADSENSE_CLIENT }}
+      NEXT_PUBLIC_ADSENSE_SLOT_TOP: ${{ vars.NEXT_PUBLIC_ADSENSE_SLOT_TOP }}
+      NEXT_PUBLIC_ADSENSE_SLOT_SQUARE: ${{ vars.NEXT_PUBLIC_ADSENSE_SLOT_SQUARE }}
+      NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.NEXT_PUBLIC_CONTACT_EMAIL }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Read the booking platform's shows
+        run: npm run update-platform
+
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          git add data public/showtimes.csv public/images
+          if git diff --cached --quiet; then
+            echo "No changes this hour."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "fdfs-bot"
+          git config user.email "fdfs-bot@users.noreply.github.com"
+          git commit -m "Booking platform sync $(date '+%F %H:%M')"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Only needed if Cloudflare is NOT already auto-deploying from GitHub (same as the daily refresh).
+      - name: Deploy to Cloudflare
+        if: steps.commit.outputs.changed == 'true' && env.CLOUDFLARE_API_TOKEN != ''
+        run: npm run deploy

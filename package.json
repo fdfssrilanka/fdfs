@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "update-data": "tsx scripts/update-data.ts",
+    "update-platform": "tsx scripts/update-platform.ts",
     "db:migrate": "wrangler d1 migrations apply fdfs-db --local",
     "db:migrate:remote": "wrangler d1 migrations apply fdfs-db --remote",
     "db:seed-admin": "tsx scripts/seed-admin.ts",
