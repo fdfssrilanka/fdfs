@@ -715,14 +715,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-hcm",
     "date": "2026-12-29",
-    "time": "07:00",
-    "format": "Dolby Atmos",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2026-12-29",
     "time": "10:05",
     "format": "Dolby Atmos",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"

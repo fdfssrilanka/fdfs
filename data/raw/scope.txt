@@ -1,4 +1,4 @@
-SNAPSHOT 2026-12-28T19:46:17Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
+SNAPSHOT 2026-12-29T01:36:35Z scopecinemas.com (/movies/<slug>/showtimes sessionList, read in a normal browser session because the plain HTTP request is challenged by Cloudflare)
 MOVIES slug|genres|minutes|rating
 avengers-doomsday|Action/Adventure/Sci-Fi|151|
 jumanji-open-world|Action/Adventure/Comedy|121|
