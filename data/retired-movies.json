@@ -1,5 +1,73 @@
 [
   {
+    "slug": "maya-bonchi",
+    "title": "මායා බෝංචි | Maya Bonchi",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "Family",
+      "Adventure"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-12-25",
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi.webp",
+    "lastListed": "2026-12-29",
+    "successor": "maya-bonchi-sinhala"
+  },
+  {
+    "slug": "ramayana-3d-hindi",
+    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Epic",
+      "Fantasy"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "2026-11-07",
+    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
+    "cast": [
+      "Sai Pallavi",
+      "Ranbir Kapoor",
+      "Yash"
+    ],
+    "director": "Nitesh Tiwari",
+    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
+    "lastListed": "2026-12-29"
+  },
+  {
+    "slug": "thagappan",
+    "title": "Thagappan : தகப்பன்",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Drama",
+      "Family"
+    ],
+    "runtimeMin": 122,
+    "certificate": "",
+    "releaseDate": "2026-12-24",
+    "synopsis": "Set against the backdrop of Madurai, the story centers on the emotional bond between a father and his son",
+    "cast": [
+      "Jiiva",
+      "Rajisha Vijayan",
+      "Aruldoss"
+    ],
+    "director": "Ra. Venkat",
+    "posterUrl": "/images/posters/thagappan.webp",
+    "lastListed": "2026-12-29",
+    "successor": "thagappan-tamil"
+  },
+  {
     "slug": "moonwalk",
     "title": "Moonwalk",
     "language": "Tamil",
@@ -21,25 +89,6 @@
     "posterUrl": "/images/posters/moonwalk.webp",
     "lastListed": "2026-12-28",
     "successor": "moon-walk-tamil-eap"
-  },
-  {
-    "slug": "swapna-sundari-sinhala",
-    "title": "Swapna Sundari",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": null,
-    "certificate": "",
-    "releaseDate": "2026-10-30",
-    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
-    "cast": [
-      "Niranjani Shanmugaraja",
-      "Kajanan Kailainathan"
-    ],
-    "director": "Mathavan Maheswaran",
-    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp",
-    "lastListed": "2026-12-27"
   },
   {
     "slug": "coco-sinhala",
@@ -214,7 +263,7 @@
     "director": "Ra. Venkat",
     "posterUrl": "/images/posters/thagappan-tamil-eap.webp",
     "lastListed": "2026-12-23",
-    "successor": "thagappan"
+    "successor": "thagappan-tamil"
   },
   {
     "slug": "annamalai-eap",
@@ -301,7 +350,7 @@
     "director": "Palitha Perera",
     "posterUrl": "/images/posters/maya-bonchi-sinhala-eap.webp",
     "lastListed": "2026-12-18",
-    "successor": "maya-bonchi"
+    "successor": "maya-bonchi-sinhala"
   },
   {
     "slug": "ebenezer",
@@ -382,26 +431,6 @@
     "lastListed": "2026-12-17"
   },
   {
-    "slug": "maya-bonchi-sinhala",
-    "title": "Maya Bonchi - මායා බෝංචි",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-12-04",
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
-    "lastListed": "2026-12-17",
-    "successor": "maya-bonchi"
-  },
-  {
     "slug": "mr-bhaarath-tamil",
     "title": "Mr Bhaarath",
     "language": "Tamil",
@@ -458,28 +487,6 @@
     ],
     "director": "Nitesh Tiwari",
     "posterUrl": "/images/posters/ramayana-rise-of-a-legend-hindi.webp",
-    "lastListed": "2026-12-17",
-    "successor": "ramayana-3d-hindi"
-  },
-  {
-    "slug": "ramayana-rise-of-a-legend-tamil",
-    "title": "Ramayana: Rise Of A Legend",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-06",
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "cast": [
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
     "lastListed": "2026-12-17"
   },
   {
@@ -502,7 +509,8 @@
     ],
     "director": "Mathavan Maheswaran",
     "posterUrl": "/images/posters/swapna-sundari-sinhala-eap.webp",
-    "lastListed": "2026-12-17"
+    "lastListed": "2026-12-17",
+    "successor": "swapna-sundari-sinhala"
   },
   {
     "slug": "the-further-mis-adventures-of-cliff-booth",

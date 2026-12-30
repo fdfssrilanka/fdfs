@@ -397,5 +397,37 @@
     ],
     "director": "",
     "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/coco-et00006248-24-11-2026-09-13-19.jpg"
+  },
+  {
+    "bms": "kuwanna",
+    "slug": "kuwanna-sinhala",
+    "title": "Kuwanna",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2027-01-01",
+    "status": "coming_soon",
+    "synopsis": "A Sinhala-language drama with screenings in Sri Lanka from 1 January 2027. No plot details have been published yet.",
+    "cast": [],
+    "director": "",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/kuwanna-et00006279-29-12-2026-04-02-36.jpg"
+  },
+  {
+    "bms": "doctor-bass",
+    "slug": "doctor-bass-sinhala",
+    "title": "Doctor Bass",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2027-01-01",
+    "status": "coming_soon",
+    "synopsis": "A Sinhala-language drama with screenings in Sri Lanka from 1 January 2027. No plot details have been published yet.",
+    "cast": [],
+    "director": "",
+    "posterSource": "https://lk-aps.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/doctor-bass-et00006280-29-12-2026-04-42-08.jpg"
   }
 ]

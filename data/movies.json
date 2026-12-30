@@ -239,6 +239,31 @@
     "trailerUrl": "https://www.youtube.com/watch?v=58Db4zncZ-Y"
   },
   {
+    "id": "scope-ramayana-rise-of-a-legend-tamil",
+    "slug": "ramayana-rise-of-a-legend-tamil",
+    "title": "Ramayana: Rise Of A Legend",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "2026-11-06",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    "cast": [
+      "Ranbir Kapoor",
+      "Yash"
+    ],
+    "director": "Nitesh Tiwari",
+    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
+    "backdropUrl": "/images/backdrops/ramayana-rise-of-a-legend-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
+  },
+  {
     "id": "scope-teardrop-nation-episodes-1-2",
     "slug": "teardrop-nation-episodes-1-2",
     "title": "TEARDROP NATION - EPISODES 1 & 2",
@@ -279,6 +304,73 @@
     "trailerUrl": ""
   },
   {
+    "id": "scope-maya-bonchi-sinhala",
+    "slug": "maya-bonchi-sinhala",
+    "title": "Maya Bonchi - මායා බෝංචි",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-12-04",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
+    "cast": [
+      "Hemal Ranasinghe",
+      "Kaushalaya Fernando"
+    ],
+    "director": "Palitha Perera",
+    "posterUrl": "/images/posters/maya-bonchi-sinhala.webp",
+    "backdropUrl": "/images/backdrops/maya-bonchi-sinhala.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
+  },
+  {
+    "id": "scope-the-angry-birds-movie-3",
+    "slug": "the-angry-birds-movie-3",
+    "title": "The Angry Birds Movie 3",
+    "language": "English",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "runtimeMin": 98,
+    "certificate": "",
+    "releaseDate": "2027-01-01",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "Red and Chuck return for a fresh round of fun, high-energy adventures.",
+    "cast": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Danny McBride",
+      "Emma Myers",
+      "Keke Palmer",
+      "Tim Robinson",
+      "Lily James",
+      "Marcello Hernández",
+      "Walker Scobell",
+      "Sam Richardson",
+      "Maitreyi Ramakrishnan",
+      "Nikki Glaser",
+      "Anna Cathcart",
+      "James Austin Johnson",
+      "Psalm West",
+      "MrBeast",
+      "Salish Matter",
+      "Anthony Padilla",
+      "Ian Hecox"
+    ],
+    "director": "John Rice",
+    "posterUrl": "/images/posters/the-angry-birds-movie-3.webp",
+    "backdropUrl": "/images/backdrops/the-angry-birds-movie-3.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=jdBnS4HGQoA"
+  },
+  {
     "id": "scope-suriya-arana-sinhala",
     "slug": "suriya-arana-sinhala",
     "title": "Suriya Arana - සූරිය අරණ",
@@ -310,43 +402,51 @@
     "trailerUrl": ""
   },
   {
-    "id": "scope-the-angry-birds-movie-3",
-    "slug": "the-angry-birds-movie-3",
-    "title": "The Angry Birds Movie 3",
-    "language": "English",
-    "genres": [],
-    "runtimeMin": null,
+    "id": "scope-asareeri-tamil",
+    "slug": "asareeri-tamil",
+    "title": "Asareeri",
+    "language": "Tamil",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "runtimeMin": 160,
     "certificate": "",
     "releaseDate": "2027-01-01",
-    "status": "coming_soon",
+    "status": "now_showing",
     "featured": false,
-    "synopsis": "Red and Chuck return for a fresh round of fun, high-energy adventures.",
+    "synopsis": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
     "cast": [
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Rachel Bloom",
-      "Danny McBride",
-      "Emma Myers",
-      "Keke Palmer",
-      "Tim Robinson",
-      "Lily James",
-      "Marcello Hernández",
-      "Walker Scobell",
-      "Sam Richardson",
-      "Maitreyi Ramakrishnan",
-      "Nikki Glaser",
-      "Anna Cathcart",
-      "James Austin Johnson",
-      "Psalm West",
-      "MrBeast",
-      "Salish Matter",
-      "Anthony Padilla",
-      "Ian Hecox"
+      "Fahadh Faasil"
     ],
-    "director": "John Rice",
-    "posterUrl": "/images/posters/the-angry-birds-movie-3.webp",
-    "backdropUrl": "/images/backdrops/the-angry-birds-movie-3.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=jdBnS4HGQoA"
+    "director": "C. Prem Kumar",
+    "posterUrl": "/images/posters/asareeri-tamil.webp",
+    "backdropUrl": "/images/backdrops/asareeri-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=Qv9jUuDRHMA"
+  },
+  {
+    "id": "scope-thagappan-tamil",
+    "slug": "thagappan-tamil",
+    "title": "Thagappan",
+    "language": "Tamil",
+    "genres": [
+      "Drama",
+      "Action"
+    ],
+    "runtimeMin": 141,
+    "certificate": "",
+    "releaseDate": "2027-01-01",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A father yearns to build a bond with his young son, Prem, quietly watching over him from a distance. His wife ignores his attempts to reach out as their son is caught between his parents' strained marriage.",
+    "cast": [
+      "Jiiva",
+      "Nimisha Sajayan"
+    ],
+    "director": "Ra. Venkat",
+    "posterUrl": "/images/posters/thagappan-tamil.webp",
+    "backdropUrl": "/images/backdrops/thagappan-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
   },
   {
     "id": "scope-children-of-blood-and-bone-imax",
@@ -552,57 +652,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
-    "id": "jp-maya-bonchi",
-    "slug": "maya-bonchi",
-    "title": "මායා බෝංචි | Maya Bonchi",
-    "language": "Sinhala",
-    "genres": [
-      "Drama",
-      "Family",
-      "Adventure"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-12-25",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Centers on a group of children in a rural Sri Lankan village trying to find a peaceful solution to the human-elephant conflict.",
-    "cast": [
-      "Hemal Ranasinghe",
-      "Kaushalaya Fernando"
-    ],
-    "director": "Palitha Perera",
-    "posterUrl": "/images/posters/maya-bonchi.webp",
-    "backdropUrl": "/images/backdrops/maya-bonchi.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=82MhKZHNFhg"
-  },
-  {
-    "id": "jp-thagappan",
-    "slug": "thagappan",
-    "title": "Thagappan : தகப்பன்",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Drama",
-      "Family"
-    ],
-    "runtimeMin": 122,
-    "certificate": "",
-    "releaseDate": "2026-12-24",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Set against the backdrop of Madurai, the story centers on the emotional bond between a father and his son",
-    "cast": [
-      "Jiiva",
-      "Rajisha Vijayan",
-      "Aruldoss"
-    ],
-    "director": "Ra. Venkat",
-    "posterUrl": "/images/posters/thagappan.webp",
-    "backdropUrl": "/images/backdrops/thagappan.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
-  },
-  {
     "id": "jp-coco-a-wet-heart",
     "slug": "coco-a-wet-heart",
     "title": "COCO : කොකො",
@@ -622,33 +671,6 @@
     "posterUrl": "/images/posters/coco-a-wet-heart.webp",
     "backdropUrl": "",
     "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
-  },
-  {
-    "id": "jp-ramayana-3d-hindi",
-    "slug": "ramayana-3d-hindi",
-    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
-    "language": "Hindi",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Epic",
-      "Fantasy"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-07",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
-    "cast": [
-      "Sai Pallavi",
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
-    "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
   },
   {
     "id": "eap-kotu-sinhala",
@@ -775,6 +797,29 @@
     "posterUrl": "/images/posters/love-bite-tamil.webp"
   },
   {
+    "slug": "swapna-sundari-sinhala",
+    "title": "Swapna Sundari",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2026-10-30",
+    "synopsis": "A dark comedy thriller with romance and action, set on city streets and coastlines during a deep economic crisis, where one mishap after another spins out of control.",
+    "cast": [
+      "Niranjani Shanmugaraja",
+      "Kajanan Kailainathan"
+    ],
+    "director": "Mathavan Maheswaran",
+    "id": "bms-swapna-sundari-sinhala",
+    "status": "now_showing",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/swapna-sundari-sinhala.webp"
+  },
+  {
     "slug": "zero-ad-the-birth-of-christ",
     "title": "Zero A.D: The Birth Of Christ",
     "language": "English",
@@ -796,5 +841,45 @@
     "backdropUrl": "",
     "trailerUrl": "",
     "posterUrl": "/images/posters/zero-ad-the-birth-of-christ.webp"
+  },
+  {
+    "slug": "kuwanna-sinhala",
+    "title": "Kuwanna",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2027-01-01",
+    "synopsis": "A Sinhala-language drama with screenings in Sri Lanka from 1 January 2027. No plot details have been published yet.",
+    "cast": [],
+    "director": "",
+    "id": "bms-kuwanna-sinhala",
+    "status": "coming_soon",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": ""
+  },
+  {
+    "slug": "doctor-bass-sinhala",
+    "title": "Doctor Bass",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "releaseDate": "2027-01-01",
+    "synopsis": "A Sinhala-language drama with screenings in Sri Lanka from 1 January 2027. No plot details have been published yet.",
+    "cast": [],
+    "director": "",
+    "id": "bms-doctor-bass-sinhala",
+    "status": "coming_soon",
+    "featured": false,
+    "certificate": "",
+    "backdropUrl": "",
+    "trailerUrl": "",
+    "posterUrl": "/images/posters/doctor-bass-sinhala.webp"
   }
 ]
