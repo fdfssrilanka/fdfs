@@ -22,29 +22,6 @@
     "successor": "maya-bonchi-sinhala"
   },
   {
-    "slug": "ramayana-3d-hindi",
-    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
-    "language": "Hindi",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Epic",
-      "Fantasy"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-07",
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
-    "cast": [
-      "Sai Pallavi",
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
-    "lastListed": "2026-12-29"
-  },
-  {
     "slug": "thagappan",
     "title": "Thagappan : தகப்பன்",
     "language": "Tamil",
@@ -487,7 +464,8 @@
     ],
     "director": "Nitesh Tiwari",
     "posterUrl": "/images/posters/ramayana-rise-of-a-legend-hindi.webp",
-    "lastListed": "2026-12-17"
+    "lastListed": "2026-12-17",
+    "successor": "ramayana-3d-hindi"
   },
   {
     "slug": "swapna-sundari-sinhala-eap",

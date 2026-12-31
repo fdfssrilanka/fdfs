@@ -239,31 +239,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=58Db4zncZ-Y"
   },
   {
-    "id": "scope-ramayana-rise-of-a-legend-tamil",
-    "slug": "ramayana-rise-of-a-legend-tamil",
-    "title": "Ramayana: Rise Of A Legend",
-    "language": "Tamil",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-06",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "cast": [
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
-    "backdropUrl": "/images/backdrops/ramayana-rise-of-a-legend-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
-  },
-  {
     "id": "scope-teardrop-nation-episodes-1-2",
     "slug": "teardrop-nation-episodes-1-2",
     "title": "TEARDROP NATION - EPISODES 1 & 2",
@@ -404,25 +379,23 @@
   {
     "id": "scope-asareeri-tamil",
     "slug": "asareeri-tamil",
-    "title": "Asareeri",
-    "language": "Tamil",
+    "title": "Movie Not Found",
+    "language": "English",
     "genres": [
       "Action",
       "Thriller"
     ],
     "runtimeMin": 160,
     "certificate": "",
-    "releaseDate": "2027-01-01",
+    "releaseDate": "",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
-    "cast": [
-      "Fahadh Faasil"
-    ],
-    "director": "C. Prem Kumar",
+    "synopsis": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}",
+    "cast": [],
+    "director": "",
     "posterUrl": "/images/posters/asareeri-tamil.webp",
     "backdropUrl": "/images/backdrops/asareeri-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=Qv9jUuDRHMA"
+    "trailerUrl": ""
   },
   {
     "id": "scope-thagappan-tamil",
@@ -447,6 +420,28 @@
     "posterUrl": "/images/posters/thagappan-tamil.webp",
     "backdropUrl": "/images/backdrops/thagappan-tamil.webp",
     "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
+  },
+  {
+    "id": "scope-ramayana-rise-of-a-legend-tamil",
+    "slug": "ramayana-rise-of-a-legend-tamil",
+    "title": "Movie Not Found",
+    "language": "English",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
+    "backdropUrl": "/images/backdrops/ramayana-rise-of-a-legend-tamil.webp",
+    "trailerUrl": ""
   },
   {
     "id": "scope-children-of-blood-and-bone-imax",
@@ -652,6 +647,24 @@
     "trailerUrl": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
   },
   {
+    "id": "jp-kabali",
+    "slug": "kabali",
+    "title": "Kabali",
+    "language": "English",
+    "genres": [],
+    "runtimeMin": 152,
+    "certificate": "",
+    "releaseDate": "2026-12-31",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "A reformed gangster is released from prison and attempts to protect his family from his enemies",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/kabali.webp",
+    "backdropUrl": "",
+    "trailerUrl": ""
+  },
+  {
     "id": "jp-coco-a-wet-heart",
     "slug": "coco-a-wet-heart",
     "title": "COCO : කොකො",
@@ -671,6 +684,33 @@
     "posterUrl": "/images/posters/coco-a-wet-heart.webp",
     "backdropUrl": "",
     "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
+  },
+  {
+    "id": "jp-ramayana-3d-hindi",
+    "slug": "ramayana-3d-hindi",
+    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Epic",
+      "Fantasy"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "2026-11-07",
+    "status": "now_showing",
+    "featured": false,
+    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
+    "cast": [
+      "Sai Pallavi",
+      "Ranbir Kapoor",
+      "Yash"
+    ],
+    "director": "Nitesh Tiwari",
+    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
+    "backdropUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
   },
   {
     "id": "eap-kotu-sinhala",

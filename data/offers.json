@@ -7,41 +7,5 @@
     "imageUrl": "/images/offers/scope-hutch-weekday-movie-magic.webp",
     "url": "https://www.scopecinemas.com/offers/hutch-weekday-movie-magic",
     "validTo": "2026-12-31"
-  },
-  {
-    "id": "jp-half-price-mondays-are-here",
-    "cinemaId": "jp",
-    "title": "Half-Price Mondays Are Here!",
-    "description": "As part of our 1st Anniversary celebrations, JP Cineplex is delighted to introduce Half Price Mondays! Enjoy 50% OFF box office ticket prices on selected movies ",
-    "imageUrl": "/images/offers/jp-half-price-mondays-are-here.webp",
-    "url": "https://www.jpcineplex.com/deals/half-price-mondays-are-here",
-    "validTo": "2026-12-30"
-  },
-  {
-    "id": "jp-student-tuesdays",
-    "cinemaId": "jp",
-    "title": "Student Tuesdays",
-    "description": "Study hard, save more, and enjoy the ultimate movie experience at JP Cineplex! Every Tuesday, students from state universities, private universities, and higher ",
-    "imageUrl": "/images/offers/jp-student-tuesdays.webp",
-    "url": "https://www.jpcineplex.com/deals/student-tuesdays",
-    "validTo": "2026-12-30"
-  },
-  {
-    "id": "jp-birthday-parties-at-the-movies",
-    "cinemaId": "jp",
-    "title": "Birthday Parties at the Movies",
-    "description": "Make birthdays unforgettable at JP Cineplex! Celebrate your loved one’s special day with:A complimentary birthday cakeA personalized screening of cherished memor",
-    "imageUrl": "/images/offers/jp-birthday-parties-at-the-movies.webp",
-    "url": "https://www.jpcineplex.com/deals/birthday-parties-at-the-movies",
-    "validTo": "2026-12-30"
-  },
-  {
-    "id": "jp-ladies-night-wednesdays-at-jp-cineplex",
-    "cinemaId": "jp",
-    "title": "Ladies’ Night Wednesdays",
-    "description": "Gather your friends and enjoy a midweek movie escape at JP Cineplex! Every Wednesday, ladies can enjoy exclusive 40% off  on selected movies screening after 5:00",
-    "imageUrl": "/images/offers/jp-ladies-night-wednesdays-at-jp-cineplex.webp",
-    "url": "https://www.jpcineplex.com/deals/ladies-night-wednesdays-at-jp-cineplex",
-    "validTo": "2026-12-30"
   }
 ]
