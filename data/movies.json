@@ -1,5 +1,73 @@
 [
   {
+    "id": "scope-the-angry-birds-movie-3",
+    "slug": "the-angry-birds-movie-3",
+    "title": "The Angry Birds Movie 3",
+    "language": "English",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "runtimeMin": 98,
+    "certificate": "",
+    "releaseDate": "2027-01-01",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "Red and Chuck return for a fresh round of fun, high-energy adventures.",
+    "cast": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Danny McBride",
+      "Emma Myers",
+      "Keke Palmer",
+      "Tim Robinson",
+      "Lily James",
+      "Marcello Hernández",
+      "Walker Scobell",
+      "Sam Richardson",
+      "Maitreyi Ramakrishnan",
+      "Nikki Glaser",
+      "Anna Cathcart",
+      "James Austin Johnson",
+      "Psalm West",
+      "MrBeast",
+      "Salish Matter",
+      "Anthony Padilla",
+      "Ian Hecox"
+    ],
+    "director": "John Rice",
+    "posterUrl": "/images/posters/the-angry-birds-movie-3.webp",
+    "backdropUrl": "/images/backdrops/the-angry-birds-movie-3.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=jdBnS4HGQoA"
+  },
+  {
+    "id": "scope-thagappan-tamil",
+    "slug": "thagappan-tamil",
+    "title": "Thagappan",
+    "language": "Tamil",
+    "genres": [
+      "Drama",
+      "Action"
+    ],
+    "runtimeMin": 141,
+    "certificate": "",
+    "releaseDate": "2027-01-01",
+    "status": "now_showing",
+    "featured": true,
+    "synopsis": "A father yearns to build a bond with his young son, Prem, quietly watching over him from a distance. His wife ignores his attempts to reach out as their son is caught between his parents' strained marriage.",
+    "cast": [
+      "Jiiva",
+      "Nimisha Sajayan"
+    ],
+    "director": "Ra. Venkat",
+    "posterUrl": "/images/posters/thagappan-tamil.webp",
+    "backdropUrl": "/images/backdrops/thagappan-tamil.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
+  },
+  {
     "id": "scope-avengers-doomsday",
     "slug": "avengers-doomsday",
     "title": "Avengers: Doomsday",
@@ -85,7 +153,7 @@
     "certificate": "",
     "releaseDate": "2026-11-20",
     "status": "now_showing",
-    "featured": true,
+    "featured": false,
     "synopsis": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "cast": [
       "Mckenna Grace",
@@ -108,7 +176,7 @@
     "certificate": "",
     "releaseDate": "",
     "status": "now_showing",
-    "featured": true,
+    "featured": false,
     "synopsis": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
     "cast": [
       "Akila Anthony",
@@ -302,50 +370,6 @@
     "trailerUrl": "https://www.youtube.com/watch?v=ZgcoWs-ElgQ"
   },
   {
-    "id": "scope-the-angry-birds-movie-3",
-    "slug": "the-angry-birds-movie-3",
-    "title": "The Angry Birds Movie 3",
-    "language": "English",
-    "genres": [
-      "Animation",
-      "Adventure",
-      "Comedy",
-      "Family"
-    ],
-    "runtimeMin": 98,
-    "certificate": "",
-    "releaseDate": "2027-01-01",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "Red and Chuck return for a fresh round of fun, high-energy adventures.",
-    "cast": [
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Rachel Bloom",
-      "Danny McBride",
-      "Emma Myers",
-      "Keke Palmer",
-      "Tim Robinson",
-      "Lily James",
-      "Marcello Hernández",
-      "Walker Scobell",
-      "Sam Richardson",
-      "Maitreyi Ramakrishnan",
-      "Nikki Glaser",
-      "Anna Cathcart",
-      "James Austin Johnson",
-      "Psalm West",
-      "MrBeast",
-      "Salish Matter",
-      "Anthony Padilla",
-      "Ian Hecox"
-    ],
-    "director": "John Rice",
-    "posterUrl": "/images/posters/the-angry-birds-movie-3.webp",
-    "backdropUrl": "/images/backdrops/the-angry-birds-movie-3.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=jdBnS4HGQoA"
-  },
-  {
     "id": "scope-suriya-arana-sinhala",
     "slug": "suriya-arana-sinhala",
     "title": "Suriya Arana - සූරිය අරණ",
@@ -374,73 +398,6 @@
     "director": "Somaratne Dissanayake",
     "posterUrl": "/images/posters/suriya-arana-sinhala.webp",
     "backdropUrl": "/images/backdrops/suriya-arana-sinhala.webp",
-    "trailerUrl": ""
-  },
-  {
-    "id": "scope-asareeri-tamil",
-    "slug": "asareeri-tamil",
-    "title": "Movie Not Found",
-    "language": "English",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "runtimeMin": 160,
-    "certificate": "",
-    "releaseDate": "",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}",
-    "cast": [],
-    "director": "",
-    "posterUrl": "/images/posters/asareeri-tamil.webp",
-    "backdropUrl": "/images/backdrops/asareeri-tamil.webp",
-    "trailerUrl": ""
-  },
-  {
-    "id": "scope-thagappan-tamil",
-    "slug": "thagappan-tamil",
-    "title": "Thagappan",
-    "language": "Tamil",
-    "genres": [
-      "Drama",
-      "Action"
-    ],
-    "runtimeMin": 141,
-    "certificate": "",
-    "releaseDate": "2027-01-01",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "A father yearns to build a bond with his young son, Prem, quietly watching over him from a distance. His wife ignores his attempts to reach out as their son is caught between his parents' strained marriage.",
-    "cast": [
-      "Jiiva",
-      "Nimisha Sajayan"
-    ],
-    "director": "Ra. Venkat",
-    "posterUrl": "/images/posters/thagappan-tamil.webp",
-    "backdropUrl": "/images/backdrops/thagappan-tamil.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=KueirYhyjBU"
-  },
-  {
-    "id": "scope-ramayana-rise-of-a-legend-tamil",
-    "slug": "ramayana-rise-of-a-legend-tamil",
-    "title": "Movie Not Found",
-    "language": "English",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}",
-    "cast": [],
-    "director": "",
-    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
-    "backdropUrl": "/images/backdrops/ramayana-rise-of-a-legend-tamil.webp",
     "trailerUrl": ""
   },
   {
@@ -686,58 +643,29 @@
     "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
   },
   {
-    "id": "jp-ramayana-3d-hindi",
-    "slug": "ramayana-3d-hindi",
-    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
-    "language": "Hindi",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Epic",
-      "Fantasy"
-    ],
-    "runtimeMin": 195,
-    "certificate": "",
-    "releaseDate": "2026-11-07",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
-    "cast": [
-      "Sai Pallavi",
-      "Ranbir Kapoor",
-      "Yash"
-    ],
-    "director": "Nitesh Tiwari",
-    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
-    "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=1zip1rNaNYs"
-  },
-  {
-    "id": "eap-kotu-sinhala",
-    "slug": "kotu-sinhala-eap",
-    "title": "Kotu",
+    "id": "eap-doctor-bass-sinhala",
+    "slug": "doctor-bass-sinhala-eap",
+    "title": "Doctor Bass",
     "language": "Sinhala",
     "genres": [
       "Drama",
-      "Comedy",
-      "Family"
+      "Comedy"
     ],
-    "runtimeMin": 108,
+    "runtimeMin": 120,
     "certificate": "",
-    "releaseDate": "2026-11-13",
+    "releaseDate": "2027-01-01",
     "status": "now_showing",
     "featured": false,
-    "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
+    "synopsis": "\"ඩොක්ටර් බාස්\" චිත්‍රපටය පවුලේ සැමටම එකට එක්වී රස විඳිය හැකි විනෝදාත්මක ප්‍රහසනයකි.",
     "cast": [
-      "Isuranga Jayakumara",
-      "Anil Thushanjana",
-      "Jagath Chamila",
-      "Jayani Senanayake"
+      "Bandu Samarasinghe",
+      "Rodni Warnakulasooriya",
+      "Tharuka Wanniarachchi"
     ],
-    "director": "Asanka Sayakkara",
-    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
-    "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
+    "director": "Sooriya Amarasekara, Ross Anjalo Amarasekara",
+    "posterUrl": "/images/posters/doctor-bass-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/doctor-bass-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=zvt2WIsh53A"
   },
   {
     "id": "eap-moon-walk-tamil",
@@ -766,29 +694,31 @@
     "trailerUrl": "https://www.youtube.com/watch?v=c1YVm3jHwGI"
   },
   {
-    "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
-    "title": "MaatruBhumi: May War Rest in Peace",
-    "language": "Hindi",
+    "id": "eap-kotu-sinhala",
+    "slug": "kotu-sinhala-eap",
+    "title": "Kotu",
+    "language": "Sinhala",
     "genres": [
-      "Action",
       "Drama",
-      "War"
+      "Comedy",
+      "Family"
     ],
-    "runtimeMin": null,
-    "releaseDate": "2026-12-01",
-    "synopsis": "A drama based on the June 2020 clash between Indian and Chinese troops in Ladakh's Galwan Valley, following the courage and sacrifice of the soldiers in a high-altitude standoff.",
-    "cast": [
-      "Salman Khan",
-      "Chitrangada Singh"
-    ],
-    "director": "Apoorva Lakhia",
-    "id": "bms-maatrubhumi-may-war-rest-in-peace-hindi",
+    "runtimeMin": 108,
+    "certificate": "",
+    "releaseDate": "2026-11-13",
     "status": "now_showing",
     "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi.webp"
+    "synopsis": "A Sri Lankan black comedy film directed by Asanka Sayakkara, based on the popular Sinhala teledrama of the same name that aired on Sirasa TV.",
+    "cast": [
+      "Isuranga Jayakumara",
+      "Anil Thushanjana",
+      "Jagath Chamila",
+      "Jayani Senanayake"
+    ],
+    "director": "Asanka Sayakkara",
+    "posterUrl": "/images/posters/kotu-sinhala-eap.webp",
+    "backdropUrl": "/images/backdrops/kotu-sinhala-eap.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=CasqAl1jEG0"
   },
   {
     "slug": "naza-arabic",
@@ -860,29 +790,6 @@
     "posterUrl": "/images/posters/swapna-sundari-sinhala.webp"
   },
   {
-    "slug": "zero-ad-the-birth-of-christ",
-    "title": "Zero A.D: The Birth Of Christ",
-    "language": "English",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": null,
-    "releaseDate": "2026-12-11",
-    "synopsis": "A thriller-style retelling of the Nativity in which Mary and Joseph try to shield their newborn son from King Herod's decree in Bethlehem, while a demonic presence stalks them.",
-    "cast": [
-      "Deva Cassel",
-      "Jamie Ward"
-    ],
-    "director": "Alejandro Monteverde",
-    "id": "bms-zero-ad-the-birth-of-christ",
-    "status": "now_showing",
-    "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/zero-ad-the-birth-of-christ.webp"
-  },
-  {
     "slug": "kuwanna-sinhala",
     "title": "Kuwanna",
     "language": "Sinhala",
@@ -900,26 +807,6 @@
     "certificate": "",
     "backdropUrl": "",
     "trailerUrl": "",
-    "posterUrl": ""
-  },
-  {
-    "slug": "doctor-bass-sinhala",
-    "title": "Doctor Bass",
-    "language": "Sinhala",
-    "genres": [
-      "Drama"
-    ],
-    "runtimeMin": null,
-    "releaseDate": "2027-01-01",
-    "synopsis": "A Sinhala-language drama with screenings in Sri Lanka from 1 January 2027. No plot details have been published yet.",
-    "cast": [],
-    "director": "",
-    "id": "bms-doctor-bass-sinhala",
-    "status": "coming_soon",
-    "featured": false,
-    "certificate": "",
-    "backdropUrl": "",
-    "trailerUrl": "",
-    "posterUrl": "/images/posters/doctor-bass-sinhala.webp"
+    "posterUrl": "/images/posters/kuwanna-sinhala.webp"
   }
 ]

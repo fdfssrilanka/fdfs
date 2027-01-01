@@ -28,7 +28,7 @@
     ],
     "priceFrom": 1200,
     "priceTo": 3300,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "scope-hcm",
@@ -60,7 +60,7 @@
     ],
     "priceFrom": 1200,
     "priceTo": 4100,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "scope-colpetty",
@@ -86,7 +86,7 @@
     ],
     "priceFrom": 650,
     "priceTo": 700,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "scope-kiribathgoda",
@@ -113,7 +113,7 @@
     ],
     "priceFrom": 600,
     "priceTo": 650,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "eap-savoy-metro-maharagama",
@@ -345,8 +345,8 @@
       "AC"
     ],
     "priceFrom": 900,
-    "priceTo": 4200,
-    "priceAsOf": "2026-12-30",
+    "priceTo": 3900,
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -547,8 +547,8 @@
       "AC"
     ],
     "priceFrom": 800,
-    "priceTo": 1000,
-    "priceAsOf": "2026-12-30",
+    "priceTo": 800,
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -618,7 +618,7 @@
     "confirmed": true,
     "priceFrom": 400,
     "priceTo": 500,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-vox-lite",
@@ -649,7 +649,7 @@
     "confirmed": true,
     "priceFrom": 350,
     "priceTo": 450,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-majestic-city",
@@ -675,8 +675,8 @@
       "AC"
     ],
     "priceFrom": 1000,
-    "priceTo": 2500,
-    "priceAsOf": "2026-12-30",
+    "priceTo": 2300,
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -708,11 +708,11 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-ritz-borella",
-    "cinemaId": "bms",
+    "cinemaId": "nfc",
     "slug": "ritz-borella",
     "name": "Ritz Borella",
     "city": "Colombo",
@@ -728,14 +728,11 @@
     ],
     "phone": "+94112695384",
     "details": "1 screen · A/C · digital (E-Cinema)",
+    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ],
-    "priceFrom": 600,
-    "priceTo": 600,
-    "priceAsOf": "2026-12-30",
-    "confirmed": true
+    ]
   },
   {
     "id": "nfc-rio-colombo",
@@ -824,7 +821,7 @@
     ],
     "priceFrom": 800,
     "priceTo": 1100,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -880,7 +877,7 @@
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "priceFrom": 300,
     "priceTo": 300,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-new-rekha",
@@ -932,7 +929,7 @@
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "priceFrom": 350,
     "priceTo": 450,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-sky-lights",
@@ -960,7 +957,7 @@
   },
   {
     "id": "nfc-cinecity-maradana",
-    "cinemaId": "bms",
+    "cinemaId": "nfc",
     "slug": "cinecity-maradana",
     "name": "Cinecity Maradana",
     "city": "Colombo",
@@ -977,14 +974,11 @@
     ],
     "phone": "+94115355055",
     "details": "3 screens · A/C · digital (E-Cinema)",
+    "source": "nfc",
     "specs": [
       "3 Screens",
       "AC"
-    ],
-    "priceFrom": 600,
-    "priceTo": 600,
-    "priceAsOf": "2026-12-30",
-    "confirmed": true
+    ]
   },
   {
     "id": "nfc-ruby-maligawatta",
@@ -1059,7 +1053,7 @@
     ],
     "priceFrom": 300,
     "priceTo": 300,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-max-lite",
@@ -1088,9 +1082,9 @@
     ],
     "bookingUrl": "https://www.litecinemas.lk/theaters",
     "confirmed": true,
-    "priceFrom": 400,
+    "priceFrom": 450,
     "priceTo": 500,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-savoy-premier",
@@ -1142,7 +1136,7 @@
     ],
     "priceFrom": 800,
     "priceTo": 1100,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1174,7 +1168,7 @@
     "confirmed": true,
     "priceFrom": 450,
     "priceTo": 550,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-tharangani-colombo-07",
@@ -1226,7 +1220,7 @@
     ],
     "priceFrom": 800,
     "priceTo": 1100,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1274,7 +1268,7 @@
     ],
     "priceFrom": 400,
     "priceTo": 400,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1329,7 +1323,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 300,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-ram-cinema",
@@ -1404,7 +1398,7 @@
     ],
     "priceFrom": 400,
     "priceTo": 500,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1431,7 +1425,7 @@
     ],
     "priceFrom": 550,
     "priceTo": 550,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1481,8 +1475,8 @@
       "AC"
     ],
     "priceFrom": 350,
-    "priceTo": 400,
-    "priceAsOf": "2026-12-30",
+    "priceTo": 350,
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1572,7 +1566,7 @@
     ],
     "priceFrom": 200,
     "priceTo": 200,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1732,7 +1726,7 @@
     ],
     "priceFrom": 450,
     "priceTo": 750,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1853,7 +1847,7 @@
     ],
     "priceFrom": 300,
     "priceTo": 300,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -1927,7 +1921,7 @@
     "confirmed": true,
     "priceFrom": 350,
     "priceTo": 450,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-ruhunu-tangalle",
@@ -1993,7 +1987,7 @@
     ],
     "priceFrom": 250,
     "priceTo": 250,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -2042,7 +2036,7 @@
     ],
     "priceFrom": 650,
     "priceTo": 950,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -2090,12 +2084,12 @@
     ],
     "priceFrom": 500,
     "priceTo": 500,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
     "id": "nfc-sas-trincomalee",
-    "cinemaId": "bms",
+    "cinemaId": "nfc",
     "slug": "sas-trincomalee",
     "name": "SAS Trincomalee",
     "city": "Trincomalee",
@@ -2110,14 +2104,11 @@
     ],
     "phone": "",
     "details": "1 screen · A/C",
+    "source": "nfc",
     "specs": [
       "1 Screen",
       "AC"
-    ],
-    "priceFrom": 660,
-    "priceTo": 660,
-    "priceAsOf": "2026-12-30",
-    "confirmed": true
+    ]
   },
   {
     "id": "nfc-cinesha-cinema-misty-lite",
@@ -2148,7 +2139,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-bala-chavakachcheri",
@@ -2443,7 +2434,7 @@
     "confirmed": true,
     "priceFrom": 200,
     "priceTo": 200,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "nfc-mahalekam-kuliyapitiya",
@@ -2601,7 +2592,7 @@
     ],
     "priceFrom": 250,
     "priceTo": 250,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -2630,7 +2621,7 @@
   },
   {
     "id": "nfc-shamrock-wennappuwa",
-    "cinemaId": "bms",
+    "cinemaId": "nfc",
     "slug": "shamrock-wennappuwa",
     "name": "Shamrock Wennappuwa",
     "city": "Puttalam",
@@ -2644,13 +2635,10 @@
     "experiences": [],
     "phone": "+94777654387",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
+    "source": "nfc",
     "specs": [
       "1 Screen"
-    ],
-    "priceFrom": 250,
-    "priceTo": 250,
-    "priceAsOf": "2026-12-30",
-    "confirmed": true
+    ]
   },
   {
     "id": "nfc-lakmal-arachchikattuwa",
@@ -2811,7 +2799,7 @@
     ],
     "priceFrom": 250,
     "priceTo": 250,
-    "priceAsOf": "2026-12-30",
+    "priceAsOf": "2027-01-01",
     "confirmed": true
   },
   {
@@ -2998,7 +2986,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "lite-neela-dankotuwa",
@@ -3028,7 +3016,7 @@
     "confirmed": true,
     "priceFrom": 300,
     "priceTo": 400,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "bms-imperial-3d-cinema-kurunegala",
@@ -3047,7 +3035,7 @@
     "confirmed": true,
     "priceFrom": 450,
     "priceTo": 550,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
@@ -3066,7 +3054,7 @@
     "confirmed": true,
     "priceFrom": 650,
     "priceTo": 950,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   },
   {
     "id": "bms-cinelma-theater-badulla",
@@ -3085,6 +3073,6 @@
     "confirmed": true,
     "priceFrom": 250,
     "priceTo": 250,
-    "priceAsOf": "2026-12-30"
+    "priceAsOf": "2027-01-01"
   }
 ]

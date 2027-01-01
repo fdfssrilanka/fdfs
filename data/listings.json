@@ -1,5 +1,15 @@
 [
   {
+    "movieId": "scope-king-hindi",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/king-tamil"
+  },
+  {
+    "movieId": "eap-kotu-sinhala",
+    "cinemaId": "eap",
+    "bookingUrl": "https://eapmovies.com/movies/kotu-sinhala"
+  },
+  {
     "movieId": "scope-eda-re-sinhala",
     "cinemaId": "lite",
     "bookingUrl": "https://www.litecinemas.lk/movies/eda-raa"

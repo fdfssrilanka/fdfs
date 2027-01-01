@@ -1,5 +1,120 @@
 [
   {
+    "slug": "asareeri-tamil",
+    "title": "Movie Not Found",
+    "language": "English",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "runtimeMin": 160,
+    "certificate": "",
+    "releaseDate": "",
+    "synopsis": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/asareeri-tamil.webp",
+    "lastListed": "2027-01-01"
+  },
+  {
+    "slug": "doctor-bass-sinhala",
+    "title": "Doctor Bass",
+    "language": "Sinhala",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2027-01-01",
+    "synopsis": "A Sinhala-language drama with screenings in Sri Lanka from 1 January 2027. No plot details have been published yet.",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/doctor-bass-sinhala.webp",
+    "lastListed": "2027-01-01",
+    "successor": "doctor-bass-sinhala-eap"
+  },
+  {
+    "slug": "maatrubhumi-may-war-rest-in-peace-hindi",
+    "title": "MaatruBhumi: May War Rest in Peace",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-12-01",
+    "synopsis": "A drama based on the June 2020 clash between Indian and Chinese troops in Ladakh's Galwan Valley, following the courage and sacrifice of the soldiers in a high-altitude standoff.",
+    "cast": [
+      "Salman Khan",
+      "Chitrangada Singh"
+    ],
+    "director": "Apoorva Lakhia",
+    "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi.webp",
+    "lastListed": "2027-01-01"
+  },
+  {
+    "slug": "ramayana-rise-of-a-legend-tamil",
+    "title": "Movie Not Found",
+    "language": "English",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "",
+    "synopsis": "body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}",
+    "cast": [],
+    "director": "",
+    "posterUrl": "/images/posters/ramayana-rise-of-a-legend-tamil.webp",
+    "lastListed": "2027-01-01"
+  },
+  {
+    "slug": "zero-ad-the-birth-of-christ",
+    "title": "Zero A.D: The Birth Of Christ",
+    "language": "English",
+    "genres": [
+      "Drama"
+    ],
+    "runtimeMin": null,
+    "certificate": "",
+    "releaseDate": "2026-12-11",
+    "synopsis": "A thriller-style retelling of the Nativity in which Mary and Joseph try to shield their newborn son from King Herod's decree in Bethlehem, while a demonic presence stalks them.",
+    "cast": [
+      "Deva Cassel",
+      "Jamie Ward"
+    ],
+    "director": "Alejandro Monteverde",
+    "posterUrl": "/images/posters/zero-ad-the-birth-of-christ.webp",
+    "lastListed": "2027-01-01"
+  },
+  {
+    "slug": "ramayana-3d-hindi",
+    "title": "रामायण | Ramayana: Rise of a Legend (Hindi) 3D",
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Epic",
+      "Fantasy"
+    ],
+    "runtimeMin": 195,
+    "certificate": "",
+    "releaseDate": "2026-11-07",
+    "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead. Screened WITH English Subtitles",
+    "cast": [
+      "Sai Pallavi",
+      "Ranbir Kapoor",
+      "Yash"
+    ],
+    "director": "Nitesh Tiwari",
+    "posterUrl": "/images/posters/ramayana-3d-hindi.webp",
+    "lastListed": "2026-12-31"
+  },
+  {
     "slug": "maya-bonchi",
     "title": "මායා බෝංචි | Maya Bonchi",
     "language": "Sinhala",
@@ -464,8 +579,7 @@
     ],
     "director": "Nitesh Tiwari",
     "posterUrl": "/images/posters/ramayana-rise-of-a-legend-hindi.webp",
-    "lastListed": "2026-12-17",
-    "successor": "ramayana-3d-hindi"
+    "lastListed": "2026-12-17"
   },
   {
     "slug": "swapna-sundari-sinhala-eap",
@@ -525,8 +639,7 @@
     ],
     "director": "Alejandro Monteverde",
     "posterUrl": "/images/posters/zero-a-d-the-birth-of-christ.webp",
-    "lastListed": "2026-12-17",
-    "successor": "zero-ad-the-birth-of-christ"
+    "lastListed": "2026-12-17"
   },
   {
     "slug": "adaraneeya-tharuwak-sinhala-m00000014-eap",
@@ -800,8 +913,7 @@
     ],
     "director": "Apoorva Lakhia",
     "posterUrl": "/images/posters/maatrubhumi-may-war-rest-in-peace-hindi-eap.webp",
-    "lastListed": "2026-12-16",
-    "successor": "maatrubhumi-may-war-rest-in-peace-hindi"
+    "lastListed": "2026-12-16"
   },
   {
     "slug": "mandaadi-tamil-m00000012-eap",
