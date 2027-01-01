@@ -9,7 +9,7 @@ import type { Theatre } from "@/lib/types";
 export default function TheatreBanner({ th, cinemaName, place, hasOffers, ticketing, exps }: { th: Theatre; cinemaName: string; place: string; hasOffers: boolean; ticketing: string; exps: string[] }) {
   const specs = th.specs ?? [];
   return (
-    <header className="rounded-2xl border border-line bg-linear-to-br from-surface via-surface to-[#2b2400] p-5 sm:p-7">
+    <header className="rounded-2xl border border-line bg-linear-to-br from-surface via-surface to-[#3a1a66] p-5 sm:p-7">
       <div className="flex flex-wrap items-center gap-3">
         <span className="rounded bg-accent px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-accent-ink">{cinemaName}</span>
         {hasOffers && <OfferTag />}

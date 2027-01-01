@@ -6,7 +6,7 @@ import { BadgeRow } from "./ExperienceBadge";
 /** Top of a cinema chain page, in the same style as a theatre page's banner: chain, name, where it is, quick links, formats. */
 export default function ChainBanner({ h1, intro, aka, count, regions, formats, hasMovies }: { h1: string; intro: string; aka: string[]; count: number; regions: string[]; formats: string[]; hasMovies: boolean }) {
   return (
-    <header className="rounded-2xl border border-line bg-linear-to-br from-surface via-surface to-[#2b2400] p-5 sm:p-7">
+    <header className="rounded-2xl border border-line bg-linear-to-br from-surface via-surface to-[#3a1a66] p-5 sm:p-7">
       <span className="rounded bg-accent px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-accent-ink">Cinema chain</span>
       <h1 className="mt-3 font-display text-4xl uppercase leading-none sm:text-5xl">{h1}</h1>
       <p className="mt-3 max-w-3xl leading-relaxed text-ink/85">{intro}</p>
