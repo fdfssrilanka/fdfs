@@ -3,21 +3,21 @@
 :root {
   --outer: #0b0019;
   --bg: #0b0019;
-  --surface: #1a1029;
-  --surface-2: #281f38;
-  --line: #2d2340;
+  --surface: #14162c;
+  --surface-2: #262842;
+  --line: #2a2b45;
   --text: #ffffff;
-  --muted: #a29bb0;
+  --muted: rgba(255, 255, 255, 0.75);
   --soft: #d7d3df;
   --nav: #3f1969;
   --accent: #ffff13;
   --accent-ink: #0b0019;
   --showtime: #ffff13;
   --warm: #fef7f1;
-  --link: #b197ff;
-  --link-2: #6e37e1;
-  --utility: #3d1c85;
-  --purple: #9c4eb0;
+  --link: #8c9dff;
+  --link-2: #2948ff;
+  --utility: #2948ff;
+  --purple: #f18ee6;
   --green: #32ae88;
 }
 

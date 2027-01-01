@@ -22,7 +22,7 @@ function Col({ title, links, className = "", wide = false }: { title: string; li
 export default function Footer() {
   const cities = getCities();
   return (
-    <footer className="mt-12 border-t border-line bg-black">
+    <footer className="mt-12 border-t border-line bg-[#161324]">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-8 px-4 py-10 sm:grid-cols-3 lg:grid-cols-6">
         <div className="col-span-2 sm:col-span-3 lg:col-span-1">
           <Logo />
