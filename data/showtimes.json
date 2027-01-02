@@ -3,14 +3,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-ccc",
     "date": "2027-01-02",
-    "time": "09:15",
-    "format": "Dolby Atmos",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
     "time": "15:15",
     "format": "Dolby Atmos",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -35,22 +27,6 @@
     "movieId": "scope-the-angry-birds-movie-3",
     "theatreId": "scope-ccc",
     "date": "2027-01-02",
-    "time": "09:30",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
-    "time": "11:45",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
     "time": "17:45",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
@@ -67,41 +43,9 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "scope-ccc",
     "date": "2027-01-02",
-    "time": "09:45",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
-    "time": "12:25",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
     "time": "15:15",
     "format": "2D",
     "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/maya-bonchi-sinhala/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-ccc",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "Gold Class",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -1507,14 +1451,6 @@
     "movieId": "scope-the-angry-birds-movie-3",
     "theatreId": "scope-hcm",
     "date": "2027-01-02",
-    "time": "09:00",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
     "time": "12:50",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
@@ -1534,14 +1470,6 @@
     "time": "19:45",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
-    "time": "09:30",
-    "format": "IMAX",
-    "bookingUrl": "https://www.scopecinemas.com/movies/dune-part-three/showtimes"
   },
   {
     "movieId": "scope-dune-part-three",
@@ -1579,14 +1507,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-hcm",
     "date": "2027-01-02",
-    "time": "09:30",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
     "time": "18:00",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
@@ -1598,14 +1518,6 @@
     "time": "21:50",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-jumanji-open-world",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
-    "time": "09:45",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/jumanji-open-world/showtimes"
   },
   {
     "movieId": "scope-jumanji-open-world",
@@ -1630,14 +1542,6 @@
     "time": "17:05",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/jumanji-open-world/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "Dolby Atmos",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -1670,22 +1574,6 @@
     "time": "22:40",
     "format": "Dolby Atmos",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
-    "time": "10:10",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "scope-hcm",
-    "date": "2027-01-02",
-    "time": "11:10",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -2987,33 +2875,9 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-colpetty",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "scope-colpetty",
-    "date": "2027-01-02",
     "time": "16:00",
     "format": "3D",
     "bookingUrl": "https://www.scopecinemas.com/movies/avengers-doomsday/showtimes"
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "scope-colpetty",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "3D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/the-angry-birds-movie-3/showtimes"
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "scope-colpetty",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/irandu-vaanam-tamil/showtimes"
   },
   {
     "movieId": "scope-irandu-vaanam-tamil",
@@ -3464,14 +3328,6 @@
     "bookingUrl": "https://www.scopecinemas.com/movies/king-hindi/showtimes"
   },
   {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "scope-kiribathgoda",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://www.scopecinemas.com/movies/ekageyi-sokari-sinhala/showtimes"
-  },
-  {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "scope-kiribathgoda",
     "date": "2027-01-02",
@@ -3707,41 +3563,9 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "jp-kandy",
     "date": "2027-01-02",
-    "time": "09:30",
-    "format": "Platinum",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/37325"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "jp-kandy",
-    "date": "2027-01-02",
-    "time": "12:00",
-    "format": "Platinum",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/36652"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "jp-kandy",
-    "date": "2027-01-02",
     "time": "18:45",
     "format": "Platinum",
     "bookingUrl": "https://jpcineplex.com/orders/tickets/37134"
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "jp-kandy",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "Luxe",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/37195"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "jp-kandy",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "Gold",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/36641"
   },
   {
     "movieId": "jp-ekagei-solaris",
@@ -3766,14 +3590,6 @@
     "time": "15:45",
     "format": "Silver",
     "bookingUrl": "https://jpcineplex.com/orders/tickets/37161"
-  },
-  {
-    "movieId": "scope-king-hindi",
-    "theatreId": "jp-kandy",
-    "date": "2027-01-02",
-    "time": "09:30",
-    "format": "Silver",
-    "bookingUrl": "https://jpcineplex.com/orders/tickets/37201"
   },
   {
     "movieId": "scope-king-hindi",
@@ -3867,14 +3683,6 @@
     "movieId": "scope-irandu-vaanam-tamil",
     "theatreId": "str-rajah-1",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://ticketmaster.lk/show/movie-bba642b3c09"
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "str-rajah-1",
-    "date": "2027-01-02",
     "time": "14:30",
     "format": "2D",
     "bookingUrl": "https://ticketmaster.lk/show/movie-bba642b3c09"
@@ -3884,14 +3692,6 @@
     "theatreId": "str-rajah-1",
     "date": "2027-01-02",
     "time": "18:30",
-    "format": "2D",
-    "bookingUrl": "https://ticketmaster.lk/show/movie-bba642b3c09"
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "str-vasanthy",
-    "date": "2027-01-02",
-    "time": "10:30",
     "format": "2D",
     "bookingUrl": "https://ticketmaster.lk/show/movie-bba642b3c09"
   },
@@ -4115,14 +3915,6 @@
     "movieId": "jp-ekagei-solaris",
     "theatreId": "eap-savoy-metro-maharagama",
     "date": "2027-01-02",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-savoy-metro-maharagama",
-    "date": "2027-01-02",
     "time": "22:00",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
@@ -4274,14 +4066,6 @@
   {
     "movieId": "jp-ekagei-solaris",
     "theatreId": "eap-regal",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-regal",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "2D",
@@ -4460,14 +4244,6 @@
     "theatreId": "eap-jothi",
     "date": "2027-01-07",
     "time": "19:00",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
-  },
-  {
-    "movieId": "jp-ekagei-solaris",
-    "theatreId": "eap-willmax",
-    "date": "2027-01-02",
-    "time": "10:15",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eka-gei-sokari-sinhala"
   },
@@ -4850,14 +4626,6 @@
   {
     "movieId": "scope-maya-bonchi-sinhala",
     "theatreId": "eap-jothi",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=maya-bonchi-sinhala"
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "eap-jothi",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "2D",
@@ -5084,14 +4852,6 @@
     "theatreId": "eap-savoy-metro-gampaha",
     "date": "2027-01-07",
     "time": "16:00",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "eap-savoy-premier-rajagiriya",
-    "date": "2027-01-02",
-    "time": "10:30",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
   },
@@ -5347,14 +5107,6 @@
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "eap-cinemax-3d",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "eap-cinemax-3d",
-    "date": "2027-01-02",
     "time": "19:00",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=eda-re-sinhala"
@@ -5442,14 +5194,6 @@
   {
     "movieId": "eap-doctor-bass-sinhala",
     "theatreId": "eap-savoy-metro-gampaha",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=doctor-bass-sinhala"
-  },
-  {
-    "movieId": "eap-doctor-bass-sinhala",
-    "theatreId": "eap-savoy-metro-gampaha",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "2D",
@@ -5532,14 +5276,6 @@
     "theatreId": "eap-regal",
     "date": "2027-01-07",
     "time": "13:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=doctor-bass-sinhala"
-  },
-  {
-    "movieId": "eap-doctor-bass-sinhala",
-    "theatreId": "eap-sinexpo-3d",
-    "date": "2027-01-02",
-    "time": "10:15",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=doctor-bass-sinhala"
   },
@@ -5922,14 +5658,6 @@
   {
     "movieId": "scope-thagappan-tamil",
     "theatreId": "eap-concord",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=thagappan-tamil"
-  },
-  {
-    "movieId": "scope-thagappan-tamil",
-    "theatreId": "eap-concord",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "2D",
@@ -6014,14 +5742,6 @@
     "time": "13:30",
     "format": "2D",
     "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=moon-walk-tamil"
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "eap-savoy-3d-dolby-atmos",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "3D",
-    "bookingUrl": "https://eapmovies.com/showtimes?movie_slug=avengers-doomsday-english"
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -6066,15 +5786,6 @@
   {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-amity-lite",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 450
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-amity-lite",
     "date": "2027-01-03",
     "time": "10:00",
     "format": "3D",
@@ -6111,15 +5822,6 @@
   {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-max-lite",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 500
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-max-lite",
     "date": "2027-01-03",
     "time": "10:00",
     "format": "3D",
@@ -6156,15 +5858,6 @@
   {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-cinesha-cinema-misty-lite",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 400
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-cinesha-cinema-misty-lite",
     "date": "2027-01-03",
     "time": "10:00",
     "format": "3D",
@@ -6211,15 +5904,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-regal-gampaha",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 1100
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-regal-gampaha",
-    "date": "2027-01-02",
     "time": "13:15",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
@@ -6373,15 +6057,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 950
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
-    "date": "2027-01-02",
     "time": "18:45",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
@@ -6476,15 +6151,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270107",
     "price": 950
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
-    "time": "10:05",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 3900
   },
   {
     "movieId": "scope-avengers-doomsday",
@@ -6723,15 +6389,6 @@
   {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "lite-neela-dankotuwa",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 400
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "lite-neela-dankotuwa",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "3D",
@@ -6769,15 +6426,6 @@
     "movieId": "scope-avengers-doomsday",
     "theatreId": "lite-aqua-negombo",
     "date": "2027-01-02",
-    "time": "12:15",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 500
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "lite-aqua-negombo",
-    "date": "2027-01-02",
     "time": "19:30",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
@@ -6858,15 +6506,6 @@
   {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-city-cinema",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 550
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-city-cinema",
     "date": "2027-01-03",
     "time": "12:15",
     "format": "3D",
@@ -6903,15 +6542,6 @@
   {
     "movieId": "scope-avengers-doomsday",
     "theatreId": "nfc-sky-lite",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
-    "price": 450
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-sky-lite",
     "date": "2027-01-03",
     "time": "12:15",
     "format": "3D",
@@ -6943,15 +6573,6 @@
     "time": "12:15",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270106",
-    "price": 450
-  },
-  {
-    "movieId": "scope-avengers-doomsday",
-    "theatreId": "nfc-vox-lite",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/avengers-doomsday-3d-sri-lanka/movie-snlk-ET00006243-MT/20270102",
     "price": 450
   },
   {
@@ -7489,15 +7110,6 @@
     "movieId": "scope-irandu-vaanam-tamil",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
-    "price": 800
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "ceylon-majestic-jaffna",
-    "date": "2027-01-02",
     "time": "13:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
@@ -7714,15 +7326,6 @@
     "movieId": "scope-irandu-vaanam-tamil",
     "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
-    "price": 450
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "nfc-regal-nuwara-eliya",
-    "date": "2027-01-02",
     "time": "13:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
@@ -7871,15 +7474,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270106",
     "price": 450
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "nfc-majestic-city",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
-    "price": 1000
   },
   {
     "movieId": "scope-irandu-vaanam-tamil",
@@ -8065,15 +7659,6 @@
     "movieId": "scope-irandu-vaanam-tamil",
     "theatreId": "nfc-eros-pamankada",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
-    "price": 300
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "nfc-eros-pamankada",
-    "date": "2027-01-02",
     "time": "14:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
@@ -8132,15 +7717,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270103",
     "price": 300
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "nfc-regal-dematagoda",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
-    "price": 800
   },
   {
     "movieId": "scope-irandu-vaanam-tamil",
@@ -8362,15 +7938,6 @@
     "movieId": "scope-irandu-vaanam-tamil",
     "theatreId": "nfc-seran-cinema",
     "date": "2027-01-02",
-    "time": "11:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
-    "price": 500
-  },
-  {
-    "movieId": "scope-irandu-vaanam-tamil",
-    "theatreId": "nfc-seran-cinema",
-    "date": "2027-01-02",
     "time": "19:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/irandu-vaanam-sri-lanka/movie-snlk-ET00006252-MT/20270102",
@@ -9208,15 +8775,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "lite-aqua-negombo",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 450
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "lite-aqua-negombo",
-    "date": "2027-01-02",
     "time": "17:15",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -9292,15 +8850,6 @@
     "time": "17:15",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270106",
-    "price": 450
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-city-cinema",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
     "price": 450
   },
   {
@@ -9433,15 +8982,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-lekha-homagama",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-lekha-homagama",
-    "date": "2027-01-02",
     "time": "20:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -9517,15 +9057,6 @@
     "time": "20:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270106",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-nikado-kadawatha",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
     "price": 300
   },
   {
@@ -9613,15 +9144,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "lite-priska-kalutara",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 300
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "lite-priska-kalutara",
-    "date": "2027-01-02",
     "time": "17:15",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -9703,15 +9225,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-sky-lite",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 350
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-sky-lite",
-    "date": "2027-01-02",
     "time": "19:15",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -9788,15 +9301,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270106",
     "price": 350
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-vijayanthi-kaduwela",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 300
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -9928,15 +9432,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-vox-lite",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 350
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-vox-lite",
-    "date": "2027-01-02",
     "time": "17:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -10013,15 +9508,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270106",
     "price": 350
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 1200
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10108,15 +9594,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-regal-dematagoda",
     "date": "2027-01-02",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 800
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-regal-dematagoda",
-    "date": "2027-01-02",
     "time": "16:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -10215,15 +9692,6 @@
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-tarzan-kegalle",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 250
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-tarzan-kegalle",
     "date": "2027-01-03",
     "time": "10:15",
     "format": "2D",
@@ -10265,15 +9733,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270107",
     "price": 250
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-c-k-kirindiwela",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 350
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10287,15 +9746,6 @@
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "bms-imperial-3d-cinema-kurunegala",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 450
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "bms-imperial-3d-cinema-kurunegala",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "2D",
@@ -10328,15 +9778,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270106",
     "price": 450
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-majestic-city",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 1800
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10477,15 +9918,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-new-janaki",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 200
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-new-janaki",
-    "date": "2027-01-02",
     "time": "13:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -10585,15 +10017,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 650
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "bms-regal-cinemas-polonnaruwa-polonnaruwa",
-    "date": "2027-01-02",
     "time": "18:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -10693,15 +10116,6 @@
     "movieId": "scope-ekageyi-sokari-sinhala",
     "theatreId": "nfc-sarasavi-alawwa",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 200
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-sarasavi-alawwa",
-    "date": "2027-01-02",
     "time": "18:30",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
@@ -10778,15 +10192,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270106",
     "price": 200
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-prasanna-lite",
-    "date": "2027-01-02",
-    "time": "11:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 550
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10832,15 +10237,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270107",
     "price": 550
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-roo-katunayake",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 400
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -10940,15 +10336,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270107",
     "price": 400
-  },
-  {
-    "movieId": "scope-ekageyi-sokari-sinhala",
-    "theatreId": "nfc-samanala-melsiripura",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eka-gei-sokari-sri-lanka/movie-snlk-ET00000973-MT/20270102",
-    "price": 250
   },
   {
     "movieId": "scope-ekageyi-sokari-sinhala",
@@ -12015,15 +11402,6 @@
   {
     "movieId": "scope-maya-bonchi-sinhala",
     "theatreId": "nfc-regal-bandarawela",
-    "date": "2027-01-02",
-    "time": "09:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
-    "price": 650
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "nfc-regal-bandarawela",
     "date": "2027-01-03",
     "time": "09:00",
     "format": "2D",
@@ -12065,15 +11443,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270107",
     "price": 650
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "nfc-roo-katunayake",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
-    "price": 400
   },
   {
     "movieId": "scope-maya-bonchi-sinhala",
@@ -12128,15 +11497,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270107",
     "price": 400
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "nfc-s-k-matara",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
-    "price": 300
   },
   {
     "movieId": "scope-maya-bonchi-sinhala",
@@ -12169,15 +11529,6 @@
     "movieId": "scope-maya-bonchi-sinhala",
     "theatreId": "nfc-samanala-melsiripura",
     "date": "2027-01-02",
-    "time": "10:10",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
-    "price": 250
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "nfc-samanala-melsiripura",
-    "date": "2027-01-02",
     "time": "18:40",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
@@ -12271,15 +11622,6 @@
     "time": "18:40",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270107",
-    "price": 250
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "bms-cinelma-theater-badulla",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
     "price": 250
   },
   {
@@ -12384,15 +11726,6 @@
   {
     "movieId": "scope-maya-bonchi-sinhala",
     "theatreId": "lite-priska-kalutara",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
-    "price": 300
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "lite-priska-kalutara",
     "date": "2027-01-03",
     "time": "12:15",
     "format": "2D",
@@ -12425,15 +11758,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270106",
     "price": 300
-  },
-  {
-    "movieId": "scope-maya-bonchi-sinhala",
-    "theatreId": "nfc-tarzan-kegalle",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/maya-bonchi-sri-lanka/movie-snlk-ET00006261-MT/20270102",
-    "price": 250
   },
   {
     "movieId": "scope-maya-bonchi-sinhala",
@@ -13303,15 +12627,6 @@
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "nfc-regal-gampaha",
     "date": "2027-01-02",
-    "time": "09:45",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
-    "price": 800
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-regal-gampaha",
-    "date": "2027-01-02",
     "time": "16:45",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
@@ -13393,15 +12708,6 @@
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "nfc-ritz-borella",
     "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
-    "price": 600
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-ritz-borella",
-    "date": "2027-01-02",
     "time": "16:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
@@ -13442,15 +12748,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270103",
     "price": 600
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-rex-badulla",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
-    "price": 250
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -13500,15 +12797,6 @@
   {
     "movieId": "scope-eda-re-sinhala",
     "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
-    "time": "10:35",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
-    "price": 900
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "pvr-ogf",
     "date": "2027-01-03",
     "time": "10:35",
     "format": "2D",
@@ -13541,15 +12829,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270106",
     "price": 900
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-regal-bandarawela",
-    "date": "2027-01-02",
-    "time": "11:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
-    "price": 650
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -13595,15 +12874,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270107",
     "price": 650
-  },
-  {
-    "movieId": "scope-eda-re-sinhala",
-    "theatreId": "nfc-lekha-homagama",
-    "date": "2027-01-02",
-    "time": "12:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/eda-ra-sri-lanka/movie-snlk-ET00006181-MT/20270102",
-    "price": 300
   },
   {
     "movieId": "scope-eda-re-sinhala",
@@ -14626,15 +13896,6 @@
     "movieId": "scope-the-angry-birds-movie-3",
     "theatreId": "pvr-ogf",
     "date": "2027-01-02",
-    "time": "09:45",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
-    "price": 1500
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
     "time": "17:25",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
@@ -14743,15 +14004,6 @@
     "movieId": "scope-the-angry-birds-movie-3",
     "theatreId": "nfc-regal-bandarawela",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
-    "price": 950
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "nfc-regal-bandarawela",
-    "date": "2027-01-02",
     "time": "14:00",
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
@@ -14850,15 +14102,6 @@
   {
     "movieId": "scope-the-angry-birds-movie-3",
     "theatreId": "nfc-regal-nuwara-eliya",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
-    "price": 750
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "nfc-regal-nuwara-eliya",
     "date": "2027-01-03",
     "time": "10:00",
     "format": "3D",
@@ -14873,15 +14116,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270104",
     "price": 750
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "nfc-majestic-city",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
-    "price": 2300
   },
   {
     "movieId": "scope-the-angry-birds-movie-3",
@@ -14985,15 +14219,6 @@
   {
     "movieId": "scope-the-angry-birds-movie-3",
     "theatreId": "nfc-regal-dematagoda",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
-    "price": 1100
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "nfc-regal-dematagoda",
     "date": "2027-01-03",
     "time": "10:30",
     "format": "3D",
@@ -15035,15 +14260,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270107",
     "price": 1100
-  },
-  {
-    "movieId": "scope-the-angry-birds-movie-3",
-    "theatreId": "nfc-wijya-cinema",
-    "date": "2027-01-02",
-    "time": "12:20",
-    "format": "3D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270102",
-    "price": 500
   },
   {
     "movieId": "scope-the-angry-birds-movie-3",
@@ -15206,15 +14422,6 @@
     "format": "3D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/the-angry-birds-movie-3-3d-sri-lanka/movie-snlk-ET00006278-MT/20270107",
     "price": 950
-  },
-  {
-    "movieId": "scope-king-hindi",
-    "theatreId": "nfc-regal-katubedda",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/king-sri-lanka/movie-snlk-ET00006270-MT/20270102",
-    "price": 800
   },
   {
     "movieId": "scope-king-hindi",
@@ -15260,24 +14467,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/king-sri-lanka/movie-snlk-ET00006270-MT/20270107",
     "price": 800
-  },
-  {
-    "movieId": "scope-king-hindi",
-    "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
-    "time": "10:15",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/king-sri-lanka/movie-snlk-ET00006270-MT/20270102",
-    "price": 3900
-  },
-  {
-    "movieId": "scope-king-hindi",
-    "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
-    "time": "10:30",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/king-sri-lanka/movie-snlk-ET00006270-MT/20270102",
-    "price": 1700
   },
   {
     "movieId": "scope-king-hindi",
@@ -15773,15 +14962,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/king-sri-lanka/movie-snlk-ET00006270-MT/20270104",
     "price": 400
-  },
-  {
-    "movieId": "scope-dune-part-three",
-    "theatreId": "pvr-ogf",
-    "date": "2027-01-02",
-    "time": "10:10",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/dune-part-three-sri-lanka/movie-snlk-ET00006246-MT/20270102",
-    "price": 1700
   },
   {
     "movieId": "scope-dune-part-three",
@@ -16453,15 +15633,6 @@
     "movieId": "bms-love-bite-tamil",
     "theatreId": "ceylon-majestic-jaffna",
     "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/love-bite-sri-lanka/movie-snlk-ET00006263-MT/20270102",
-    "price": 800
-  },
-  {
-    "movieId": "bms-love-bite-tamil",
-    "theatreId": "ceylon-majestic-jaffna",
-    "date": "2027-01-02",
     "time": "19:00",
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/love-bite-sri-lanka/movie-snlk-ET00006263-MT/20270102",
@@ -16686,15 +15857,6 @@
   {
     "movieId": "eap-doctor-bass-sinhala",
     "theatreId": "nfc-regal-katubedda",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/doctor-bass-sri-lanka/movie-snlk-ET00006280-MT/20270102",
-    "price": 800
-  },
-  {
-    "movieId": "eap-doctor-bass-sinhala",
-    "theatreId": "nfc-regal-katubedda",
     "date": "2027-01-03",
     "time": "10:00",
     "format": "2D",
@@ -16736,15 +15898,6 @@
     "format": "2D",
     "bookingUrl": "https://lk.bookmyshow.com/buytickets/doctor-bass-sri-lanka/movie-snlk-ET00006280-MT/20270107",
     "price": 800
-  },
-  {
-    "movieId": "eap-doctor-bass-sinhala",
-    "theatreId": "nfc-wijya-cinema",
-    "date": "2027-01-02",
-    "time": "10:00",
-    "format": "2D",
-    "bookingUrl": "https://lk.bookmyshow.com/buytickets/doctor-bass-sri-lanka/movie-snlk-ET00006280-MT/20270102",
-    "price": 400
   },
   {
     "movieId": "eap-doctor-bass-sinhala",

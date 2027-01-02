@@ -858,7 +858,7 @@
     "name": "Lite Cinema (Lekha)",
     "city": "Colombo",
     "town": "Homagama",
-    "address": "Station Road, Homagama, Colombo",
+    "address": "Homagama, Colombo",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lite%20Cinema%20(Lekha)%20Homagama%20Sri%20Lanka",
     "formats": [
       "2D",
@@ -870,7 +870,6 @@
     ],
     "phone": "+94113155298",
     "details": "1 screen · A/C · 2K digital",
-    "confirmed": true,
     "specs": [
       "2K Projection",
       "Dolby 7.1",
@@ -878,6 +877,7 @@
       "AC"
     ],
     "bookingUrl": "https://www.litecinemas.lk/theaters",
+    "confirmed": true,
     "priceFrom": 300,
     "priceTo": 300,
     "priceAsOf": "2027-01-02"
@@ -910,7 +910,7 @@
     "name": "Amity Lite 3D Cinema",
     "city": "Colombo",
     "town": "Maharagama",
-    "address": "Amity Building, High Level Road, Maharagama. Colombo",
+    "address": "Maharagama, Colombo",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amity%20Lite%203D%20Cinema%20Maharagama%20Sri%20Lanka",
     "formats": [
       "2D",
@@ -922,7 +922,6 @@
     ],
     "phone": "+94114346463",
     "details": "1 screen · A/C · 2K digital",
-    "confirmed": true,
     "specs": [
       "2K Laser",
       "Dolby 5.1",
@@ -930,6 +929,7 @@
       "AC"
     ],
     "bookingUrl": "https://www.litecinemas.lk/theaters",
+    "confirmed": true,
     "priceFrom": 350,
     "priceTo": 450,
     "priceAsOf": "2027-01-02"
@@ -1052,14 +1052,14 @@
     ],
     "phone": "+94776770129",
     "details": "1 screen · A/C · digital (E-Cinema)",
-    "confirmed": true,
     "specs": [
       "1 Screen",
       "AC"
     ],
     "priceFrom": 300,
     "priceTo": 300,
-    "priceAsOf": "2027-01-02"
+    "priceAsOf": "2027-01-02",
+    "confirmed": true
   },
   {
     "id": "nfc-max-lite",
@@ -1111,7 +1111,6 @@
     "phone": "+94112446223",
     "details": "1 screen · A/C · 2K digital",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen",
       "AC"
@@ -1627,7 +1626,7 @@
     "name": "Ananda Gampola",
     "city": "Kandy",
     "town": "Gampola",
-    "address": "Hindagala, Naranwita, Gampola Road, Gampola, Kandy",
+    "address": "Gampola, Kandy",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ananda%20Gampola%20cinema%20Gampola%20Sri%20Lanka",
     "formats": [
       "35mm",
@@ -1639,7 +1638,6 @@
     "phone": "+94773890620",
     "details": "1 screen · Non A/C · 35mm film",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen"
     ]
@@ -1742,7 +1740,7 @@
     "name": "Central Matale",
     "city": "Matale",
     "town": "Matale",
-    "address": "Kumbiyangoda Road, Matale Town, Matale",
+    "address": "Matale",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Matale%20cinema%20Matale%20Sri%20Lanka",
     "formats": [
       "35mm",
@@ -1754,7 +1752,6 @@
     "phone": "+94776163674",
     "details": "1 screen · Non A/C · 35mm film",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen"
     ]
@@ -1824,7 +1821,6 @@
     "phone": "+94912234706",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen"
     ]
@@ -1936,7 +1932,7 @@
     "name": "Ruhunu Tangalle",
     "city": "Hambantota",
     "town": "Tangalle",
-    "address": "Tangalle, Hambanthota",
+    "address": "Tangalle, Hambantota",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ruhunu%20Tangalle%20cinema%20Tangalle%20Sri%20Lanka",
     "formats": [
       "E-Cinema",
@@ -1946,7 +1942,6 @@
     "phone": "+94718082620",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen"
     ]
@@ -2157,7 +2152,7 @@
     "name": "Bala Chavakachcheri",
     "city": "Jaffna",
     "town": "Chavakachcheri",
-    "address": "Post Office Road, Chavakachcheri, Jaffna.",
+    "address": "Chavakachcheri, Jaffna",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bala%20Chavakachcheri%20cinema%20Chavakachcheri%20Sri%20Lanka",
     "formats": [
       "E-Cinema",
@@ -2169,7 +2164,6 @@
     "phone": "+94779830259",
     "details": "1 screen · A/C · digital (E-Cinema)",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen",
       "AC"
@@ -2300,7 +2294,7 @@
     "name": "Annai Sellam",
     "city": "Batticaloa",
     "town": "Chenkalady",
-    "address": "Chenkalady, Batticaloa, Colombo",
+    "address": "Chenkalady, Batticaloa",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Annai%20Sellam%20cinema%20Chenkalady%20Sri%20Lanka",
     "formats": [
       "E-Cinema",
@@ -2313,7 +2307,6 @@
     "phone": "+94740344434",
     "details": "2 screens · A/C · 2K digital",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "2 Screens",
       "AC"
@@ -2839,7 +2832,7 @@
     "name": "Milano Kegalle",
     "city": "Kegalle",
     "town": "Kegalle",
-    "address": "Kegalle Town, Kegalle",
+    "address": "Kegalle",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Milano%20Kegalle%20cinema%20Kegalle%20Sri%20Lanka",
     "formats": [
       "2K",
@@ -2852,7 +2845,6 @@
     "phone": "+94352221222",
     "details": "3 screens · A/C · 2K digital",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "3 Screens",
       "AC"
@@ -2865,7 +2857,7 @@
     "name": "Asiri Eheliyagoda",
     "city": "Ratnapura",
     "town": "Eheliyagoda",
-    "address": "Vijaya Kumaratunga Road, Eheliyagoda, Ratnapura",
+    "address": "Eheliyagoda, Ratnapura",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asiri%20Eheliyagoda%20cinema%20Eheliyagoda%20Sri%20Lanka",
     "formats": [
       "E-Cinema",
@@ -2875,7 +2867,6 @@
     "phone": "+94764255659",
     "details": "1 screen · Non A/C · digital (E-Cinema)",
     "source": "nfc",
-    "confirmed": true,
     "specs": [
       "1 Screen"
     ]
