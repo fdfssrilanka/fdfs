@@ -622,27 +622,6 @@
     "trailerUrl": ""
   },
   {
-    "id": "jp-coco-a-wet-heart",
-    "slug": "coco-a-wet-heart",
-    "title": "COCO : කොකො",
-    "language": "Sinhala",
-    "genres": [
-      "Drama",
-      "live animals"
-    ],
-    "runtimeMin": 120,
-    "certificate": "",
-    "releaseDate": "2026-11-24",
-    "status": "now_showing",
-    "featured": false,
-    "synopsis": "The story centers on a touching bond between a young girl and a street dog named Coco, highlighting love, compassion, pain, hope, and people's responsibility toward animals.",
-    "cast": [],
-    "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
-    "posterUrl": "/images/posters/coco-a-wet-heart.webp",
-    "backdropUrl": "",
-    "trailerUrl": "https://www.youtube.com/watch?v=nmaQjPmTiPg"
-  },
-  {
     "id": "eap-doctor-bass-sinhala",
     "slug": "doctor-bass-sinhala-eap",
     "title": "Doctor Bass",

@@ -17,6 +17,23 @@
     "lastListed": "2027-01-01"
   },
   {
+    "slug": "coco-a-wet-heart",
+    "title": "COCO : කොකො",
+    "language": "Sinhala",
+    "genres": [
+      "Drama",
+      "live animals"
+    ],
+    "runtimeMin": 120,
+    "certificate": "",
+    "releaseDate": "2026-11-24",
+    "synopsis": "The story centers on a touching bond between a young girl and a street dog named Coco, highlighting love, compassion, pain, hope, and people's responsibility toward animals.",
+    "cast": [],
+    "director": "Isuru Weerasinghe Mudali, Sasika Wathudura",
+    "posterUrl": "/images/posters/coco-a-wet-heart.webp",
+    "lastListed": "2027-01-01"
+  },
+  {
     "slug": "doctor-bass-sinhala",
     "title": "Doctor Bass",
     "language": "Sinhala",
@@ -200,8 +217,7 @@
     ],
     "director": "",
     "posterUrl": "/images/posters/coco-sinhala.webp",
-    "lastListed": "2026-12-26",
-    "successor": "coco-a-wet-heart"
+    "lastListed": "2026-12-26"
   },
   {
     "slug": "love-bite-tamil-eap",
